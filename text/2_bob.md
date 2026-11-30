@@ -44,7 +44,7 @@ Massivlar median balandlik o’sishi tartibida joylashtirilgan. Bonitet balli 20
 
 **Gidrogeologik sharoit.** Tuman Farg’ona tog’lararo botig’ining sharqiy qismida joylashgan. Sizot suvlari daryo va sel olib kelgan to’rtlamchi davr yotqiziqlarida to’plangan. Ular asosan sug’orish suvi va kanallardan sizib chiqqan suv hisobiga to’ladi, bug’lanish va drenaj orqali sarflanadi.
 
-Sizot suvlarining sug’orishga bog’liqligi monitoring ma’lumotlarida yaqqol ko’rinadi. 2009–2024-yillardagi barcha kuzatuvlar bo’yicha sath fevralda eng chuqur (2,48 m), iyul–avgustda eng sayoz (2,05–2,06 m) bo’ladi. Sath yog’in eng ko’p bo’lgan mart–aprelda emas, aksincha yog’in deyarli bo’lmagan, ammo sug’orish eng jadal kechadigan yoz oylarida ko’tariladi. Bu sizot suvlarining asosiy to’yinish manbai yog’in emas, sug’orish ekanini ko’rsatadi. Mavsumiy o’zgarish 3.2-§ da batafsil tahlil qilinadi.
+Sizot suvlarining sug’orishga bog’liqligi monitoring ma’lumotlarida yaqqol ko’rinadi. 2009–2025-yillardagi barcha kuzatuvlar bo’yicha sath fevralda eng chuqur (2,49 m), iyul–avgustda eng sayoz (2,07–2,08 m) bo’ladi. Sath yog’in eng ko’p bo’lgan mart–aprelda emas, aksincha yog’in deyarli bo’lmagan, ammo sug’orish eng jadal kechadigan yoz oylarida ko’tariladi. Bu sizot suvlarining asosiy to’yinish manbai yog’in emas, sug’orish ekanini ko’rsatadi. Mavsumiy o’zgarish 3.2-§ da batafsil tahlil qilinadi.
 
 Meliorativ ekspeditsiyaning 2024-yil 1-aprel holatiga tuzilgan xaritasi bo’yicha sizot suvlari sathining kuzatuv quduqlari bo’yicha taqsimoti 6-ilovada keltirilgan.
 
@@ -104,7 +104,7 @@ Kuzatuv quduqlari asosan yangi. 188 ta quduqdan 120 tasi (64 foiz) 2013–2016-y
 
 Quduqlar sayoz. Chuqurlik medianasi 3,2 m; 142 ta quduq (76 foiz) 2,5–3,5 m chuqurlikda, faqat 26 tasi (14 foiz) 4 m dan chuqur. Sizot suvi quduq tubidan pastga tushganda quduq quriydi va haqiqiy sathni o’lchab bo’lmaydi (1.4-§). 2024-yil 1-aprelda quduqlarning 28 foizida sath 3 m dan chuqur bo’lgan (6-ilova), ya’ni ularning bir qismi quriy boshlagan. Demak, sath chuqur joylarda monitoring sathni haqiqiydan sayozroq ko’rsatishi mumkin (3.1-§).
 
-**Manbalar orasidagi farqlar.** Quduqlar soni manbalar bo’yicha farq qiladi: pasportda 188 ta, GAT eksportidagi koordinatalar jadvalida 205 ta, 2024-yilgi xaritada 202 ta, viloyat GAT bazasida 213 ta \[173\], 2009–2024-yillar kuzatuv jadvallarida esa 188 ta quduq bor (massivlar va tuman bo’yicha jami qatorlari chiqarilgandan keyin). Farqlarning bir qismi nomlanishdagi tafovutlar bilan (masalan, «104А» va «104а»), bir qismi pasporti rasmiylashtirilmagan qo’shimcha quduqlar bilan izohlanadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi ko’rsatiladi.
+**Manbalar orasidagi farqlar.** Quduqlar soni manbalar bo’yicha farq qiladi: pasportda 188 ta, GAT eksportidagi koordinatalar jadvalida 205 ta, 2024-yilgi xaritada 202 ta, viloyat GAT bazasida 213 ta \[173\], 2009–2025-yillar kuzatuv jadvallarida esa 188 ta quduq bor (massivlar va tuman bo’yicha jami qatorlari chiqarilgandan keyin). Farqlarning bir qismi nomlanishdagi tafovutlar bilan (masalan, «104А» va «104а»), bir qismi pasporti rasmiylashtirilmagan qo’shimcha quduqlar bilan izohlanadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi ko’rsatiladi.
 
 Kadastr meliorativ tizim haqida batafsil ma’lumot beradi, lekin jadval shaklida, joylashuvsiz. Kollektorlarni sizot suvlari bilan bog’lash uchun ularni GAT bazasiga o’tkazish kerak (2.3-§).
 
@@ -150,7 +150,7 @@ Sug’oriladigan maydon xaritada sizot sathi darajalari bilan bo’yalgan hudud 
 
 **GAT bazasining tuzilishi.** Natijada beshta qatlamdan iborat GAT bazasi yaratildi (2.2-rasm). Qatlamlar ochiq GeoJSON formatida, WGS 84 koordinatalarida saqlangan; hisoblar UTM 43N tizimida bajariladi.
 
-- Kuzatuv quduqlari (202 nuqta): quduq raqami, 2024-yil 1-aprel holatiga sath va minerallashuv, pasport ma’lumotlari, eng yaqin kollektor va kanalgacha masofa, 1 km radiusdagi kollektorlar uzunligi, 2009–2024-yillardagi tekshirilgan o’rtacha sath.
+- Kuzatuv quduqlari (202 nuqta): quduq raqami, 2024-yil 1-aprel holatiga sath va minerallashuv, pasport ma’lumotlari, eng yaqin kollektor va kanalgacha masofa, 1 km radiusdagi kollektorlar uzunligi, 2009–2025-yillardagi tekshirilgan o’rtacha sath.
 - Kollektorlar (332 bo’lak, 214,6 km): bo’lak uzunligi, kadastrdagi nomi, foydalanishga topshirilgan va oxirgi ta’mir yili.
 - Sug’orish kanallari (426 bo’lak, 170,9 km): bo’lak uzunligi.
 - Massivlar (8 ta maydon): nomi, umumiy va sug’oriladigan maydon.
@@ -186,17 +186,17 @@ Har bir qoida natijasi alohida qayd etiladi, shuning uchun tekshiruvni boshqa ta
 
 | Qoida | Mezon | Asos | Chora |
 | --- | --- | --- | --- |
-| 1. Yil ichidagi o’zgarmaslik | Quduqning bir yildagi barcha o’lchovlari (6 tadan ko’p) bir xil | Sath mavsumiy tebranadi; o’zgarmas qator quduq quriganini yoki o’lchov o’tkazilmaganini bildiradi | Quduq-yil chiqariladi |
+| 1. Yil ichidagi o’zgarmaslik | Quduqning bir yildagi o’lchovlari (6 tadan ko’p) barchasi yoki kamida 30/36 qismi bir xil | Sath mavsumiy tebranadi; o’zgarmas qator quduq quriganini yoki o’lchov o’tkazilmaganini bildiradi | Quduq-yil chiqariladi |
 | 2. O’lchov birligi | Qiymat 20 m dan katta | Quduqlar chuqurligi 6 m dan oshmaydi | Qiymat 100 ga bo’linadi |
 | 3. Tarmoq tarkibi | Yillar orasida quduqlar soni yoki qiymatlar oralig’i keskin o’zgargan | Tarkib o’zgarsa, yillik o’rtachalarni solishtirib bo’lmaydi | Ko’p yillik tahlil faqat doimiy kuzatilgan quduqlar bo’yicha |
 
-Birinchi qoida formula ko’rinishida quyidagicha yoziladi: i-quduqning t-yildagi o’lchovlari to’plami {hᵢₜₖ}, k = 1, …, nᵢₜ bo’lsa, quduq-yil yaroqsiz deb topiladi, agar
+Birinchi qoida formula ko’rinishida quyidagicha yoziladi: i-quduqning t-yildagi o’lchovlari to’plami {hᵢₜₖ}, k = 1, …, nᵢₜ, ulardagi eng ko’p takrorlangan qiymat soni mᵢₜ bo’lsa, quduq-yil yaroqsiz deb topiladi, agar
 
 ```latex
-n_{it} > 6 \quad \text{va} \quad \max_k h_{itk} - \min_k h_{itk} = 0
+n_{it} > 6 \quad \text{va} \quad \frac{m_{it}}{n_{it}} \ge \frac{30}{36}
 ```
 
-«6 dan ko’p» chegarasi bir nechta o’lchov tasodifan bir xil chiqqan hollarni chiqarib yubormaslik uchun qo’yilgan. Natija bu chegaraga deyarli bog’liq emas: chegara 3 dan 12 gacha o’zgartirilganda chiqariladigan quduq-yillar soni 267–272 oralig’ida qoladi, doimiy kuzatilgan quduqlar (84 ta) va sathning o’zgarish tezligi (yiliga 0,033 m) o’zgarmaydi.
+«6 dan ko’p» chegarasi bir nechta o’lchov tasodifan bir xil chiqqan hollarni chiqarib yubormaslik uchun qo’yilgan. «Kamida 30/36 qismi» sharti esa qurigan quduqda yil davomida bir xil qiymat yozilib, faqat bir necha o’n kunlikda boshqa qiymat qayd etilgan hollarni ham qamrab oladi: barcha qiymatlari aynan bir xil quduq-yillar 270 ta, bu shart bilan yana 80 ta qo’shiladi (ularning 27 tasi 2025-yilda). Natija «6 dan ko’p» chegarasiga deyarli bog’liq emas: chegara 3 dan 12 gacha o’zgartirilganda chiqariladigan quduq-yillar soni 347–353 oralig’ida qoladi, doimiy kuzatilgan quduqlar (78–79 ta) va sathning o’zgarish tezligi (yiliga 0,037–0,038 m) deyarli o’zgarmaydi.
 
 Uchinchi qoida bo’yicha ikki ko’rsatkich kuzatiladi: har yili kuzatilgan quduqlar soni va chuqur qiymatlar ulushi (masalan, 5 m dan chuqur o’lchovlar). Ulardan birining keskin o’zgarishi yangi quduqlar qo’shilganini yoki o’lchash sharoiti o’zgarganini bildiradi. Bunday holda barcha quduqlar bo’yicha yillik o’rtachalarni solishtirish noto’g’ri.
 

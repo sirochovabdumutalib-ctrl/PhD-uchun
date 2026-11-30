@@ -5,40 +5,40 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/map3_collector_zones.pdf",
-      "size_bytes": 3718837
+      "size_bytes": 3718333
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/map3_collector_zones.png",
-      "size_bytes": 3941029
+      "size_bytes": 3931107
     }
   ],
   "provenance": {
     "check_vs_table_3.6": {
       "n": [
-        47,
-        57,
-        33,
-        31
+        46,
+        56,
+        32,
+        28
       ],
       "n_trend": [
-        39,
-        39,
-        17,
-        17
+        44,
+        53,
+        30,
+        22
       ],
       "sen_med_cm": [
-        1.7,
-        2.2,
-        2.2,
+        1.8,
+        2.1,
+        2.9,
         6.3
       ],
       "summer": [
-        1.81,
-        2.08,
-        2.22,
-        2.71
+        1.77,
+        2.02,
+        2.13,
+        2.77
       ]
     },
     "missing_data": "wells without summer values / <8 years shown with separate grey symbols",
@@ -53,7 +53,7 @@
     ],
     "transformations": [
       "same QC as 3.1-§ (excluded years 2010/2013/2017, constant well-years removed, cm->m)",
-      "summer = mean of decades 19-24 (Jul-Aug), 2019-2024",
+      "summer = mean of decades 19-24 (Jul-Aug), 2019-2025",
       "Sen slope on annual means, wells with >=8 years; Mann-Kendall p",
       "zones = buffers 150/400/800 m around union of collector lines, clipped to district",
       "classes a {<1.5,1.5-2,2-2.5,2.5-3,>3} m; b {<-1,-1..1,1..3,3..6,>6} cm/yr"

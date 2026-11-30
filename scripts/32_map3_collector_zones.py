@@ -1,8 +1,9 @@
 """3-xarita (3.4-§): kollektorlardan masofa zonalari va sizot rejimi.
-a — zonalar (0–150, 150–400, 400–800, >800 m) va quduqlar bo'yicha yozgi (iyul–avgust) sath, 2019–2024;
+a — zonalar (0–150, 150–400, 400–800, >800 m) va quduqlar bo'yicha yozgi (iyul–avgust) sath, 2019–2025;
 b — zonalar va quduqlar bo'yicha sath tendensiyasi (Sen qiyaligi, Mann–Kendall ahamiyatliligi bilan).
 Hisob 19_ch3_network_ext.py bilan bir xil: tekshirilgan o'lchovlar, masofa gis/collectors.geojson bo'yicha (wells_metrics.dist_collector_m).
 Chiqish: figures/map3_collector_zones.{png,pdf}, results/map3_wells.csv, results/map3_zones.json"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import os, sys, json
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, 'scripts')
 from carto import *
@@ -14,8 +15,8 @@ from shapely import unary_union
 W = pd.read_csv('data/wells_metrics.csv'); W['well'] = W.well_no.map(nkey)
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin({2010, 2013, 2017})].copy(); L['well'] = L.well_no.map(nkey)
 L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index()
-cst = g[(g['nunique'] == 1) & (g['count'] > 6)][['year', 'well']].assign(c=1)
+g = rule1_table(L, ['year', 'well'])
+cst = g[g['const']][['year', 'well']].assign(c=1)
 L = L.merge(cst, on=['year', 'well'], how='left'); L = L[L.c.isna()]
 Lr = L[L.year >= 2019]
 W['summer'] = W.well.map(Lr[Lr.decade.between(19, 24)].groupby(['well', 'year'])['level'].mean().groupby('well').mean())  # 46-skript ta'rifi
@@ -24,7 +25,7 @@ for w_ in ann.index:
     s = ann.loc[w_].dropna()
     if len(s) >= 8: sen[w_] = stats.theilslopes(s.values, s.index)[0]; pv[w_] = mk.original_test(s.values).p
 W['sen'] = W.well.map(sen); W['p'] = W.well.map(pv)
-D = W.dropna(subset=['level_2019_2024_m']).copy()
+D = W.dropna(subset=['level_2019_2025_m']).copy()
 bins = [0, 150, 400, 800, 1e5]; lab = ['0–150', '150–400', '400–800', '> 800']
 D['zone'] = pd.cut(D.dist_collector_m, bins, right=False, labels=range(4)).astype(int)
 T = D.dropna(subset=['sen'])
@@ -42,7 +43,7 @@ for b in [150, 400, 800]:
 rings.append(D0.difference(prev))
 area = np.array([r.area for r in rings]); share = 100 * area / D0.area
 json.dump(dict(zones=lab, area_km2=(area / 1e6).round(1).tolist(), share_pct=share.round(1).tolist(), check=chk), open('results/map3_zones.json', 'w'), ensure_ascii=False, indent=1)
-D[['well_no', 'massif_map', 'x_utm43', 'y_utm43', 'dist_collector_m', 'zone', 'summer', 'level_2019_2024_m', 'sen', 'p']].to_csv('results/map3_wells.csv', index=False)
+D[['well_no', 'massif_map', 'x_utm43', 'y_utm43', 'dist_collector_m', 'zone', 'summer', 'level_2019_2025_m', 'sen', 'p']].to_csv('results/map3_wells.csv', index=False)
 print('zona maydonlari, %:', share.round(1), 'km2', (area / 1e6).round(1))
 
 ZC = ['#9ecae1', '#c6dbef', '#e6eff8', None]  # yaqindan uzoqqa: to'qroq -> ochroq; > 800 m — fon (bo'yalmagan)
@@ -81,7 +82,7 @@ ax1.text(.03, .985, 'a', transform=ax1.transAxes, fontsize=10, weight='bold', va
 h1 = [Line2D([], [], marker=MK_[i], ls='', mfc=YOR[i], mec='#1a1a1a', mew=.4, ms=np.sqrt(SZ[i]) * 1.15, label=l)
       for i, l in enumerate(['< 1,5', '1,5–2,0', '2,0–2,5', '2,5–3,0', '> 3,0'])]
 h1 += [Line2D([], [], marker='o', ls='', mfc='white', mec='#777', mew=.5, ms=3.2, label=f'Yozgi oʻlchov yoʻq ({int(nos.sum())})')]
-l1 = legend_box(lg1, h1, title='Yozgi sath (iyul–avgust,\n2019–2024), m', loc='upper left', bbox_to_anchor=(0, 1.0), ncol=2, fs=5.5, borderaxespad=0, columnspacing=.8)
+l1 = legend_box(lg1, h1, title='Yozgi sath (iyul–avgust,\n2019–2025), m', loc='upper left', bbox_to_anchor=(0, 1.0), ncol=2, fs=5.5, borderaxespad=0, columnspacing=.8)
 legend_box(lg1, zone_h, title='Kollektorgacha masofa\n(tuman maydonidan ulushi)', loc='upper right', bbox_to_anchor=(1.0, 1.0), fs=5.5, borderaxespad=0)
 lg1.add_artist(l1)
 
@@ -111,7 +112,7 @@ fig.text(.35 / FW, .1 / FH, 'Proyeksiya: WGS 84 / UTM 43N. Zonalar — tumandagi
          fontsize=5.0, color='#555', ha='left', va='bottom')
 rep = export(fig, 'figures/map3_collector_zones', provenance={
     'raw_data': ['data/gw_levels_long.csv', 'data/wells_metrics.csv', 'gis/collectors.geojson', 'gis/district.geojson', 'gis/massifs.geojson', 'gis/dem/marhamat_dem30_utm43.tif'],
-    'transformations': ['same QC as 3.1-§ (excluded years 2010/2013/2017, constant well-years removed, cm->m)', 'summer = mean of decades 19-24 (Jul-Aug), 2019-2024',
+    'transformations': ['same QC as 3.1-§ (excluded years 2010/2013/2017, constant well-years removed, cm->m)', 'summer = mean of decades 19-24 (Jul-Aug), 2019-2025',
                         'Sen slope on annual means, wells with >=8 years; Mann-Kendall p', 'zones = buffers 150/400/800 m around union of collector lines, clipped to district',
                         'classes a {<1.5,1.5-2,2-2.5,2.5-3,>3} m; b {<-1,-1..1,1..3,3..6,>6} cm/yr'],
     'check_vs_table_3.6': chk, 'missing_data': 'wells without summer values / <8 years shown with separate grey symbols',

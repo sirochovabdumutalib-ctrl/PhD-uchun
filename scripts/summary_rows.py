@@ -25,3 +25,19 @@ def drop_summary(block, key=lambda r: r[0]):
         if last.isdigit() and int(last) == n_other:
             dropped.append(last); keep = keep[:-1]
     return keep, dropped
+
+
+# 1-qoida (yil ichidagi o'zgarmaslik). 2025-yil ma'lumotlarida o'zgarmas qatorlar bir-ikki oydagi boshqa qiymat bilan uchraydi,
+# shuning uchun qoida «barcha qiymatlar bir xil» emas, «eng ko'p uchraydigan qiymat yil o'lchovlarining kamida 30/36 qismi» deb olinadi.
+RULE1_SHARE = 30 / 36
+RULE1_MIN_N = 6
+
+
+def rule1_table(L, keys, col='level', extra=()):
+    """keys bo'yicha guruhlab: nunique, count, modeshare (eng ko'p qiymat ulushi) va const (1-qoida bo'yicha yaroqsiz)."""
+    import pandas as pd
+    g = L.groupby(keys)[col].agg(['nunique', 'count', *extra]).reset_index()
+    ms = L.groupby(keys)[col].agg(lambda s: s.value_counts().iloc[0] / s.count() if s.count() else 0.0).reset_index(name='modeshare')
+    g = g.merge(ms, on=keys)
+    g['const'] = (g['modeshare'] >= RULE1_SHARE - 1e-9) & (g['count'] > RULE1_MIN_N)
+    return g

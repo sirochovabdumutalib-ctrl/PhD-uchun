@@ -35,14 +35,14 @@ R['massif'] = [dict(massif=k, n=len(q), med=round(q.mmed.median(), 2), sh3=round
 R['massif_season'] = {k: q.groupby('season').miner_gl.median().round(2).to_dict() for k, q in m.merge(W[['well', 'massif_map']], on='well').groupby('massif_map')}
 for k in ('level_2009_2016_m', 'level_summer_m', 'dist_collector_m', 'collector_len_1km_m', 'dist_canal_m'):
     q = D.dropna(subset=[k]); R['rho_' + k] = [round(x, 3) for x in stats.spearmanr(q[k], q.mmed)] + [len(q)]
-# risk matrix: summer level 2019-2024 x mineralization 2004-2010
+# risk matrix: summer level 2019-2025 x mineralization 2004-2010
 Q = D.dropna(subset=['level_summer_m']).copy()
 Q['lc'] = pd.cut(Q.level_summer_m, [0, 1.5, 2.0, 3.0, 100], right=False, labels=['<1,5', '1,5-2,0', '2,0-3,0', '>=3,0']); Q['mc'] = pd.cut(Q.mmed, [0, 1, 3, 100], right=False, labels=['<1', '1-3', '>=3'])
 R['risk_matrix'] = pd.crosstab(Q.lc, Q.mc).astype(int).to_dict(); R['risk_n'] = len(Q)
 Q['high'] = (Q.level_summer_m < 2.0) & (Q.mmed >= 1); Q['very'] = (Q.level_summer_m < 1.5) & (Q.mmed >= 1)
 R['risk_massif'] = [dict(massif=k, n=len(q), high=int(q.high.sum()), very=int(q.very.sum())) for k, q in Q.groupby('massif_map')]
 R['risk_total'] = dict(high=int(Q.high.sum()), very=int(Q.very.sum()))
-# annual source audit 2009-2024
+# annual source audit 2009-2025
 a = pd.read_csv('data/gw_annual.csv'); a = a.dropna(subset=['miner_gl'])
 R['annual_audit'] = {int(y): dict(n=len(q), med=round(q.miner_gl.median(), 2), q25=round(q.miner_gl.quantile(.25), 2), q75=round(q.miner_gl.quantile(.75), 2), uniq=int(q.miner_gl.nunique())) for y, q in a.groupby('year')}
 # figure

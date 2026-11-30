@@ -4,6 +4,7 @@
 3) massivlar ichidagi va quduqlar bo'yicha ko'p testlarga Benjamini–Hochberg (FDR) tuzatishi;
 4) regressiya qiyaligi uchun 2x2 km kataklar bo'yicha klasterli standart xato.
 Chiqish: results/spatial_robustness.json"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import re, json, numpy as np, pandas as pd, warnings
 from scipy import stats
 from scipy.spatial import cKDTree
@@ -14,14 +15,14 @@ norm = lambda s: re.sub(r'[\s\.]+', '', str(s)).upper().replace('A', 'А').repla
 W = pd.read_csv('data/wells_metrics.csv'); W['well'] = W.well_no.map(norm)
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin({2010, 2013, 2017})].copy(); L['well'] = L.well_no.map(norm)
 L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); cst = g[(g['nunique'] == 1) & (g['count'] > 6)][['year', 'well']].assign(c=1)
+g = rule1_table(L, ['year', 'well']); cst = g[g['const']][['year', 'well']].assign(c=1)
 L = L.merge(cst, on=['year', 'well'], how='left'); L = L[L.c.isna()]
 ann = L.groupby(['well', 'year'])['level'].mean().unstack(); sen, mkp = {}, {}
 for w in ann.index:
     s = ann.loc[w].dropna()
     if len(s) >= 8: sen[w] = stats.theilslopes(s.values, s.index)[0]; mkp[w] = mk.original_test(s.values).p
 W['sen'] = W.well.map(sen); W['mkp'] = W.well.map(mkp)
-D = W.dropna(subset=['level_2019_2024_m']).copy(); D['ldist'] = np.log10(D.dist_collector_m + 10); D['dens'] = D.collector_len_1km_m / 1000
+D = W.dropna(subset=['level_2019_2025_m']).copy(); D['ldist'] = np.log10(D.dist_collector_m + 10); D['dens'] = D.collector_len_1km_m / 1000
 R = {}
 
 def weights(xy, k=8):
@@ -37,7 +38,7 @@ def block_boot(df, x, y, cell=2000, B=2000):
         idx = np.concatenate([groups[j] for j in rng.integers(0, len(groups), len(groups))])
         q = df.loc[idx]; out.append(stats.spearmanr(q[x], q[y])[0])
     return np.nanpercentile(out, [2.5, 97.5]), len(groups)
-for name, sub, y, xs in [('level', D, 'level_2019_2024_m', ['dist_collector_m', 'collector_len_1km_m']),
+for name, sub, y, xs in [('level', D, 'level_2019_2025_m', ['dist_collector_m', 'collector_len_1km_m']),
                          ('summer', D.dropna(subset=['level_summer_m']), 'level_summer_m', ['dist_collector_m', 'collector_len_1km_m']),
                          ('trend', D.dropna(subset=['sen']), 'sen', ['dist_collector_m', 'collector_len_1km_m'])]:
     sub = sub.reset_index(drop=True); nb = weights(sub[['x_utm43', 'y_utm43']].values)
@@ -56,7 +57,7 @@ for name, sub, y, xs in [('level', D, 'level_2019_2024_m', ['dist_collector_m', 
 # massivlar ichidagi testlar: BH-FDR
 pv = []
 for m, q in D.groupby('massif_map'):
-    if len(q) >= 8: rho, p = stats.spearmanr(q.dist_collector_m, q.level_2019_2024_m); pv.append((m, len(q), round(rho, 2), p))
+    if len(q) >= 8: rho, p = stats.spearmanr(q.dist_collector_m, q.level_2019_2025_m); pv.append((m, len(q), round(rho, 2), p))
 rej, padj, _, _ = multipletests([p for *_, p in pv], method='fdr_bh')
 R['within_fdr'] = [dict(massif=m, n=n, rho=r, p=round(p, 3), q=round(qq, 3), sig=bool(s)) for (m, n, r, p), qq, s in zip(pv, padj, rej)]
 # quduqlar bo'yicha MK testlari (3.2-§ dagi 122 ta quduq): kutiladigan tasodifiy natija va FDR

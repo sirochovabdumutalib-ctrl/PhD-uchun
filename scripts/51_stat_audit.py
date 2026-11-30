@@ -1,6 +1,7 @@
 """Statistik audit (statistical-analysis skill, 2-band): asosiy xulosalar uchun ishonch oraliqlari, effekt kattaliklari,
 avtokorrelyatsiyaga chidamli trend testlari, regressiya diagnostikasi, ko'p testlar tuzatishi.
 Chiqish: results/stat_audit.json"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import re, json, numpy as np, pandas as pd, warnings, pymannkendall as mk
 from scipy import stats
 import statsmodels.formula.api as smf
@@ -14,7 +15,7 @@ def fz(r, n):  # Spearman uchun Fisher z oralig'i (Bonett–Wright standart xato
 # --- A. barqaror panel trendi (3.2-§)
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin({2010, 2013, 2017})].copy(); L['well'] = L.well_no.map(norm)
 L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); cst = g[(g['nunique'] == 1) & (g['count'] > 6)][['year', 'well']].assign(c=1)
+g = rule1_table(L, ['year', 'well']); cst = g[g['const']][['year', 'well']].assign(c=1)
 L = L.merge(cst, on=['year', 'well'], how='left'); L = L[L.c.isna()]
 yrs = sorted(L.year.unique()); ann = L.groupby(['well', 'year'])['level'].mean().unstack()
 panel = [w for w in ann.index if ann.loc[w, yrs].notna().all() and w not in set(cst.well)]; s = ann.loc[panel, yrs].mean()
@@ -48,7 +49,7 @@ R['region']['partial_sen_level_given_valid'] = dict(r=round(pr[0], 2), p=round(p
 # --- C. 3.4-§: sath, tarmoq; "to'rt baravar" tezlik farqi
 W = pd.read_csv('data/wells_metrics.csv'); W['well'] = W.well_no.map(norm)
 sen = {w: stats.theilslopes(ann.loc[w].dropna().values, ann.loc[w].dropna().index)[0] for w in ann.index if ann.loc[w].notna().sum() >= 8}
-W['sen'] = W.well.map(sen); Tn = W.dropna(subset=['sen', 'level_2019_2024_m'])
+W['sen'] = W.well.map(sen); Tn = W.dropna(subset=['sen', 'level_2019_2025_m'])
 near, far = Tn[Tn.dist_collector_m < 150].sen.values, Tn[Tn.dist_collector_m >= 800].sen.values
 bd, br = [], []
 for _ in range(5000):
@@ -57,14 +58,14 @@ u = stats.mannwhitneyu(far, near)
 R['near_far_trend'] = dict(n_near=len(near), n_far=len(far), med_near_cm=round(np.median(near) * 100, 1), med_far_cm=round(np.median(far) * 100, 1),
                            diff_cm=round((np.median(far) - np.median(near)) * 100, 1), diff_ci_cm=[round(float(np.percentile(bd, 2.5)) * 100, 1), round(float(np.percentile(bd, 97.5)) * 100, 1)],
                            mwu_p=round(u.pvalue, 4), rank_biserial=round(1 - 2 * u.statistic / (len(near) * len(far)) * -1 - 1 + 0, 2) if False else round(2 * u.statistic / (len(near) * len(far)) - 1, 2))
-D = W.dropna(subset=['level_2019_2024_m']); R['level_rho'] = {k: dict(rho=round(stats.spearmanr(D[k], D.level_2019_2024_m)[0], 2), ci=fz(stats.spearmanr(D[k], D.level_2019_2024_m)[0], len(D)), n=len(D))
+D = W.dropna(subset=['level_2019_2025_m']); R['level_rho'] = {k: dict(rho=round(stats.spearmanr(D[k], D.level_2019_2025_m)[0], 2), ci=fz(stats.spearmanr(D[k], D.level_2019_2025_m)[0], len(D)), n=len(D))
                                                             for k in ('dist_collector_m', 'collector_len_1km_m', 'dist_canal_m')}
 # --- D. 30-ilova regressiyalari: diagnostika
 A = pd.read_csv('data/gw_annual.csv'); A['well'] = A.well_no.map(norm); W['z'] = W.well.map(A[A.z_m.notna()].groupby('well').z_m.last())
-Dm = W.dropna(subset=['level_2019_2024_m', 'z']).copy(); Dm['ldist'] = np.log10(Dm.dist_collector_m + 10); Dm['dens'] = Dm.collector_len_1km_m / 1000; Dm['lcan'] = np.log10(Dm.dist_canal_m + 10)
+Dm = W.dropna(subset=['level_2019_2025_m', 'z']).copy(); Dm['ldist'] = np.log10(Dm.dist_collector_m + 10); Dm['dens'] = Dm.collector_len_1km_m / 1000; Dm['lcan'] = np.log10(Dm.dist_canal_m + 10)
 R['regression'] = {}
-for nm, f, xs in [('m1', 'level_2019_2024_m ~ ldist + lcan + z', ['ldist', 'lcan', 'z']), ('m2', 'level_2019_2024_m ~ dens + lcan + z', ['dens', 'lcan', 'z']),
-                  ('m1_log', 'np.log(level_2019_2024_m) ~ ldist + lcan + z', ['ldist', 'lcan', 'z'])]:
+for nm, f, xs in [('m1', 'level_2019_2025_m ~ ldist + lcan + z', ['ldist', 'lcan', 'z']), ('m2', 'level_2019_2025_m ~ dens + lcan + z', ['dens', 'lcan', 'z']),
+                  ('m1_log', 'np.log(level_2019_2025_m) ~ ldist + lcan + z', ['ldist', 'lcan', 'z'])]:
     m = smf.ols(f, Dm).fit(); X = m.model.exog; infl = m.get_influence(); cook = infl.cooks_distance[0]
     mh = m.get_robustcov_results('HC3'); k = xs[0]; i = list(m.params.index).index(k)
     keep = cook < 4 / len(Dm); mr = smf.ols(f, Dm[keep]).fit(cov_type='HC3')

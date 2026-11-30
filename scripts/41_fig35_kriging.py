@@ -1,4 +1,4 @@
-"""3.5-rasm (3.3-§): 2019–2024-yillardagi o'rtacha sizot suvi sathining oddiy kriging xaritasi (a) va bahoning standart xatosi (b).
+"""3.5-rasm (3.3-§): 2019–2025-yillardagi o'rtacha sizot suvi sathining oddiy kriging xaritasi (a) va bahoning standart xatosi (b).
 Kriging 18-skript bilan bir xil: eksponensial variogramma (fitv), panjara 150 m, ko'rsatish hududi — eng yaqin quduqqacha ≤ 1,5 km.
 Chiqish: figures/fig35_kriging.{png,pdf}, results/fig35_stats.json"""
 import os, sys, json, warnings
@@ -31,7 +31,7 @@ def krige(var):
     return x, y, v, P, gx, gy, GX, GY, np.asarray(Z), np.sqrt(np.asarray(S2)), dmin
 
 if __name__ == '__main__':
-    x, y, v, P, gx, gy, GX, GY, Z, SE, dmin = krige('level_2019_2024_m')
+    x, y, v, P, gx, gy, GX, GY, Z, SE, dmin = krige('level_2019_2025_m')
     dist = load('district'); M = massifs()
     near = dmin <= 1500; ind = contains_xy(dist.geometry.iloc[0], GX, GY); show = near & ind
     st = dict(params=dict(psill=round(P[0], 3), range_m=round(P[1]), nugget=round(P[2], 3)),
@@ -82,7 +82,7 @@ if __name__ == '__main__':
             p = label_point(r.geometry, np.c_[x, y]); label_halo(a.text(p.x, p.y, r['name'], ha='center', va='center', fontsize=5.1, weight='bold', color='#222', zorder=25), 1.8)
         north_arrow(a, x=.92, y=.86, size=.07); scale_bar(a, 5, x=.05, y=.035, segs=5, fs=5.6)
     ax1.text(.03, .985, 'a', transform=ax1.transAxes, fontsize=10, weight='bold', va='top'); ax2.text(.03, .985, 'b', transform=ax2.transAxes, fontsize=10, weight='bold', va='top')
-    for a_x, cmap_, norm_, ticks, ttl in ((.35, cmapA, normA, LV[:-1], 'Sizot suvi sathi (2019–2024-yillar oʻrtachasi), m'),
+    for a_x, cmap_, norm_, ticks, ttl in ((.35, cmapA, normA, LV[:-1], 'Sizot suvi sathi (2019–2025-yillar oʻrtachasi), m'),
                                           (.35 + PW + .5, cmapB, normB, LS[:-1], 'Bahoning standart xatosi, m')):
         cax = add_axes_cm(fig, a_x + .3, BM + .75, PW - .6, .22, FW, FH)
         cb = fig.colorbar(mpl.cm.ScalarMappable(norm=norm_, cmap=cmap_), cax=cax, orientation='horizontal', ticks=ticks, spacing='uniform')
@@ -92,9 +92,9 @@ if __name__ == '__main__':
              + f'\n{len(v)} ta quduq (nuqtalar). Xarita eng yaqin quduqqacha 1,5 km dan oshmaydigan va tuman ichidagi hudud uchun koʻrsatilgan (tuman maydonining {st["district_mask"]["cover"] * 100:.0f} foizi). Chiziqlar — kollektorlar.',
              fontsize=5.0, color='#555', ha='left', va='bottom')
     rep = export(fig, 'figures/fig35_kriging', provenance={
-        'raw_data': ['data/wells_metrics.csv (level_2019_2024_m)', 'gis/collectors.geojson', 'gis/district.geojson', 'gis/massifs.geojson'],
+        'raw_data': ['data/wells_metrics.csv (level_2019_2025_m)', 'gis/collectors.geojson', 'gis/district.geojson', 'gis/massifs.geojson'],
         'transformations': ['ordinary kriging, exponential variogram fitted as in script 18', 'grid 150 m; display where nearest well <=1.5 km and inside district',
                             'classes: level 0.5 m; SE 0.05 m'], 'stats': st},
-        alt_text=f"""Ikki panelli xarita. a — 2019–2024-yillardagi oʻrtacha sizot suvi sathining kriging xaritasi: sath {st['district_mask']['zmin']:.2f}–{st['district_mask']['zmax']:.2f} m; sayoz sath (qizil, 2 m dan sayoz)
+        alt_text=f"""Ikki panelli xarita. a — 2019–2025-yillardagi oʻrtacha sizot suvi sathining kriging xaritasi: sath {st['district_mask']['zmin']:.2f}–{st['district_mask']['zmax']:.2f} m; sayoz sath (qizil, 2 m dan sayoz)
 shimoliy-sharqdan janubi-gʻarbga choʻzilgan, kollektorlar zich hududda; chuqur sath (sariq) janub va sharqda. b — bahoning standart xatosi
 {st['district_mask']['se_min']:.2f}–{st['district_mask']['se_max']:.2f} m; quduqlar siyrak chekka hududlarda eng katta.""")

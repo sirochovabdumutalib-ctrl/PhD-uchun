@@ -5,17 +5,17 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/map2_data_quality.pdf",
-      "size_bytes": 2202637
+      "size_bytes": 2201792
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/map2_data_quality.png",
-      "size_bytes": 3355617
+      "size_bytes": 3368668
     }
   ],
   "provenance": {
-    "missing_data": "6 wells without passport depth shown as open grey circles; 5 negative margins shown as separate class",
+    "missing_data": "12 wells without passport depth shown as open grey circles; 7 negative margins shown as separate class",
     "per_well_table": "results/map2_wells.csv",
     "raw_data": [
       "data/gw_levels_long.csv",
@@ -31,7 +31,7 @@
       "values >20 divided by 100 (cm->m)",
       "well-year flagged invalid if all >6 decadal values identical",
       "valid share = 1 - flagged/total per well",
-      "margin = passport depth - mean valid level 2019-2024",
+      "margin = passport depth - mean valid level 2019-2025",
       "classes: a {<50,50-75,75-90,90-99.9,100}; b {<0,0-0.5,0.5-1,1-1.5,1.5-2,>2}"
     ]
   },

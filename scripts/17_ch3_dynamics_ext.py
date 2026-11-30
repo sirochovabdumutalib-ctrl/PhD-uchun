@@ -1,5 +1,6 @@
 """3.2-§ kengaytirilgan: massivlar bo'yicha tendensiya, kesilgan qiymatlarga sezgirlik, quduqlar bo'yicha Sen qiyaligi xaritasi,
 massivlar bo'yicha mavsumiy yo'l. Chiqish: results/ch3_dyn_ext.json, figures/ch3_trend_map.png, figures/ch3_season_massif.png"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import re, json, numpy as np, pandas as pd, pymannkendall as mk, warnings, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from scipy import stats
 from pyproj import Transformer
@@ -7,7 +8,7 @@ warnings.filterwarnings('ignore')
 norm = lambda s: re.sub(r'[\s\.]+', '', str(s)).upper().replace('A', 'А').replace('B', 'Б').replace('ПЕЗ', 'ПЗ')
 EX = {2010, 2013, 2017}
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin(EX)].copy(); L['well'] = L.well_no.map(norm); L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); cst = g[(g['nunique'] == 1) & (g['count'] > 6)][['year', 'well']].assign(c=1)
+g = rule1_table(L, ['year', 'well']); cst = g[g['const']][['year', 'well']].assign(c=1)
 L = L.merge(cst, on=['year', 'well'], how='left'); L = L[L.c.isna()]
 P = pd.read_csv('data/wells_passport.csv'); P['well'] = P.well_no.map(norm); P['depth'] = pd.to_numeric(P.depth_cm, errors='coerce') / 100
 L = L.merge(P[['well', 'depth']].drop_duplicates('well'), on='well', how='left'); L['cens'] = L.depth.notna() & (L.level >= L.depth - 0.1)
@@ -32,17 +33,21 @@ for w in ann.index:
     s = ann.loc[w].dropna()
     if len(s) >= 8:
         t = mk.original_test(s.values); rows.append(dict(well=w, n=len(s), sen=stats.theilslopes(s.values, s.index)[0], p=t.p, sig=t.h, massif=mas.get(w)))
-T = pd.DataFrame(rows); T = T.merge(M[['well', 'x_utm43', 'y_utm43', 'dist_collector_m', 'level_2019_2024_m']], on='well', how='left')
+T = pd.DataFrame(rows)
+from statsmodels.stats.multitest import multipletests as _mt
+_bh = _mt(T.p.values, method='fdr_bh')[0] if 'p' in T else np.zeros(len(T), bool)
+R['wells_trend_bh'] = dict(deep=int((_bh & (T.sen > 0).values).sum()), shallow=int((_bh & (T.sen < 0).values).sum()))
+T = T.merge(M[['well', 'x_utm43', 'y_utm43', 'dist_collector_m', 'level_2019_2025_m']], on='well', how='left')
 R['wells_trend'] = dict(n=len(T), deep=int((T.sen > 0).sum()), shallow=int((T.sen < 0).sum()), sig_deep=int(((T.sen > 0) & T.sig).sum()), sig_shallow=int(((T.sen < 0) & T.sig).sum()),
                         sen_median=round(T.sen.median(), 4), sen_q25=round(T.sen.quantile(.25), 4), sen_q75=round(T.sen.quantile(.75), 4),
-                        rho_sen_dist=[round(x, 3) for x in stats.spearmanr(T.sen, T.dist_collector_m, nan_policy='omit')], rho_sen_level=[round(x, 3) for x in stats.spearmanr(T.sen, T.level_2019_2024_m, nan_policy='omit')])
+                        rho_sen_dist=[round(x, 3) for x in stats.spearmanr(T.sen, T.dist_collector_m, nan_policy='omit')], rho_sen_level=[round(x, 3) for x in stats.spearmanr(T.sen, T.level_2019_2025_m, nan_policy='omit')])
 R['wells_trend_by_massif'] = T.groupby('massif').agg(n=('sen', 'size'), median_sen=('sen', 'median'), share_deep=('sen', lambda s: (s > 0).mean()), sig_deep=('sig', lambda s: int((s & (T.loc[s.index, 'sen'] > 0)).sum()))).round(3).reset_index().to_dict('records')
 # seasonal by massif (panel wells)
 S = L[L.well.isin(panel)].groupby(['massif', 'decade'])['level'].mean().unstack()
 R['season_massif'] = {m: dict(amp=round(r.max() - r.min(), 2), deep_dec=int(r.idxmax()), shallow_dec=int(r.idxmin()), shallowest=round(r.min(), 2), deepest=round(r.max(), 2)) for m, r in S.iterrows()}
 # interannual: wettest/driest years by panel summer mean
 summ = L[L.well.isin(panel) & L.decade.between(19, 24)].groupby('year')['level'].mean(); R['summer_series'] = summ.round(2).to_dict(); R['summer_trend'] = trend(summ)
-for a,b,k in [(2009,2016,'pre'),(2018,2024,'post')]:
+for a,b,k in [(2009,2016,'pre'),(2018,2025,'post')]:
     q = ann.loc[panel, [y for y in yrs if a <= y <= b]].mean(); t = mk.original_test(q.values); R['sub_'+k] = dict(sen=round(stats.theilslopes(q.values, q.index)[0], 4), p=round(t.p, 3))
 json.dump(R, open('results/ch3_dyn_ext.json', 'w'), ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, 'item') else str(o))
 inv = Transformer.from_crs(32643, 4326, always_xy=True)

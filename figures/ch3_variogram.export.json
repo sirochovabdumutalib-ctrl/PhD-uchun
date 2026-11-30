@@ -5,18 +5,18 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/ch3_variogram.pdf",
-      "size_bytes": 22806
+      "size_bytes": 22691
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/ch3_variogram.png",
-      "size_bytes": 387418
+      "size_bytes": 383093
     }
   ],
   "provenance": {
     "missing_data": "—",
-    "raw_data": "data/wells_metrics.csv level_2019_2024_m (168 quduq)",
+    "raw_data": "data/wells_metrics.csv level_2019_2025_m (168 quduq)",
     "transformations": [
       "0,5 km qadamli lag sinflari",
       "model: vaznli eng kichik kvadratlar (18-skript bilan bir xil)",

@@ -5,42 +5,42 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/fig35_kriging.pdf",
-      "size_bytes": 2261479
+      "size_bytes": 2256137
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/fig35_kriging.png",
-      "size_bytes": 3105991
+      "size_bytes": 3039926
     }
   ],
   "provenance": {
     "raw_data": [
-      "data/wells_metrics.csv (level_2019_2024_m)",
+      "data/wells_metrics.csv (level_2019_2025_m)",
       "gis/collectors.geojson",
       "gis/district.geojson",
       "gis/massifs.geojson"
     ],
     "stats": {
       "district_mask": {
-        "cover": 0.824,
-        "se_max": 1.11,
-        "se_min": 0.79,
-        "sh20": 0.318,
-        "zmax": 4.52,
-        "zmin": 1.57
+        "cover": 0.807,
+        "se_max": 0.99,
+        "se_min": 0.72,
+        "sh20": 0.295,
+        "zmax": 4.31,
+        "zmin": 1.62
       },
       "params": {
-        "nugget": 0.496,
-        "psill": 2.286,
+        "nugget": 0.418,
+        "psill": 1.694,
         "range_m": 30000
       },
       "text_mask": {
-        "se_max": 1.16,
-        "se_min": 0.79,
-        "sh20": 0.314,
-        "zmax": 4.52,
-        "zmin": 1.57
+        "se_max": 1.04,
+        "se_min": 0.72,
+        "sh20": 0.293,
+        "zmax": 4.31,
+        "zmin": 1.62
       }
     },
     "transformations": [

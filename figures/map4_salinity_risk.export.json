@@ -5,17 +5,17 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/map4_salinity_risk.pdf",
-      "size_bytes": 2111138
+      "size_bytes": 2112263
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/map4_salinity_risk.png",
-      "size_bytes": 2916593
+      "size_bytes": 2923948
     }
   ],
   "provenance": {
-    "caveat": "level (2019-2024) and mineralization (2004-2010) refer to different periods",
+    "caveat": "level (2019-2025) and mineralization (2004-2010) refer to different periods",
     "check_vs_table_3.9": {
       "high_total": 56,
       "matrix_rows_ge2_15to2_lt15_x_cols_lt1_1to3_ge3": [
@@ -25,7 +25,7 @@
           0
         ],
         [
-          12,
+          10,
           24,
           3
         ],

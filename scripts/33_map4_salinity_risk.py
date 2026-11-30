@@ -1,7 +1,7 @@
 """4-xarita (3.5-§): sho'rlanish xavfi — yozgi sizot suvi sathi va minerallashuvning birgalikdagi bahosi.
 a — quduqlar: ikki o'zgaruvchili (3×3) rang shkalasi + xavf guruhi marker shakli bilan;
 b — massivlar: xavfli quduqlar ulushi (yozgi sath < 2,0 m va minerallashuv ≥ 1 g/l).
-Hisob 20_ch3_miner_ext.py bilan bir xil: minerallashuv — 2004–2010 medianasi, yozgi sath — wells_metrics.level_summer_m (2019–2024, iyul–avgust).
+Hisob 20_ch3_miner_ext.py bilan bir xil: minerallashuv — 2004–2010 medianasi, yozgi sath — wells_metrics.level_summer_m (2019–2025, iyul–avgust).
 Chiqish: figures/map4_salinity_risk.{png,pdf}, results/map4_wells.csv"""
 import os, sys, json
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, 'scripts')
@@ -83,7 +83,7 @@ h2 = [Patch(fc=c, ec='#666', lw=.4, label=l) for c, l in zip(YOR, ['< 20', '20�
 h2 += [Patch(fc='white', ec='#999', hatch='////', lw=.4, label='Minerallashuv\nmaʼlumoti yoʻq')]
 legend_box(lg2, h2, title='Xavfli quduqlar ulushi, %\n(yozgi sath < 2,0 m va ≥ 1 g/l)', loc='upper left', bbox_to_anchor=(0, 1), ncol=2, fs=5.5, borderaxespad=0)
 lg2.text(0, .2, 'Massiv yozuvida: xavfli quduqlar / minerallashuvi\nva yozgi sathi maʼlum quduqlar (ulush).', fontsize=5.3, color='#333', transform=lg2.transAxes, va='top')
-fig.text(.35 / FW, .1 / FH, 'Proyeksiya: WGS 84 / UTM 43N. Minerallashuv — 2004–2010-yillar medianasi (3.5-§ boʻyicha ishonchli davr); yozgi sath — 2019–2024-yillar, iyul–avgust. '
+fig.text(.35 / FW, .1 / FH, 'Proyeksiya: WGS 84 / UTM 43N. Minerallashuv — 2004–2010-yillar medianasi (3.5-§ boʻyicha ishonchli davr); yozgi sath — 2019–2025-yillar, iyul–avgust. '
          f'\n{len(D)} ta quduq. Ikki oʻzgaruvchili rang shkalasi — J.Stevens (3×3). Sath va minerallashuv turli davrlarga tegishli (3.5-§ dagi cheklov). Asos: Copernicus GLO-30 relyef soyasi.',
          fontsize=5.0, color='#555', ha='left', va='bottom')
 rep = export(fig, 'figures/map4_salinity_risk', provenance={
@@ -91,7 +91,7 @@ rep = export(fig, 'figures/map4_salinity_risk', provenance={
     'transformations': ['well median mineralization 2004-2010', 'bivariate classes: summer level {>=2.0, 1.5-2.0, <1.5} m x mineralization {<1, 1-3, >=3} g/l',
                         'risk: very high = level<1.5 & >=1 g/l; high = 1.5<=level<2.0 & >=1 g/l', 'massif share = high+very high / wells with both values'],
     'check_vs_table_3.9': {'matrix_rows_ge2_15to2_lt15_x_cols_lt1_1to3_ge3': xt.values.tolist(), 'high_total': int((D.risk >= 1).sum()), 'very_high': int((D.risk == 2).sum())},
-    'caveat': 'level (2019-2024) and mineralization (2004-2010) refer to different periods', 'per_well_table': 'results/map4_wells.csv'},
+    'caveat': 'level (2019-2025) and mineralization (2004-2010) refer to different periods', 'per_well_table': 'results/map4_wells.csv'},
     alt_text=f"""Ikki panelli xarita, Marhamat tumani. a — {len(D)} ta quduq ikki oʻzgaruvchili rang shkalasida: koʻk tus yozgi sathning sayozligini, qizil tus minerallashuvni bildiradi;
 uchburchaklar — juda yuqori xavf ({int((D.risk == 2).sum())} ta), romblar — yuqori xavf ({int((D.risk == 1).sum())} ta). Xavfli quduqlar shimoliy va gʻarbiy qismda
 (Z.M.Bobur, Mashʼal, Istiqlol) toʻplangan, sharqiy va janubiy massivlarda kam. b — massivlar boʻyicha xavfli quduqlar ulushi: Mashʼal va Z.M.Bobur 74–81 foiz,

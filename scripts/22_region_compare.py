@@ -1,5 +1,6 @@
 """3.6-§: Andijon viloyati tumanlari bo'yicha monitoring ma'lumotlari ishonchliligi va sizot rejimi ko'rsatkichlarini qiyoslash.
 Kirish: data/region_levels_long.csv. Chiqish: results/ch3_region.json, figures/ch3_region.png"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import json, numpy as np, pandas as pd, warnings, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from scipy import stats
 import pymannkendall as mk
@@ -16,7 +17,7 @@ for dist, D in L.groupby('district'):
             k = piv[a].index.intersection(piv[b].index)
             if len(k) > 300 and (piv[a][k] == piv[b][k]).mean() > 0.95: noind.add(b)
     E = D[~D.year.isin(noind)].copy()
-    g = E.groupby(['year', 'well_no'])['level'].agg(['nunique', 'count']).reset_index(); cst = g[(g['nunique'] == 1) & (g['count'] > 6)]
+    g = rule1_table(E, ['year', 'well_no']); cst = g[g['const']]
     E = E.merge(cst[['year', 'well_no']].assign(c=1), on=['year', 'well_no'], how='left')
     n_all = len(D); valid = E[E.c.isna()]
     rnd = (np.round(valid.level * 10) == valid.level * 10).mean()  # 1 xonali yaxlit qiymatlar ulushi
@@ -49,7 +50,7 @@ ax[0].barh(T.district, T.valid_share, color=c); ax[0].invert_yaxis(); ax[0].set_
 for _, r in T.iterrows():
     ax[1].scatter(r.summer_med, r.get('sen', np.nan) * 100 if pd.notna(r.get('sen', np.nan)) else np.nan, s=60, c='#d6604d' if r.district == 'Marhamat' else '#4393c3', edgecolor='k', lw=.5)
     ax[1].annotate(r.district, (r.summer_med, r.get('sen', np.nan) * 100 if pd.notna(r.get('sen', np.nan)) else np.nan), fontsize=7, xytext=(4, 3), textcoords='offset points')
-ax[1].axhline(0, color='#999', lw=.8); ax[1].set_xlabel('Iyul–avgustdagi sath medianasi, 2019–2023, m'); ax[1].set_ylabel('Barqaror panel bo\'yicha Sen qiyaligi, sm/yil'); ax[1].grid(alpha=.3); ax[1].set_title('b', loc='left')
+ax[1].axhline(0, color='#999', lw=.8); ax[1].set_xlabel('Iyul–avgustdagi sath medianasi, 2019–2025 (2024 yoʻq), m'); ax[1].set_ylabel('Barqaror panel bo\'yicha Sen qiyaligi, sm/yil'); ax[1].grid(alpha=.3); ax[1].set_title('b', loc='left')
 fig.tight_layout(); fig.savefig('figures/ch3_region.png', dpi=150)
 json.dump(R, open('results/ch3_region.json', 'w'), ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, 'item') else (None if o != o else str(o)))
 pd.set_option('display.width', 250); print(T.to_string()); print({k: v for k, v in R.items() if k != 'table'})

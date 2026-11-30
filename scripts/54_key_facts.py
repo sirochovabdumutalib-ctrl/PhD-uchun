@@ -9,15 +9,15 @@ c26 = J('cost_2026.json')
 F = [  # (nom, regex — 1-guruh qiymat, manba qiymati yoki None, manba izohi)
  ('Barqaror panel quduqlari', r'[Bb]arqaror panel[^.]{0,30}?\((\d+) ta quduq', dyn['panel'], 'ch3_dyn_ext.panel'),
  ('Panel boshlang\'ich sath 2009', r'2009-yildagi (\d,\d+) m dan', dyn['district']['first'], 'district.first'),
- ('Panel oxirgi sath 2024', r'2024-yilda (\d,\d+) m ga', dyn['district']['last'], 'district.last'),
+ ('Panel oxirgi sath 2025', r'2025-yilda (\d,\d+) m ga', dyn['district']['last'], 'district.last'),
  ('Mann–Kendall τ (panel)', r'τ = (0,7\d+)', dyn['district']['tau'], 'district.tau'),
  ('Sen qiyaligi, panel', r'Sen qiyaligi yiliga (0,03\d) m', round(dyn['district']['sen'], 3), 'district.sen'),
  ('Pog\'onaga uzilish p', r'Pettitt[^.]{0,80}?p = (0,0\d+)', None, '17-skript'),
  ('Sho\'rlanish xavfli quduqlar', r'(\d+) tasi\) sho\'rlanish|(\d+) ta quduq \(T-8\)|sho\'rlanish xavfi ostidagi (\d+) ta', mine['risk_total']['high'], 'risk_total.high'),
  ('Sho\'rlanish: jami quduqlar', r'(\d+) tadan \d+ tasi\) sho\'rlanish', mine['risk_n'], 'risk_n'),
- ('Yozda sayoz quduqlar ulushi, %', r'quduqlarning (\d+) foizida sath 1,5 m dan sayoz', round(39 / 167 * 100), '39/167'),
+ ('Yozda sayoz quduqlar ulushi, %', r'quduqlarning (\d+) foizida sath 1,5 m dan sayoz', round(39 / 161 * 100), '39/161'),
  ('Kriging xaritasida sayoz maydon, %', r'(\d,\d) foiz(?:ida|i)?\b[^.]{0,5}', None, ''),
- ('Ta\'mir ta\'siri, asosiy baho', r'(−0,\d+) m[^.]{0,30}95 foizlik ishonch', -0.12, '4.3-§ asosiy model'),
+ ('Ta\'mir ta\'siri, asosiy baho', r'(−0,\d+) m[^.]{0,30}95 foizlik ishonch', -0.14, '4.3-§ asosiy model (08-skript)'),
  ('Zarur quduqlar (0,20 m)', r'taxminan (\d+) ta quduq', 95, 'did_power_sim (interpolyatsiya)'),
  ('Ta\'mir narxi medianasi, mln so\'m/km', r'medianasi (\d+) mln so\'m/km', None, 'cost_2026'),
  ('Jami xarajat 2026 narxida, mlrd', r'(\d+,\d) mlrd so\'m', round(c26.get('total_2026_mln', 48176) / 1000, 1) if isinstance(c26, dict) else 48.2, 'cost_2026'),
@@ -25,7 +25,7 @@ F = [  # (nom, regex — 1-guruh qiymat, manba qiymati yoki None, manba izohi)
  ('Viloyat quduqlari', r'(2 052) ta quduq', None, ''),
  ('Kollektorlar soni', r'(\d+) ta kollektorning', 90, 'kadastr'),
  ('Joyiga bog\'lash quduqlari', r'(\d+) ta quduq (?:orqali|orqali joyiga)', 181, '04-skript'),
- ('Kuzatuv tarmog\'i to\'yinishi', r'quduqlar soni (\d+) tadan', 94, '18-skript'),
+ ('Kuzatuv tarmog\'i to\'yinishi', r'quduqlar soni (\d+) tadan', 90, '18-skript (density[3])'),
 ]
 R = {}
 for name, rx, src, note in F:

@@ -44,7 +44,7 @@ def fitv(x, y, v, model):
     p, _ = curve_fit(f, mid, gam, p0=[gam.max() - gam.min(), pr, gam.min()], sigma=sig, bounds=([0.01, 300, 0], [5, 30000, 2]), maxfev=20000)
     return [float(q) for q in p]
 R['vgm_fit'] = {}
-for var in ('level_2019_2024_m', 'level_summer_m'):
+for var in ('level_2019_2025_m', 'level_summer_m'):
     K = W.dropna(subset=[var]).copy(); x, y, v = K.x_utm43.values, K.y_utm43.values, K[var].values
     r = dict(n=len(v), mean=round(v.mean(), 3), median=round(np.median(v), 3), sd=round(v.std(), 3), skew=round(stats.skew(v), 2),
              shapiro_p=round(stats.shapiro(v).pvalue, 4), skew_log=round(stats.skew(np.log(v)), 2), shapiro_log_p=round(stats.shapiro(np.log(v)).pvalue, 4))
@@ -74,7 +74,7 @@ for var in ('level_2019_2024_m', 'level_summer_m'):
     d, j = cKDTree(np.c_[x, y]).query(np.c_[x, y], k=2); r['cv_nn'] = round(np.sqrt(((v[j[:, 1]] - v) ** 2).mean()), 3)
     r['cv_mean'] = round(np.sqrt((((v.sum() - v) / (len(v) - 1) - v) ** 2).mean()), 3)
     R[var] = r
-    if var == 'level_2019_2024_m':
+    if var == 'level_2019_2025_m':
         # anisotropy: directional semivariance at lags 0.5-5 km
         dx, dy = x[:, None] - x[None], y[:, None] - y[None]; h = np.hypot(dx, dy); g = 0.5 * (v[:, None] - v[None]) ** 2
         ang = (np.degrees(np.arctan2(dx, dy)) + 180) % 180; iu = np.triu_indices(len(v), 1)

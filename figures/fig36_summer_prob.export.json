@@ -5,60 +5,60 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/fig36_summer_prob.pdf",
-      "size_bytes": 2269831
+      "size_bytes": 2262182
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/fig36_summer_prob.png",
-      "size_bytes": 3211640
+      "size_bytes": 3193722
     }
   ],
   "provenance": {
     "check_vs_results": {
       "district": {
-        "cover": 0.824,
-        "p30": 0.402,
-        "p50": 0.011,
-        "sh15": 0.011,
-        "sh20": 0.486
+        "cover": 0.804,
+        "p30": 0.34,
+        "p50": 0.004,
+        "sh15": 0.004,
+        "sh20": 0.474
       },
       "massifs": {
         "Istiqlol": {
-          "p30": 0.551,
-          "p30_ref": 0.551,
-          "sh20": 0.605,
-          "sh20_ref": 0.605
+          "p30": 0.437,
+          "p30_ref": 0.437,
+          "sh20": 0.562,
+          "sh20_ref": 0.562
         },
         "M.Toʻjiboyev": {
-          "p30": 0.17,
-          "p30_ref": 0.17,
-          "sh20": 0.204,
-          "sh20_ref": 0.204
+          "p30": 0.158,
+          "p30_ref": 0.158,
+          "sh20": 0.22,
+          "sh20_ref": 0.22
         },
         "Mashʼal": {
-          "p30": 0.706,
-          "p30_ref": 0.706,
-          "sh20": 0.797,
-          "sh20_ref": 0.797
+          "p30": 0.663,
+          "p30_ref": 0.663,
+          "sh20": 0.809,
+          "sh20_ref": 0.809
         },
         "Paxtakor": {
-          "p30": 0.212,
-          "p30_ref": 0.212,
-          "sh20": 0.435,
-          "sh20_ref": 0.435
+          "p30": 0.127,
+          "p30_ref": 0.127,
+          "sh20": 0.428,
+          "sh20_ref": 0.428
         },
         "T.Mirzayev": {
-          "p30": 0.279,
-          "p30_ref": 0.279,
-          "sh20": 0.298,
-          "sh20_ref": 0.298
+          "p30": 0.245,
+          "p30_ref": 0.245,
+          "sh20": 0.293,
+          "sh20_ref": 0.293
         },
         "U.Qoraboyev": {
-          "p30": 0.187,
-          "p30_ref": 0.187,
-          "sh20": 0.453,
-          "sh20_ref": 0.453
+          "p30": 0.058,
+          "p30_ref": 0.058,
+          "sh20": 0.351,
+          "sh20_ref": 0.351
         },
         "Y.Oxunboboyev": {
           "p30": 0.0,
@@ -67,10 +67,10 @@
           "sh20_ref": 0.0
         },
         "Z.M.Bobur": {
-          "p30": 0.576,
-          "p30_ref": 0.576,
-          "sh20": 0.611,
-          "sh20_ref": 0.611
+          "p30": 0.478,
+          "p30_ref": 0.478,
+          "sh20": 0.582,
+          "sh20_ref": 0.582
         }
       }
     },

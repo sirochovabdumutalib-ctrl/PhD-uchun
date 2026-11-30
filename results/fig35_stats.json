@@ -1,22 +1,22 @@
 {
  "params": {
-  "psill": 2.286,
+  "psill": 1.694,
   "range_m": 30000,
-  "nugget": 0.496
+  "nugget": 0.418
  },
  "text_mask": {
-  "zmin": 1.57,
-  "zmax": 4.52,
-  "sh20": 0.314,
-  "se_min": 0.79,
-  "se_max": 1.16
+  "zmin": 1.62,
+  "zmax": 4.31,
+  "sh20": 0.293,
+  "se_min": 0.72,
+  "se_max": 1.04
  },
  "district_mask": {
-  "zmin": 1.57,
-  "zmax": 4.52,
-  "sh20": 0.318,
-  "se_min": 0.79,
-  "se_max": 1.11,
-  "cover": 0.824
+  "zmin": 1.62,
+  "zmax": 4.31,
+  "sh20": 0.295,
+  "se_min": 0.72,
+  "se_max": 0.99,
+  "cover": 0.807
  }
 }

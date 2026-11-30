@@ -70,7 +70,7 @@ for _, r in M.iterrows():
     c_ = chk[r['name']]['p30']
     label_halo(ax2.text(p.x, p.y, f"{r['name']}\n{c_ * 100:.0f} %", ha='center', va='center', fontsize=5.1, weight='bold', color='#222', zorder=25, linespacing=1.1), 1.8)
 ax1.text(.03, .985, 'a', transform=ax1.transAxes, fontsize=10, weight='bold', va='top'); ax2.text(.03, .985, 'b', transform=ax2.transAxes, fontsize=10, weight='bold', va='top')
-for a_x, cmap_, norm_, ticks, lab, ttl in ((.35, cmapA, normA, LV[:-1], [f'{t:g}'.replace('.', ',') for t in LV[:-1]], 'Iyul–avgustdagi sizot suvi sathi (2019–2024), m'),
+for a_x, cmap_, norm_, ticks, lab, ttl in ((.35, cmapA, normA, LV[:-1], [f'{t:g}'.replace('.', ',') for t in LV[:-1]], 'Iyul–avgustdagi sizot suvi sathi (2019–2025), m'),
                                            (.35 + PW + .5, cmapB, normB, LP, ['0', '0,1', '0,3', '0,5', '0,7', '1'], 'Sath 1,5 m dan sayoz boʻlish ehtimoli (qora chiziq — 0,3)')):
     cax = add_axes_cm(fig, a_x + .3, BM + .75, PW - .6, .22, FW, FH)
     cb = fig.colorbar(mpl.cm.ScalarMappable(norm=norm_, cmap=cmap_), cax=cax, orientation='horizontal', ticks=ticks, spacing='uniform')
@@ -83,6 +83,6 @@ rep = export(fig, 'figures/fig36_summer_prob', provenance={
     'raw_data': ['data/wells_metrics.csv (level_summer_m)', 'gis/collectors.geojson', 'gis/district.geojson', 'gis/massifs.geojson'],
     'transformations': ['ordinary kriging as script 18', 'P = Phi((1.5 - z)/SE)', 'display: nearest well <=1.5 km and inside district', 'massif shares: inside massif & nearest well <=1.5 km (as script 18)'],
     'check_vs_results': dict(district=tot, massifs=chk)},
-    alt_text=f"""Ikki panelli xarita. a — iyul–avgustdagi sizot suvi sathining kriging xaritasi (2019–2024): koʻp qismida sath 1,5–2,5 m, 1,5 m dan sayoz maydon juda kichik ({tot['sh15'] * 100:.1f} foiz).
+    alt_text=f"""Ikki panelli xarita. a — iyul–avgustdagi sizot suvi sathining kriging xaritasi (2019–2025): koʻp qismida sath 1,5–2,5 m, 1,5 m dan sayoz maydon juda kichik ({tot['sh15'] * 100:.1f} foiz).
 b — sathning 1,5 m dan sayoz boʻlish ehtimoli: ehtimollik 0,3 dan katta maydon tumanning {tot['p30'] * 100:.0f} foizi; Mashʼal ({chk['Mashʼal']['p30'] * 100:.0f} %), Z.M.Bobur ({chk['Z.M.Bobur']['p30'] * 100:.0f} %)
 va Istiqlol ({chk['Istiqlol']['p30'] * 100:.0f} %) massivlarida eng katta.""")

@@ -1,100 +1,100 @@
 {
  "total": {
-  "obs": 73868,
+  "obs": 80636,
   "wells": 188,
-  "const_obs": 9107,
+  "const_obs": 11959,
   "unit": 12,
-  "valid": 64761,
-  "share_valid": 87.7,
-  "with_depth": 73868,
-  "censored": 5326,
-  "censored_share_of_valid_with_depth": 8.22
+  "valid": 68677,
+  "share_valid": 85.2,
+  "with_depth": 80636,
+  "censored": 5307,
+  "censored_share_of_valid_with_depth": 7.73
  },
  "const_values": {
-  "3.0": 65,
-  "2.8": 17,
-  "3.2": 12,
+  "3.0": 77,
+  "2.8": 21,
+  "3.2": 13,
   "2.6": 12,
-  "5.4": 10,
-  "2.5": 9
+  "3.1": 12,
+  "2.5": 11
  },
- "const_near_depth_share": 52.6,
+ "const_near_depth_share": 53.1,
  "const_vs_depth": {
-  "n": 270,
-  "median_gap": 0.25
+  "n": 350,
+  "median_gap": 0.2
  },
  "by_massif": [
   {
    "massif": "З.М.Бобур",
-   "obs": 10384,
+   "obs": 11320,
    "wells": 26,
-   "const": 787,
-   "censored": 560,
-   "valid_share": 92.4,
-   "cens_share": 5.8
+   "const": 1183,
+   "censored": 607,
+   "valid_share": 89.5,
+   "cens_share": 6.0
   },
   {
    "massif": "Истиқлол",
-   "obs": 9539,
+   "obs": 10439,
    "wells": 25,
-   "const": 264,
-   "censored": 535,
-   "valid_share": 97.2,
-   "cens_share": 5.8
+   "const": 336,
+   "censored": 661,
+   "valid_share": 96.8,
+   "cens_share": 6.5
   },
   {
    "massif": "Й.Охунбобоев",
-   "obs": 2844,
+   "obs": 3096,
    "wells": 7,
-   "const": 1413,
-   "censored": 418,
-   "valid_share": 50.3,
-   "cens_share": 29.2
+   "const": 1485,
+   "censored": 561,
+   "valid_share": 52.0,
+   "cens_share": 34.8
   },
   {
    "massif": "М.Тожибоев",
-   "obs": 10154,
+   "obs": 11162,
    "wells": 28,
-   "const": 1240,
-   "censored": 940,
-   "valid_share": 87.8,
-   "cens_share": 10.5
+   "const": 1813,
+   "censored": 972,
+   "valid_share": 83.8,
+   "cens_share": 10.4
   },
   {
    "massif": "Машъал",
-   "obs": 11075,
+   "obs": 12047,
    "wells": 27,
-   "const": 231,
-   "censored": 312,
-   "valid_share": 97.9,
-   "cens_share": 2.9
+   "const": 447,
+   "censored": 243,
+   "valid_share": 96.3,
+   "cens_share": 2.1
   },
   {
    "massif": "Пахтакор",
-   "obs": 7806,
+   "obs": 8490,
    "wells": 19,
-   "const": 477,
-   "censored": 411,
-   "valid_share": 93.9,
-   "cens_share": 5.6
+   "const": 657,
+   "censored": 464,
+   "valid_share": 92.3,
+   "cens_share": 5.9
   },
   {
    "massif": "Т.Мирзаев",
-   "obs": 7414,
+   "obs": 8062,
    "wells": 18,
-   "const": 2963,
-   "censored": 927,
-   "valid_share": 60.0,
-   "cens_share": 20.8
+   "const": 3625,
+   "censored": 773,
+   "valid_share": 55.0,
+   "cens_share": 17.4
   },
   {
    "massif": "У.Қорабоев",
-   "obs": 8545,
+   "obs": 9337,
    "wells": 22,
-   "const": 1360,
-   "censored": 953,
-   "valid_share": 84.1,
-   "cens_share": 13.3
+   "const": 1969,
+   "censored": 780,
+   "valid_share": 78.9,
+   "cens_share": 10.6
   }
  ],
  "by_year": [
@@ -102,19 +102,19 @@
    "year": 2009,
    "obs": 4410,
    "wells": 132,
-   "const": 392,
-   "censored": 155,
+   "const": 644,
+   "censored": 85,
    "deep5": 0.0,
-   "valid_share": 91.1
+   "valid_share": 85.4
   },
   {
    "year": 2011,
    "obs": 4907,
    "wells": 138,
-   "const": 1044,
+   "const": 1080,
    "censored": 29,
    "deep5": 0.0,
-   "valid_share": 78.7
+   "valid_share": 78.0
   },
   {
    "year": 2012,
@@ -129,95 +129,104 @@
    "year": 2014,
    "obs": 4788,
    "wells": 137,
-   "const": 756,
-   "censored": 95,
+   "const": 900,
+   "censored": 89,
    "deep5": 0.1,
-   "valid_share": 84.2
+   "valid_share": 81.2
   },
   {
    "year": 2015,
    "obs": 4755,
    "wells": 134,
-   "const": 711,
+   "const": 819,
    "censored": 84,
    "deep5": 0.0,
-   "valid_share": 85.0
+   "valid_share": 82.8
   },
   {
    "year": 2016,
    "obs": 4508,
    "wells": 128,
-   "const": 612,
+   "const": 936,
    "censored": 137,
    "deep5": 0.0,
-   "valid_share": 86.4
+   "valid_share": 79.2
   },
   {
    "year": 2018,
    "obs": 6763,
    "wells": 188,
-   "const": 468,
-   "censored": 662,
+   "const": 648,
+   "censored": 524,
    "deep5": 3.7,
-   "valid_share": 93.1
+   "valid_share": 90.4
   },
   {
    "year": 2019,
    "obs": 6764,
    "wells": 188,
-   "const": 576,
-   "censored": 643,
+   "const": 792,
+   "censored": 469,
    "deep5": 4.0,
-   "valid_share": 91.5
+   "valid_share": 88.3
   },
   {
    "year": 2020,
    "obs": 5736,
    "wells": 188,
-   "const": 327,
-   "censored": 500,
+   "const": 341,
+   "censored": 487,
    "deep5": 3.4,
-   "valid_share": 94.3
+   "valid_share": 94.1
   },
   {
    "year": 2021,
    "obs": 6764,
    "wells": 188,
-   "const": 504,
-   "censored": 1023,
+   "const": 720,
+   "censored": 848,
    "deep5": 4.5,
-   "valid_share": 92.5
+   "valid_share": 89.4
   },
   {
    "year": 2022,
    "obs": 6768,
    "wells": 188,
-   "const": 792,
-   "censored": 691,
+   "const": 936,
+   "censored": 553,
    "deep5": 4.2,
-   "valid_share": 88.3
+   "valid_share": 86.2
   },
   {
    "year": 2023,
    "obs": 6204,
    "wells": 188,
-   "const": 693,
-   "censored": 615,
+   "const": 759,
+   "censored": 582,
    "deep5": 4.0,
-   "valid_share": 88.8
+   "valid_share": 87.8
   },
   {
    "year": 2024,
    "obs": 6768,
    "wells": 188,
-   "const": 792,
-   "censored": 657,
+   "const": 972,
+   "censored": 585,
    "deep5": 4.1,
-   "valid_share": 88.3
+   "valid_share": 85.6
+  },
+  {
+   "year": 2025,
+   "obs": 6768,
+   "wells": 188,
+   "const": 972,
+   "censored": 800,
+   "deep5": 5.3,
+   "valid_share": 85.6
   }
  ],
- "wells_ever_const": 56,
- "wells_const_ge3": 36,
+ "wells_ever_const": 61,
+ "wells_const_ge3": 44,
  "turnover": [
   {
    "year": 2011,
@@ -276,6 +285,11 @@
   },
   {
    "year": 2024,
+   "new": 0,
+   "gone": 0
+  },
+  {
+   "year": 2025,
    "new": 0,
    "gone": 0
   }

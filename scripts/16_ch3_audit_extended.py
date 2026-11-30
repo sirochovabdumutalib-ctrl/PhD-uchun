@@ -1,11 +1,12 @@
 """3.1-§ kengaytirilgan tekshiruv: massivlar va yillar bo'yicha ishonchlilik, kesilgan (quruq quduq) qiymatlar,
 tarmoq tarkibi ko'rsatkichlari. Chiqish: results/ch3_audit_ext.json, figures/ch3_audit.png"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import re, json, numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 norm = lambda s: re.sub(r'[\s\.]+', '', str(s)).upper().replace('A', 'А').replace('B', 'Б').replace('ПЕЗ', 'ПЗ')
 EXCL = {2010, 2013, 2017}
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin(EXCL)].copy(); L['well'] = L.well_no.map(norm)
 L['unit_err'] = L.level_m > 20; L['level'] = np.where(L.unit_err, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); g['const'] = (g['nunique'] == 1) & (g['count'] > 6)
+g = rule1_table(L, ['year', 'well']); g['const'] = g['const']
 L = L.merge(g[['year', 'well', 'const']], on=['year', 'well'])
 P = pd.read_csv('data/wells_passport.csv'); P['well'] = P.well_no.map(norm); P['depth_m'] = pd.to_numeric(P.depth_cm, errors='coerce') / 100
 M = pd.read_csv('data/wells_metrics.csv'); M['well'] = M.well_no.map(norm); mas = dict(zip(M.well, M.massif_map))

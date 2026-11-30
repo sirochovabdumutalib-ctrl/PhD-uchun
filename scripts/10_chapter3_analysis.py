@@ -1,5 +1,6 @@
 """III bob hisoblari: audit, ko'p yillik va mavsumiy dinamika, geostatistika, tarmoq bilan bog'liqlik.
 Chiqish: results/ch3.json, figures/ch3_*.png"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import csv, json, re, collections, numpy as np, pandas as pd, warnings
 import pymannkendall as mk, statsmodels.formula.api as smf
 from scipy import stats
@@ -19,8 +20,8 @@ for i, a in enumerate(yrs):
         if len(k) > 500 and (piv[a][k] == piv[b][k]).mean() > 0.95: copied.append((int(a), int(b)))
 COPY = {b for a, b in copied}
 unit = int((L.level_m > 20).sum()); L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count', 'mean']).reset_index()
-const = g[(g['nunique'] == 1) & (g['count'] > 6)]
+g = rule1_table(L, ['year', 'well'], extra=('mean',))
+const = g[g['const']]
 audit = pd.DataFrame({'wells': g.groupby('year').well.nunique(), 'obs': L.groupby('year').size(),
                       'const_wells': const.groupby('year').size()}).fillna(0).astype(int)
 audit['copied_from'] = [next((a for a, b in copied if b == y), '') for y in audit.index]
@@ -46,7 +47,7 @@ ws = [(w, mk.original_test(ann.loc[w, vy].values)) for w in panel]
 R['trend']['wells_deepening_sig'] = sum(1 for w, r in ws if r.h and r.slope > 0); R['trend']['wells_shallowing_sig'] = sum(1 for w, r in ws if r.h and r.slope < 0)
 R['trend']['wells_deepening_any'] = sum(1 for w, r in ws if r.slope > 0); R['trend']['wells_shallowing_any'] = sum(1 for w, r in ws if r.slope < 0)
 pre, post = [y for y in vy if y <= 2016], [y for y in vy if y >= 2018]
-R['trend']['mean_2009_2016'] = round(float(ann.loc[panel, pre].mean().mean()), 3); R['trend']['mean_2018_2024'] = round(float(ann.loc[panel, post].mean().mean()), 3)
+R['trend']['mean_2009_2016'] = round(float(ann.loc[panel, pre].mean().mean()), 3); R['trend']['mean_2018_2025'] = round(float(ann.loc[panel, post].mean().mean()), 3)
 for nm, yy in (('pre', pre), ('post', post)):
     s2 = ann.loc[panel, yy].mean(); r2 = stats.linregress(yy, s2.values); R['trend'][f'slope_{nm}'] = round(float(r2.slope), 4); R['trend'][f'p_{nm}'] = round(float(r2.pvalue), 3)
 seas = C[C.well.isin(panel)].groupby('decade')['level'].mean()
@@ -60,7 +61,7 @@ ax[1].set_ylabel('Sizot suvi sathi, m'); ax[1].grid(alpha=.3); fig.tight_layout(
 # ---------- 3.3 geostatistika ----------
 W = pd.read_csv('data/wells_metrics.csv'); W['well'] = W.well_no.map(norm)
 A = pd.read_csv('data/gw_annual.csv'); A['well'] = A.well_no.map(norm); z = A[A.z_m.notna()].groupby('well').z_m.last(); W['z'] = W.well.map(z)
-K = W.dropna(subset=['level_2019_2024_m']).copy(); x, y, v = K.x_utm43.values, K.y_utm43.values, K.level_2019_2024_m.values
+K = W.dropna(subset=['level_2019_2025_m']).copy(); x, y, v = K.x_utm43.values, K.y_utm43.values, K.level_2019_2025_m.values
 res = {}
 for model in ('spherical', 'exponential', 'gaussian'):
     ok = OrdinaryKriging(x, y, v, variogram_model=model, nlags=12, enable_plotting=False)
@@ -90,15 +91,15 @@ for a, data, cm, lab in ((ax[0], Zm, 'RdYlBu', 'Sizot suvi sathi, m'), (ax[1], S
     a.scatter(x / 1000, y / 1000, s=6, c='k'); a.set_aspect(1); a.set_xlabel('X, km (UTM 43N)'); a.set_ylabel('Y, km')
 fig.tight_layout(); fig.savefig('figures/ch3_kriging.png', dpi=150)
 # ---------- 3.4 tarmoq bilan bog'liqlik ----------
-Dm = W.dropna(subset=['level_2019_2024_m', 'z']).copy(); Dm['ldist'] = np.log10(Dm.dist_collector_m + 10); Dm['dens'] = Dm.collector_len_1km_m / 1000; Dm['lcan'] = np.log10(Dm.dist_canal_m + 10)
-sp = {k: [round(float(q), 4) for q in stats.spearmanr(Dm[k], Dm.level_2019_2024_m)] for k in ('dist_collector_m', 'collector_len_1km_m', 'dist_canal_m', 'z')}
-m1 = smf.ols('level_2019_2024_m ~ ldist + lcan + z', Dm).fit(cov_type='HC3'); m2 = smf.ols('level_2019_2024_m ~ dens + lcan + z', Dm).fit(cov_type='HC3'); m0 = smf.ols('level_2019_2024_m ~ z', Dm).fit()
+Dm = W.dropna(subset=['level_2019_2025_m', 'z']).copy(); Dm['ldist'] = np.log10(Dm.dist_collector_m + 10); Dm['dens'] = Dm.collector_len_1km_m / 1000; Dm['lcan'] = np.log10(Dm.dist_canal_m + 10)
+sp = {k: [round(float(q), 4) for q in stats.spearmanr(Dm[k], Dm.level_2019_2025_m)] for k in ('dist_collector_m', 'collector_len_1km_m', 'dist_canal_m', 'z')}
+m1 = smf.ols('level_2019_2025_m ~ ldist + lcan + z', Dm).fit(cov_type='HC3'); m2 = smf.ols('level_2019_2025_m ~ dens + lcan + z', Dm).fit(cov_type='HC3'); m0 = smf.ols('level_2019_2025_m ~ z', Dm).fit()
 R['network'] = dict(n=len(Dm), spearman=sp, r2_relief_only=round(float(m0.rsquared), 3),
                     model_dist={k: [round(float(m1.params[k]), 4), round(float(m1.pvalues[k]), 4)] for k in m1.params.index}, r2_dist=round(float(m1.rsquared), 3),
                     model_dens={k: [round(float(m2.params[k]), 4), round(float(m2.pvalues[k]), 4)] for k in m2.params.index}, r2_dens=round(float(m2.rsquared), 3))
 bins = [0, 150, 400, 800, 1e5]; Dm['bin'] = pd.cut(W.loc[Dm.index, 'dist_collector_m'], bins, right=False)
-R['network']['by_distance'] = [dict(bin=str(b), n=int(len(q)), mean=round(float(q.level_2019_2024_m.mean()), 2), share_lt_1_5=round(float((q.level_2019_2024_m < 1.5).mean()), 2)) for b, q in W.dropna(subset=['level_2019_2024_m']).assign(bin=lambda d: pd.cut(d.dist_collector_m, bins, right=False)).groupby('bin')]
+R['network']['by_distance'] = [dict(bin=str(b), n=int(len(q)), mean=round(float(q.level_2019_2025_m.mean()), 2), share_lt_1_5=round(float((q.level_2019_2025_m < 1.5).mean()), 2)) for b, q in W.dropna(subset=['level_2019_2025_m']).assign(bin=lambda d: pd.cut(d.dist_collector_m, bins, right=False)).groupby('bin')]
 # massivlar bo'yicha
-R['massif'] = {k: dict(n=int(len(q)), level=round(float(q.level_2019_2024_m.mean()), 2), dist=round(float(q.dist_collector_m.mean()))) for k, q in W.dropna(subset=['level_2019_2024_m', 'massif']).groupby('massif')}
+R['massif'] = {k: dict(n=int(len(q)), level=round(float(q.level_2019_2025_m.mean()), 2), dist=round(float(q.dist_collector_m.mean()))) for k, q in W.dropna(subset=['level_2019_2025_m', 'massif']).groupby('massif')}
 json.dump(R, open('results/ch3.json', 'w'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False, indent=1)[:6000])

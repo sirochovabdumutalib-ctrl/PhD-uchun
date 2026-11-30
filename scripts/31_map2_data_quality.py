@@ -1,7 +1,8 @@
 """2-xarita (3.1-§): monitoring ma'lumotlari ishonchliligining fazoviy taqsimoti.
-a — quduqlar bo'yicha yaroqli o'lchovlar ulushi (2009–2024, mustaqil kuzatuvsiz yillar chiqarilgan);
-b — quduq chuqurligining zaxirasi: pasportdagi chuqurlik bilan 2019–2024-yillardagi o'rtacha sath orasidagi farq.
+a — quduqlar bo'yicha yaroqli o'lchovlar ulushi (2009–2025, mustaqil kuzatuvsiz yillar chiqarilgan);
+b — quduq chuqurligining zaxirasi: pasportdagi chuqurlik bilan 2019–2025-yillardagi o'rtacha sath orasidagi farq.
 Chiqish: figures/map2_data_quality.png, results/map2_wells.csv"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import os, sys
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, 'scripts')
 from carto import *
@@ -10,7 +11,7 @@ import matplotlib.colors as mcolors
 EXCL = {2010, 2013, 2017}
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin(EXCL)].copy(); L['well'] = L.well_no.map(nkey)
 L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); g['const'] = (g['nunique'] == 1) & (g['count'] > 6)
+g = rule1_table(L, ['year', 'well']); g['const'] = g['const']
 L = L.merge(g[['year', 'well', 'const']], on=['year', 'well'])
 w = L.groupby('well').agg(n=('level', 'size'), yrs=('year', 'nunique'), valid=('const', lambda s: 100 * (1 - s.mean())),
                           const_years=('const', lambda s: 0)).reset_index()
@@ -81,20 +82,20 @@ ax2.text(.03, .985, 'b', transform=ax2.transAxes, fontsize=10, weight='bold', va
 h2 = handles(['0–0,5', '0,5–1,0', '1,0–1,5', '1,5–2,0', '> 2,0'])
 h2 += [Line2D([], [], marker='X', ls='', mfc='#111', mec='white', mew=.4, ms=5.5, label=f'< 0: pasport bilan\nnomuvofiq ({len(neg)})'),
        Line2D([], [], marker='o', ls='', mfc='white', mec='#777', mew=.5, ms=3.2, label=f'Chuqurlik nomaʼlum ({len(nod)})')]
-legend_box(lg2, h2, title='Quduq tubigacha zaxira, m\n(chuqurlik − 2019–2024-yillar oʻrtacha sathi)', loc='upper left', bbox_to_anchor=(0, 1.0), ncol=2, fs=5.6, borderaxespad=0, columnspacing=1.0)
+legend_box(lg2, h2, title='Quduq tubigacha zaxira, m\n(chuqurlik − 2019–2025-yillar oʻrtacha sathi)', loc='upper left', bbox_to_anchor=(0, 1.0), ncol=2, fs=5.6, borderaxespad=0, columnspacing=1.0)
 fig.text(.35 / FW, .1 / FH, 'Proyeksiya: WGS 84 / UTM 43N. Massiv yozuvlarida: a — yaroqli oʻlchovlar ulushi (3.1-§, oʻlchovlar soni boʻyicha), b — zaxira medianasi. '
-         f'\nKuzatuv davri 2009–2024 (2010, 2013, 2017-yillar — mustaqil kuzatuvsiz, chiqarilgan); koordinatasi aniqlangan {len(w)} ta quduq. Asos: Copernicus GLO-30 relyef soyasi.',
+         f'\nKuzatuv davri 2009–2025 (2010, 2013, 2017-yillar — mustaqil kuzatuvsiz, chiqarilgan); koordinatasi aniqlangan {len(w)} ta quduq. Asos: Copernicus GLO-30 relyef soyasi.',
          fontsize=5.0, color='#555', ha='left', va='bottom')
 rep = export(fig, 'figures/map2_data_quality', provenance={
     'raw_data': ['data/gw_levels_long.csv', 'data/wells_passport.csv', 'data/wells_metrics.csv', 'data/wells_coords.csv', 'results/ch3_audit_ext.json', 'gis/*.geojson', 'gis/dem/marhamat_dem30_utm43.tif'],
     'transformations': ['years 2010, 2013, 2017 excluded (no independent observations)', 'values >20 divided by 100 (cm->m)',
                         'well-year flagged invalid if all >6 decadal values identical', 'valid share = 1 - flagged/total per well',
-                        'margin = passport depth - mean valid level 2019-2024', 'classes: a {<50,50-75,75-90,90-99.9,100}; b {<0,0-0.5,0.5-1,1-1.5,1.5-2,>2}'],
+                        'margin = passport depth - mean valid level 2019-2025', 'classes: a {<50,50-75,75-90,90-99.9,100}; b {<0,0-0.5,0.5-1,1-1.5,1.5-2,>2}'],
     'missing_data': f'{len(nod)} wells without passport depth shown as open grey circles; {len(neg)} negative margins shown as separate class',
     'per_well_table': 'results/map2_wells.csv'},
     alt_text=f"""Ikki panelli xarita, Marhamat tumani. a — {len(w)} ta kuzatuv qudugʻi yaroqli oʻlchovlar ulushi boʻyicha besh sinfda (rang va marker shakli bilan);
 qizil uchburchak va romblar (75 foizdan kam) asosan janubi-sharqdagi T.Mirzayev, Y.Oxunboboyev, M.Toʻjiboyev, U.Qoraboyev massivlarida; massivlar boʻyicha ulush
-Mashʼalda 98 foiz, Y.Oxunboboyevda 50 foiz. b — quduq tubigacha zaxira (pasportdagi chuqurlik minus 2019–2024-yillar oʻrtacha sathi): koʻp quduqlarda 1,5 m dan kam,
+Mashʼalda 98 foiz, Y.Oxunboboyevda 50 foiz. b — quduq tubigacha zaxira (pasportdagi chuqurlik minus 2019–2025-yillar oʻrtacha sathi): koʻp quduqlarda 1,5 m dan kam,
 {len(neg)} ta quduqda manfiy (pasport bilan nomuvofiq), {len(nod)} ta quduqda chuqurlik nomaʼlum.""")
 from scipy.stats import spearmanr
 m = w.dropna(subset=['margin'])

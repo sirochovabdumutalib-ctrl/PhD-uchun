@@ -1,82 +1,60 @@
 {
  "Barqaror panel quduqlari": {
-  "values": {
-   "84": [
-    "2_bob.md",
-    "3_bob.md",
-    "5_xulosa.md",
-    "6_ilovalar.md"
-   ]
-  },
-  "source": 84,
+  "values": {},
+  "source": 79,
   "source_note": "ch3_dyn_ext.panel",
   "consistent": true,
-  "matches_source": true
+  "matches_source": null
  },
  "Panel boshlang'ich sath 2009": {
   "values": {
-   "1,60": [
+   "1,57": [
     "3_bob.md",
     "5_xulosa.md"
-   ],
-   "1,89": [
-    "3_bob.md"
    ]
   },
-  "source": 1.6,
+  "source": 1.57,
   "source_note": "district.first",
-  "consistent": false,
-  "matches_source": false
+  "consistent": true,
+  "matches_source": true
  },
- "Panel oxirgi sath 2024": {
+ "Panel oxirgi sath 2025": {
   "values": {
-   "1,99": [
+   "2,05": [
     "3_bob.md",
     "5_xulosa.md"
    ],
-   "2,47": [
+   "1,87": [
     "3_bob.md"
    ]
   },
-  "source": 1.99,
+  "source": 2.05,
   "source_note": "district.last",
   "consistent": false,
   "matches_source": false
  },
  "Mann–Kendall τ (panel)": {
-  "values": {
-   "0,744": [
-    "3_bob.md",
-    "5_xulosa.md"
-   ],
-   "0,718": [
-    "3_bob.md"
-   ]
-  },
-  "source": 0.744,
+  "values": {},
+  "source": 0.802,
   "source_note": "district.tau",
-  "consistent": false,
-  "matches_source": false
+  "consistent": true,
+  "matches_source": null
  },
  "Sen qiyaligi, panel": {
   "values": {
-   "0,033": [
-    "3_bob.md"
-   ],
-   "0,031": [
+   "0,037": [
     "3_bob.md"
    ]
   },
-  "source": 0.033,
+  "source": 0.037,
   "source_note": "district.sen",
-  "consistent": false,
+  "consistent": true,
   "matches_source": true
  },
  "Pog'onaga uzilish p": {
   "values": {
-   "0,023": [
-    "3_bob.md",
-    "5_xulosa.md"
+   "0,018": [
+    "3_bob.md"
    ]
   },
   "source": null,
@@ -90,7 +68,6 @@
     "0_kirish.md",
     "3_bob.md",
     "4_bob.md",
-    "5_xulosa.md",
     "6_ilovalar.md"
    ]
   },
@@ -101,12 +78,11 @@
  },
  "Sho'rlanish: jami quduqlar": {
   "values": {
-   "113": [
-    "3_bob.md",
-    "5_xulosa.md"
+   "111": [
+    "3_bob.md"
    ]
   },
-  "source": 113,
+  "source": 111,
   "source_note": "risk_n",
   "consistent": true,
   "matches_source": true
@@ -116,21 +92,20 @@
    "19": [
     "2_bob.md"
    ],
-   "23": [
+   "24": [
     "3_bob.md",
     "5_xulosa.md"
    ]
   },
-  "source": 23,
-  "source_note": "39/167",
+  "source": 24,
+  "source_note": "39/161",
   "consistent": false,
   "matches_source": false
  },
  "Kriging xaritasida sayoz maydon, %": {
   "values": {
    "3,5": [
-    "2_bob.md",
-    "3_bob.md"
+    "2_bob.md"
    ],
    "1,6": [
     "2_bob.md"
@@ -141,7 +116,7 @@
    "9,2": [
     "2_bob.md"
    ],
-   "8,2": [
+   "7,7": [
     "3_bob.md",
     "5_xulosa.md",
     "6_ilovalar.md"
@@ -149,23 +124,27 @@
    "0,1": [
     "3_bob.md"
    ],
-   "1,5": [
+   "2,6": [
     "3_bob.md"
    ],
-   "1,7": [
+   "6,1": [
     "3_bob.md"
    ],
-   "7,9": [
+   "5,2": [
     "3_bob.md",
     "5_xulosa.md"
    ],
-   "9,7": [
-    "3_bob.md"
-   ],
-   "0,7": [
+   "3,4": [
     "3_bob.md"
    ],
    "0,4": [
+    "3_bob.md",
+    "5_xulosa.md"
+   ],
+   "9,1": [
+    "3_bob.md"
+   ],
+   "0,7": [
     "3_bob.md"
    ],
    "8,8": [
@@ -174,20 +153,14 @@
    "0,2": [
     "3_bob.md"
    ],
-   "1,9": [
-    "3_bob.md"
-   ],
-   "1,1": [
-    "3_bob.md",
-    "5_xulosa.md"
-   ],
-   "9,5": [
-    "4_bob.md"
-   ],
    "4,7": [
+    "3_bob.md",
     "4_bob.md",
     "5_xulosa.md",
     "6_ilovalar.md"
+   ],
+   "9,5": [
+    "4_bob.md"
    ],
    "6,6": [
     "4_bob.md"
@@ -202,9 +175,7 @@
     "4_bob.md"
    ],
    "4,8": [
-    "4_bob.md"
-   ],
-   "2,1": [
+    "4_bob.md",
     "6_ilovalar.md"
    ]
   },
@@ -215,13 +186,12 @@
  },
  "Ta'mir ta'siri, asosiy baho": {
   "values": {
-   "−0,12": [
-    "4_bob.md",
-    "5_xulosa.md"
+   "−0,14": [
+    "4_bob.md"
    ]
   },
-  "source": -0.12,
-  "source_note": "4.3-§ asosiy model",
+  "source": -0.14,
+  "source_note": "4.3-§ asosiy model (08-skript)",
   "consistent": true,
   "matches_source": true
  },
@@ -239,12 +209,10 @@
  },
  "Ta'mir narxi medianasi, mln so'm/km": {
   "values": {
-   "349": [
-    "0_kirish.md",
-    "4_bob.md",
-    "5_xulosa.md"
-   ],
    "586": [
+    "4_bob.md"
+   ],
+   "348": [
     "4_bob.md"
    ]
   },
@@ -277,24 +245,21 @@
  },
  "Viloyat ρ (o'zgarmas qator–sath)": {
   "values": {
-   "0,85": [
+   "0,82": [
     "3_bob.md",
-    "5_xulosa.md",
     "6_ilovalar.md"
+   ],
+   "0,84": [
+    "3_bob.md"
    ]
   },
   "source": null,
   "source_note": "ch3_region",
-  "consistent": true,
+  "consistent": false,
   "matches_source": null
  },
  "Viloyat quduqlari": {
-  "values": {
-   "2 052": [
-    "3_bob.md",
-    "5_xulosa.md"
-   ]
-  },
+  "values": {},
   "source": null,
   "source_note": "",
   "consistent": true,
@@ -333,12 +298,12 @@
  },
  "Kuzatuv tarmog'i to'yinishi": {
   "values": {
-   "94": [
+   "90": [
     "3_bob.md"
    ]
   },
-  "source": 94,
-  "source_note": "18-skript",
+  "source": 90,
+  "source_note": "18-skript (density[3])",
   "consistent": true,
   "matches_source": true
  }

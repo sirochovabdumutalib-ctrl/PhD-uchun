@@ -181,7 +181,7 @@ meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullar
 
 mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash;
 
-monitoring ma’lumotlarini tekshirish tartibini ishlab chiqish, 2009–2024-yillar (2025-yil bahori bilan) kuzatuv ma’lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
+monitoring ma’lumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv ma’lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
 
 tekshirilgan ma’lumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar bo’yicha o’zgarishini massivlar va quduqlar kesimida aniqlash, sayoz sath va sho’rlanish xavfi yuqori hududlarni ajratish;
 

@@ -2,6 +2,7 @@
 Har bir rasm mavjud natija fayllaridan yoki xom ma'lumotdan eski skriptdagi bir xil hisob bilan olinadi; raqamlar o'zgarmaydi.
 Ishlatish: python3 scripts/60_charts.py [nom ...]   (nomlar: climate georef audit density dynamics variogram network season hydraulic event massif costs)
 Chiqish: figures/<eski nom>.{pdf,png,export.json,alt.txt}"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import os, sys, re, json
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, 'scripts')
 import numpy as np, pandas as pd
@@ -68,7 +69,7 @@ def audit():
 
 
 def density():
-    G = J('ch3_geo_ext'); d = pd.DataFrame(G['density']); cv = G['level_2019_2024_m']['cv_mean']
+    G = J('ch3_geo_ext'); d = pd.DataFrame(G['density']); cv = G['level_2019_2025_m']['cv_mean']
     f, a = fig(W_FULL * .62, 6.5)
     a.errorbar(d.n, d.rmse, yerr=d.rmse_sd, fmt='o-', color=OI['blue'], ms=3.5, capsize=2.5, lw=1.1, label='Kriging xatosi (±1 SD, 40 takror)')
     a.axhline(cv, color=OI['verm'], ls='--', lw=1, label=f'Hududiy oʻrtacha bilan baho ({fmt(cv,2)} m)')
@@ -99,7 +100,7 @@ def dynamics():
 
 
 def variogram():
-    W = pd.read_csv('data/wells_metrics.csv').dropna(subset=['level_2019_2024_m']); x, y, v = W.x_utm43.values, W.y_utm43.values, W.level_2019_2024_m.values
+    W = pd.read_csv('data/wells_metrics.csv').dropna(subset=['level_2019_2025_m']); x, y, v = W.x_utm43.values, W.y_utm43.values, W.level_2019_2025_m.values
     VG = {'exponential': lambda h, ps, r, n: n + ps * (1 - np.exp(-h / r)), 'spherical': lambda h, ps, r, n: n + ps * np.where(h < r, 1.5 * h / r - .5 * (h / r) ** 3, 1.0)}
     dx, dy = x[:, None] - x[None], y[:, None] - y[None]; h = np.hypot(dx, dy); g = .5 * (v[:, None] - v[None]) ** 2
     ang = (np.degrees(np.arctan2(dx, dy)) + 180) % 180; iu = np.triu_indices(len(v), 1); h, g, ang = h[iu], g[iu], ang[iu]
@@ -125,20 +126,20 @@ def variogram():
         vv = [g[m & (h > lags[k]) & (h <= lags[k + 1])].mean() for k in range(len(lags) - 1)]
         b.plot(mid / 1000, vv, marker=MARK7[i], ls=LS7[i], color=SEQ7[i], ms=3, lw=1, label=nm)
     b.set_xlabel('Masofa, km'); b.legend(loc='upper left', ncol=2); axes_commas(b, x=True); b.tick_params(labelleft=True); panel(b, 'b')
-    export(f, 'figures/ch3_variogram', dict(raw_data='data/wells_metrics.csv level_2019_2024_m (168 quduq)', transformations=['0,5 km qadamli lag sinflari', 'model: vaznli eng kichik kvadratlar (18-skript bilan bir xil)', 'yoʻnalishlar ±22,5°'],
+    export(f, 'figures/ch3_variogram', dict(raw_data='data/wells_metrics.csv level_2019_2025_m (168 quduq)', transformations=['0,5 km qadamli lag sinflari', 'model: vaznli eng kichik kvadratlar (18-skript bilan bir xil)', 'yoʻnalishlar ±22,5°'],
            uncertainty='—', missing_data='—'),
-           'a — 2019–2024-yillardagi oʻrtacha sath boʻyicha empirik yarimvariogramma, eksponensial va sferik modellar; nagget umumiy dispersiyaning qariyb yarmiga teng. '
+           'a — 2019–2025-yillardagi oʻrtacha sath boʻyicha empirik yarimvariogramma, eksponensial va sferik modellar; nagget umumiy dispersiyaning qariyb yarmiga teng. '
            'b — toʻrt yoʻnalish boʻyicha yarimvariogrammalar: 5 km gacha yoʻnalishlar orasida tizimli farq yoʻq, yaʼni anizotropiya kuchsiz.')
 
 
 def network():
-    W = pd.read_csv('data/wells_metrics.csv').dropna(subset=['level_2019_2024_m']); N = J('ch3_net_ext'); bp = N['segmented']['bp']
-    X = np.c_[np.ones(len(W)), np.minimum(W.dist_collector_m, bp), np.maximum(W.dist_collector_m - bp, 0)]; b0 = np.linalg.lstsq(X, W.level_2019_2024_m.values, rcond=None)[0]
+    W = pd.read_csv('data/wells_metrics.csv').dropna(subset=['level_2019_2025_m']); N = J('ch3_net_ext'); bp = N['segmented']['bp']
+    X = np.c_[np.ones(len(W)), np.minimum(W.dist_collector_m, bp), np.maximum(W.dist_collector_m - bp, 0)]; b0 = np.linalg.lstsq(X, W.level_2019_2025_m.values, rcond=None)[0]
     f, ax = fig(W_FULL, 6.3, ncols=3, gridspec_kw=dict(width_ratios=[1.3, 1, 1]))
-    a = ax[0]; a.scatter(W.dist_collector_m, W.level_2019_2024_m, s=6, color=OI['blue'], alpha=.65, lw=0)
+    a = ax[0]; a.scatter(W.dist_collector_m, W.level_2019_2025_m, s=6, color=OI['blue'], alpha=.65, lw=0)
     xs = np.linspace(0, W.dist_collector_m.max(), 300); a.plot(xs, b0[0] + b0[1] * np.minimum(xs, bp) + b0[2] * np.maximum(xs - bp, 0), '-', color=OI['verm'], lw=1.4)
-    a.axvline(bp, color=OI['verm'], ls=':', lw=.9); a.text(bp + 60, W.level_2019_2024_m.max() * .97, f'{bp} m', color=OI['verm'], fontsize=6.5)
-    a.invert_yaxis(); a.set_xlabel('Kollektorgacha masofa, m'); a.set_ylabel('Sath, 2019–2024-yillar oʻrtachasi, m'); axes_commas(a); a.xaxis.set_major_formatter(lambda v, _: f'{v:.0f}'); panel(a, 'a')
+    a.axvline(bp, color=OI['verm'], ls=':', lw=.9); a.text(bp + 60, W.level_2019_2025_m.max() * .97, f'{bp} m', color=OI['verm'], fontsize=6.5)
+    a.invert_yaxis(); a.set_xlabel('Kollektorgacha masofa, m'); a.set_ylabel('Sath, 2019–2025-yillar oʻrtachasi, m'); axes_commas(a); a.xaxis.set_major_formatter(lambda v, _: f'{v:.0f}'); panel(a, 'a')
     sb = pd.DataFrame(N['season_by_dist']); lab = ['0–150', '150–400', '400–800', '>800']; xi = np.arange(4)
     b = ax[1]; b.bar(xi - .2, sb.winter, .4, color=OI['sky'], label='Yanvar–fevral'); b.bar(xi + .2, sb.summer, .4, color=OI['blue'], hatch='///', edgecolor='white', lw=0, label='Iyul–avgust')
     b.set_xticks(xi, lab, rotation=30, ha='right'); b.set_ylim(sb.winter.max() * 1.25, 0); b.set_xlabel('Kollektorgacha masofa, m'); b.set_ylabel('Sath, m'); axes_commas(b); b.legend(loc='lower left'); panel(b, 'b')
@@ -155,7 +156,7 @@ def network():
 def season():
     EX = {2010, 2013, 2017}
     L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin(EX)].copy(); L['well'] = L.well_no.map(norm); L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-    g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); cst = g[(g['nunique'] == 1) & (g['count'] > 6)][['year', 'well']].assign(c=1)
+    g = rule1_table(L, ['year', 'well']); cst = g[g['const']][['year', 'well']].assign(c=1)
     L = L.merge(cst, on=['year', 'well'], how='left'); L = L[L.c.isna()]
     M = pd.read_csv('data/wells_metrics.csv'); M['well'] = M.well_no.map(norm); L['massif'] = L.well.map(dict(zip(M.well, M.massif_map)))
     yrs = sorted(L.year.unique()); ann = L.groupby(['well', 'year'])['level'].mean().unstack()

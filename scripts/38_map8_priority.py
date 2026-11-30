@@ -12,9 +12,9 @@ from matplotlib.patches import Patch
 dist = load('district'); M = massifs()
 # 4.7-jadval (matndan; xarajat 2026-yil narxlarida — results/cost_2026.json)
 PR = {'Z.M.Bobur': 'I', 'Istiqlol': 'I', 'Mashʼal': 'II', 'U.Qoraboyev': 'III', 'T.Mirzayev': 'III', 'Paxtakor': 'III', 'M.Toʻjiboyev': 'III', 'Y.Oxunboboyev': 'M'}
-P30 = {'Z.M.Bobur': 58, 'Istiqlol': 55, 'Mashʼal': 71, 'U.Qoraboyev': 19, 'T.Mirzayev': 28, 'Paxtakor': 21, 'M.Toʻjiboyev': 17, 'Y.Oxunboboyev': None}
-RW = {'Z.M.Bobur': 17, 'Istiqlol': 12, 'Mashʼal': 17, 'U.Qoraboyev': 1, 'T.Mirzayev': 1, 'Paxtakor': 4, 'M.Toʻjiboyev': 4, 'Y.Oxunboboyev': None}
-TR = {'Z.M.Bobur': '↑', 'Istiqlol': '↓', 'Mashʼal': '↓', 'U.Qoraboyev': '↓', 'T.Mirzayev': '↓', 'Paxtakor': '↓', 'M.Toʻjiboyev': '↓', 'Y.Oxunboboyev': '—'}
+P30 = {'Z.M.Bobur': 48, 'Istiqlol': 44, 'Mashʼal': 66, 'U.Qoraboyev': 6, 'T.Mirzayev': 25, 'Paxtakor': 13, 'M.Toʻjiboyev': 16, 'Y.Oxunboboyev': None}
+RW = {'Z.M.Bobur': 17, 'Istiqlol': 11, 'Mashʼal': 18, 'U.Qoraboyev': 1, 'T.Mirzayev': 1, 'Paxtakor': 4, 'M.Toʻjiboyev': 4, 'Y.Oxunboboyev': None}
+TR = {'Z.M.Bobur': '≈', 'Istiqlol': '↓', 'Mashʼal': '↓', 'U.Qoraboyev': '↓', 'T.Mirzayev': '↓', 'Paxtakor': '↓', 'M.Toʻjiboyev': '↓', 'Y.Oxunboboyev': '—'}
 # ichki zovurlar va kollektorlar
 REL = json.load(open('results/ch4_rel_ext.json')); inner = {MASSIF_LAT[d['massif']]: d['inner_norep'] for d in REL['massif']}
 m4 = pd.read_csv('results/map4_wells.csv'); risk = m4[m4.risk >= 1]
@@ -53,7 +53,7 @@ h1 = [Patch(fc=GC['I'], ec='#555', lw=.4, label='I — birinchi navbat: xavf yuq
       Patch(fc=GC['III'], ec='#555', lw=.4, label='III — xavf past, sath chuqurlashmoqda'),
       Patch(fc='#f2f2f2', ec='#888', hatch='....', lw=.4, label='Monitoringni tiklash (maʼlumot yetarli emas)')]
 legend_box(lg1, h1, title='Ustuvorlik guruhi (4.3-jadval)', loc='upper left', bbox_to_anchor=(0, 1), fs=5.4, borderaxespad=0)
-lg1.text(0, .05, 'Massiv yozuvida: yozda sath < 1,5 m boʻlish ehtimoli > 0,3 boʻlgan maydon, %;\nshoʻrlanish xavfli quduqlar soni; sathning oʻzgarishi (↑ koʻtarilish, ↓ chuqurlashish).',
+lg1.text(0, .05, 'Massiv yozuvida: yozda sath < 1,5 m boʻlish ehtimoli > 0,3 boʻlgan maydon, %;\nshoʻrlanish xavfli quduqlar soni; sathning oʻzgarishi (↓ chuqurlashish, ≈ ishonchli oʻzgarish yoʻq).',
          fontsize=5.0, color='#333', transform=lg1.transAxes, va='bottom')
 
 # ---------- b) chora-tadbirlar

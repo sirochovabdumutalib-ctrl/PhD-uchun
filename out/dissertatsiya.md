@@ -158,7 +158,7 @@ meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullar
 
 mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash;
 
-monitoring maʼlumotlarini tekshirish tartibini ishlab chiqish, 2009–2024-yillar (2025-yil bahori bilan) kuzatuv maʼlumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
+monitoring maʼlumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv maʼlumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
 
 tekshirilgan maʼlumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar boʻyicha oʻzgarishini massivlar va quduqlar kesimida aniqlash, sayoz sath va shoʻrlanish xavfi yuqori hududlarni ajratish;
 
@@ -180,7 +180,7 @@ monitoring tizimini takomillashtirish, taʼmir samarasini oʻlchash va mablagʻl
 
 koʻp yillik monitoring maʼlumotlarining ishonchliligini baholash usuli ishlab chiqilgan: yil ichidagi oʻzgarmaslik, oʻlchov birligi va kuzatuv tarmogʻi tarkibi boʻyicha uchta tekshiruv qoidasi va quduq qurigan holatlarni aniqlash tartibi asoslangan; maʼlumotlardagi nuqsonlar tasodifiy emas, sath chuqurligiga bogʻliq ekani Marhamat tumani massivlari va Andijon viloyatining 14 ta tumani misolida koʻrsatilgan;
 
-sizot suvi sathining koʻp yillik oʻzgarishini faqat doimiy kuzatilgan quduqlar boʻyicha baholash tartibi asoslangan; tekshiruvsiz hisob oʻzgarish tezligini 1,4 baravar oshirib koʻrsatishi va tuman oʻrtachasi massivlardagi qarama-qarshi oʻzgarishlarni yashirishi aniqlangan;
+sizot suvi sathining koʻp yillik oʻzgarishini faqat doimiy kuzatilgan quduqlar boʻyicha baholash tartibi asoslangan; tekshiruvsiz hisob oʻzgarish tezligini 1,3 baravar oshirib koʻrsatishi va tuman oʻrtachasi massivlardagi turlicha oʻzgarishlarni yashirishi aniqlangan;
 
 oddiy sath xaritasi (kriging) sayoz sathli maydonni oʻn baravardan ortiq kam koʻrsatishi aniqlangan; uning oʻrniga sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi va xarita aniqligini oshirish uchun zarur quduqlar sonini aniqlash usuli taklif etilgan;
 
@@ -194,9 +194,9 @@ kollektor taʼmirining sizot sathiga taʼsirini monitoring maʼlumotlari bilan b
 
 Marhamat tumani meliorativ tizimining GAT bazasi yaratilgan: kuzatuv quduqlari, kollektorlar, kanallar va massiv chegaralari kadastr maʼlumotlari bilan birga;
 
-2009–2024-yillar monitoring maʼlumotlarining tekshirilgan bazasi va tekshiruv dasturi yaratilgan, dastur viloyat miqyosida (854 676 ta oʻlchov) sinovdan oʻtkazilgan;
+2009–2025-yillar monitoring maʼlumotlarining tekshirilgan bazasi va tekshiruv dasturi yaratilgan, dastur viloyat miqyosida (914 169 ta oʻlchov) sinovdan oʻtkazilgan;
 
-sizot suvi sathi, xarita xatosi va yozgi sayoz sath ehtimoli xaritalari tuzilgan; 2019–2024-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv boʻyicha shoʻrlanish xavfi ostidagi 56 ta quduq aniqlangan va massivlar uchta ustuvorlik guruhiga ajratilgan (birinchi navbatda Z.M.Bobur va Istiqlol massivlari);
+sizot suvi sathi, xarita xatosi va yozgi sayoz sath ehtimoli xaritalari tuzilgan; 2019–2025-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv boʻyicha shoʻrlanish xavfi ostidagi 56 ta quduq aniqlangan va massivlar uchta ustuvorlik guruhiga ajratilgan (birinchi navbatda Z.M.Bobur va Istiqlol massivlari);
 
 kollektor taʼmirining 2026-yil narxlaridagi haqiqiy narxi (1 km uchun oʻrtacha 348 mln soʻm) va taʼmir turlari orasidagi narx farqi aniqlangan; taʼmir turini oʻzan holatiga qarab tanlash 2017–2020-yillar xarajatlarini 22–44 foizga kamaytirishi mumkinligi koʻrsatilgan;
 
@@ -416,7 +416,7 @@ meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullar
 
 mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash;
 
-monitoring maʼlumotlarini tekshirish tartibini ishlab chiqish, 2009–2024-yillar (2025-yil bahori bilan) kuzatuv maʼlumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
+monitoring maʼlumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv maʼlumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
 
 tekshirilgan maʼlumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar boʻyicha oʻzgarishini massivlar va quduqlar kesimida aniqlash, sayoz sath va shoʻrlanish xavfi yuqori hududlarni ajratish;
 
@@ -503,7 +503,7 @@ Massivlar median balandlik oʻsishi tartibida joylashtirilgan. Bonitet balli 202
 
 **Gidrogeologik sharoit.** Tuman Fargʻona togʻlararo botigʻining sharqiy qismida joylashgan. Sizot suvlari daryo va sel olib kelgan toʻrtlamchi davr yotqiziqlarida toʻplangan. Ular asosan sugʻorish suvi va kanallardan sizib chiqqan suv hisobiga toʻladi, bugʻlanish va drenaj orqali sarflanadi.
 
-Sizot suvlarining sugʻorishga bogʻliqligi monitoring maʼlumotlarida yaqqol koʻrinadi. 2009–2024-yillardagi barcha kuzatuvlar boʻyicha sath fevralda eng chuqur (2,48 m), iyul–avgustda eng sayoz (2,05–2,06 m) boʻladi. Sath yogʻin eng koʻp boʻlgan mart–aprelda emas, aksincha yogʻin deyarli boʻlmagan, ammo sugʻorish eng jadal kechadigan yoz oylarida koʻtariladi. Bu sizot suvlarining asosiy toʻyinish manbai yogʻin emas, sugʻorish ekanini koʻrsatadi. Mavsumiy oʻzgarish 3.2-§ da batafsil tahlil qilinadi.
+Sizot suvlarining sugʻorishga bogʻliqligi monitoring maʼlumotlarida yaqqol koʻrinadi. 2009–2025-yillardagi barcha kuzatuvlar boʻyicha sath fevralda eng chuqur (2,49 m), iyul–avgustda eng sayoz (2,07–2,08 m) boʻladi. Sath yogʻin eng koʻp boʻlgan mart–aprelda emas, aksincha yogʻin deyarli boʻlmagan, ammo sugʻorish eng jadal kechadigan yoz oylarida koʻtariladi. Bu sizot suvlarining asosiy toʻyinish manbai yogʻin emas, sugʻorish ekanini koʻrsatadi. Mavsumiy oʻzgarish 3.2-§ da batafsil tahlil qilinadi.
 
 Meliorativ ekspeditsiyaning 2024-yil 1-aprel holatiga tuzilgan xaritasi boʻyicha sizot suvlari sathining kuzatuv quduqlari boʻyicha taqsimoti 6-ilovada keltirilgan.
 
@@ -570,7 +570,7 @@ Kuzatuv quduqlari asosan yangi. 188 ta quduqdan 120 tasi (64 foiz) 2013–2016-y
 
 Quduqlar sayoz. Chuqurlik medianasi 3,2 m; 142 ta quduq (76 foiz) 2,5–3,5 m chuqurlikda, faqat 26 tasi (14 foiz) 4 m dan chuqur. Sizot suvi quduq tubidan pastga tushganda quduq quriydi va haqiqiy sathni oʻlchab boʻlmaydi (1.4-§). 2024-yil 1-aprelda quduqlarning 28 foizida sath 3 m dan chuqur boʻlgan (6-ilova), yaʼni ularning bir qismi quriy boshlagan. Demak, sath chuqur joylarda monitoring sathni haqiqiydan sayozroq koʻrsatishi mumkin (3.1-§).
 
-**Manbalar orasidagi farqlar.** Quduqlar soni manbalar boʻyicha farq qiladi: pasportda 188 ta, GAT eksportidagi koordinatalar jadvalida 205 ta, 2024-yilgi xaritada 202 ta, viloyat GAT bazasida 213 ta \[33\], 2009–2024-yillar kuzatuv jadvallarida esa 188 ta quduq bor (massivlar va tuman boʻyicha jami qatorlari chiqarilgandan keyin). Farqlarning bir qismi nomlanishdagi tafovutlar bilan (masalan, «104А» va «104а»), bir qismi pasporti rasmiylashtirilmagan qoʻshimcha quduqlar bilan izohlanadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi koʻrsatiladi.
+**Manbalar orasidagi farqlar.** Quduqlar soni manbalar boʻyicha farq qiladi: pasportda 188 ta, GAT eksportidagi koordinatalar jadvalida 205 ta, 2024-yilgi xaritada 202 ta, viloyat GAT bazasida 213 ta \[33\], 2009–2025-yillar kuzatuv jadvallarida esa 188 ta quduq bor (massivlar va tuman boʻyicha jami qatorlari chiqarilgandan keyin). Farqlarning bir qismi nomlanishdagi tafovutlar bilan (masalan, «104А» va «104а»), bir qismi pasporti rasmiylashtirilmagan qoʻshimcha quduqlar bilan izohlanadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi koʻrsatiladi.
 
 Kadastr meliorativ tizim haqida batafsil maʼlumot beradi, lekin jadval shaklida, joylashuvsiz. Kollektorlarni sizot suvlari bilan bogʻlash uchun ularni GAT bazasiga oʻtkazish kerak (2.3-§).
 
@@ -614,7 +614,7 @@ Sugʻoriladigan maydon xaritada sizot sathi darajalari bilan boʻyalgan hudud bo
 
 **GAT bazasining tuzilishi.** Natijada beshta qatlamdan iborat GAT bazasi yaratildi (2.2-rasm). Qatlamlar ochiq GeoJSON formatida, WGS 84 koordinatalarida saqlangan; hisoblar UTM 43N tizimida bajariladi.
 
-- Kuzatuv quduqlari (202 nuqta): quduq raqami, 2024-yil 1-aprel holatiga sath va minerallashuv, pasport maʼlumotlari, eng yaqin kollektor va kanalgacha masofa, 1 km radiusdagi kollektorlar uzunligi, 2009–2024-yillardagi tekshirilgan oʻrtacha sath.
+- Kuzatuv quduqlari (202 nuqta): quduq raqami, 2024-yil 1-aprel holatiga sath va minerallashuv, pasport maʼlumotlari, eng yaqin kollektor va kanalgacha masofa, 1 km radiusdagi kollektorlar uzunligi, 2009–2025-yillardagi tekshirilgan oʻrtacha sath.
 - Kollektorlar (332 boʻlak, 214,6 km): boʻlak uzunligi, kadastrdagi nomi, foydalanishga topshirilgan va oxirgi taʼmir yili.
 - Sugʻorish kanallari (426 boʻlak, 170,9 km): boʻlak uzunligi.
 - Massivlar (8 ta maydon): nomi, umumiy va sugʻoriladigan maydon.
@@ -661,15 +661,15 @@ Har bir qoida natijasi alohida qayd etiladi, shuning uchun tekshiruvni boshqa ta
 
 | Qoida | Mezon | Asos | Chora |
 | --- | --- | --- | --- |
-| 1. Yil ichidagi oʻzgarmaslik | Quduqning bir yildagi barcha oʻlchovlari (6 tadan koʻp) bir xil | Sath mavsumiy tebranadi; oʻzgarmas qator quduq quriganini yoki oʻlchov oʻtkazilmaganini bildiradi | Quduq-yil chiqariladi |
+| 1. Yil ichidagi oʻzgarmaslik | Quduqning bir yildagi oʻlchovlari (6 tadan koʻp) barchasi yoki kamida 30/36 qismi bir xil | Sath mavsumiy tebranadi; oʻzgarmas qator quduq quriganini yoki oʻlchov oʻtkazilmaganini bildiradi | Quduq-yil chiqariladi |
 | 2. Oʻlchov birligi | Qiymat 20 m dan katta | Quduqlar chuqurligi 6 m dan oshmaydi | Qiymat 100 ga boʻlinadi |
 | 3. Tarmoq tarkibi | Yillar orasida quduqlar soni yoki qiymatlar oraligʻi keskin oʻzgargan | Tarkib oʻzgarsa, yillik oʻrtachalarni solishtirib boʻlmaydi | Koʻp yillik tahlil faqat doimiy kuzatilgan quduqlar boʻyicha |
 
-Birinchi qoida formula koʻrinishida quyidagicha yoziladi: i-quduqning t-yildagi oʻlchovlari toʻplami {hᵢₜₖ}, k = 1, …, nᵢₜ boʻlsa, quduq-yil yaroqsiz deb topiladi, agar
+Birinchi qoida formula koʻrinishida quyidagicha yoziladi: i-quduqning t-yildagi oʻlchovlari toʻplami {hᵢₜₖ}, k = 1, …, nᵢₜ, ulardagi eng koʻp takrorlangan qiymat soni mᵢₜ boʻlsa, quduq-yil yaroqsiz deb topiladi, agar
 
-$$n_{it} > 6 \quad \text{va} \quad \max_k h_{itk} - \min_k h_{itk} = 0 \qquad\qquad (2.3)$$
+$$n_{it} > 6 \quad \text{va} \quad \frac{m_{it}}{n_{it}} \ge \frac{30}{36} \qquad\qquad (2.3)$$
 
-«6 dan koʻp» chegarasi bir nechta oʻlchov tasodifan bir xil chiqqan hollarni chiqarib yubormaslik uchun qoʻyilgan. Natija bu chegaraga deyarli bogʻliq emas: chegara 3 dan 12 gacha oʻzgartirilganda chiqariladigan quduq-yillar soni 267–272 oraligʻida qoladi, doimiy kuzatilgan quduqlar (84 ta) va sathning oʻzgarish tezligi (yiliga 0,033 m) oʻzgarmaydi.
+«6 dan koʻp» chegarasi bir nechta oʻlchov tasodifan bir xil chiqqan hollarni chiqarib yubormaslik uchun qoʻyilgan. «Kamida 30/36 qismi» sharti esa qurigan quduqda yil davomida bir xil qiymat yozilib, faqat bir necha oʻn kunlikda boshqa qiymat qayd etilgan hollarni ham qamrab oladi: barcha qiymatlari aynan bir xil quduq-yillar 270 ta, bu shart bilan yana 80 ta qoʻshiladi (ularning 27 tasi 2025-yilda). Natija «6 dan koʻp» chegarasiga deyarli bogʻliq emas: chegara 3 dan 12 gacha oʻzgartirilganda chiqariladigan quduq-yillar soni 347–353 oraligʻida qoladi, doimiy kuzatilgan quduqlar (78–79 ta) va sathning oʻzgarish tezligi (yiliga 0,037–0,038 m) deyarli oʻzgarmaydi.
 
 Uchinchi qoida boʻyicha ikki koʻrsatkich kuzatiladi: har yili kuzatilgan quduqlar soni va chuqur qiymatlar ulushi (masalan, 5 m dan chuqur oʻlchovlar). Ulardan birining keskin oʻzgarishi yangi quduqlar qoʻshilganini yoki oʻlchash sharoiti oʻzgarganini bildiradi. Bunday holda barcha quduqlar boʻyicha yillik oʻrtachalarni solishtirish notoʻgʻri.
 
@@ -768,55 +768,55 @@ Ushbu bobda Marhamat tumanining 2009–2024-yillardagi monitoring maʼlumotlari 
 
 ## 3.1-§. Monitoring maʼlumotlari tekshiruvi natijalari
 
-**Tahlil qilingan maʼlumotlar.** Tahlil uchun meliorativ ekspeditsiyaning 2009–2024-yillardagi kuzatuv jadvallari olindi. Jadvallarda har bir kuzatuv qudugʻi uchun sizot suvi sathi oyiga uch marta, yaʼni yiliga 36 ta oʻn kunlik oʻlchov koʻrinishida qayd etilgan. 2010, 2013 va 2017-yillar boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emas, shuning uchun tahlilga 13 yil kiritildi. Shu yillar uchun Marhamat tumani boʻyicha 188 ta quduq va 73 868 ta oʻlchov mavjud (massivlar va tuman boʻyicha jami qatorlari hisobga olinmagan, 2.2-§).
+**Tahlil qilingan maʼlumotlar.** Tahlil uchun meliorativ ekspeditsiyaning 2009–2025-yillardagi kuzatuv jadvallari olindi. Jadvallarda har bir kuzatuv qudugʻi uchun sizot suvi sathi oyiga uch marta, yaʼni yiliga 36 ta oʻn kunlik oʻlchov koʻrinishida qayd etilgan. 2010, 2013 va 2017-yillar boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emas, shuning uchun tahlilga 14 yil kiritildi. Shu yillar uchun Marhamat tumani boʻyicha 188 ta quduq va 80 636 ta oʻlchov mavjud (massivlar va tuman boʻyicha jami qatorlari hisobga olinmagan, 2.2-§).
 
 Maʼlumotlar 2.4-§ da bayon etilgan uchta qoida boʻyicha tekshirildi: yil ichidagi oʻzgarmaslik, oʻlchov birligi va kuzatuv tarmogʻi tarkibi. Bundan tashqari har bir oʻlchov quduq chuqurligi bilan solishtirilib, quduq qurigan holatlar (kesilgan qiymatlar) aniqlandi. Yillar boʻyicha natijalar 17-ilovada keltirilgan.
 
-**Yil ichidagi oʻzgarmaslik.** 270 ta quduq-yilda (9 107 ta oʻlchov) yil davomidagi barcha qiymatlar bir xil. Sugʻoriladigan hududda sath mavsum boʻyicha oʻzgaradi (3.2-§), shuning uchun bunday qiymatlar haqiqiy oʻlchov emas. Oʻzgarmas qatorlar 56 ta quduqda uchraydi, shundan 36 tasida kamida uch yil davomida.
+**Yil ichidagi oʻzgarmaslik.** 350 ta quduq-yilda (11 959 ta oʻlchov) yil davomida bitta qiymat yozilgan: barcha qiymatlar yoki ularning kamida 30/36 qismi bir xil (2.4-§). Sugʻoriladigan hududda sath mavsum boʻyicha oʻzgaradi (3.2-§), shuning uchun bunday qiymatlar haqiqiy oʻlchov emas. Oʻzgarmas qatorlar 61 ta quduqda uchraydi, shundan 44 tasida kamida uch yil davomida.
 
-Yozilgan qiymatlarning oʻzi ularning kelib chiqishini koʻrsatadi (18-ilova). Eng koʻp 3,0 m uchraydi (65 ta quduq-yil), keyin 2,8; 3,2 va 2,6 m — bular kuzatuv quduqlarining odatiy chuqurligi (2.2-§). Pasporti bor quduqlarda oʻzgarmas qiymatlarning 53 foizi quduq chuqurligidan 0,3 m dan kam farq qiladi. Demak, quduq quriganda uning chuqurligi yoki unga yaqin shartli qiymat yozilgan. Boshqa mumkin boʻlgan sabab — kuzatuvchining hisobot odati. Ularni ajratish uchun oʻzgarmas qiymatlar quduq tubigacha zaxira (quduq chuqurligi va oʻrtacha sath farqi) bilan solishtirildi. Zaxira 0,5 m dan kam boʻlgan quduq-yillarning 44 foizida qiymat oʻzgarmas, zaxira 1,5–2,0 m boʻlganda atigi 2 foizida (1 924 ta quduq-yil; p < 0,001). Zaxirasi 2 m dan katta quduqlarda ham 9 foiz oʻzgarmas qiymat bor: ularning bir qismini hisobot odati tushuntiradi.
+Yozilgan qiymatlarning oʻzi ularning kelib chiqishini koʻrsatadi (18-ilova). Eng koʻp 3,0 m uchraydi (77 ta quduq-yil), keyin 2,8; 3,2 va 2,6 m — bular kuzatuv quduqlarining odatiy chuqurligi (2.2-§). Pasporti bor quduqlarda oʻzgarmas qiymatlarning 53 foizi quduq chuqurligidan 0,3 m dan kam farq qiladi. Demak, quduq quriganda uning chuqurligi yoki unga yaqin shartli qiymat yozilgan. Boshqa mumkin boʻlgan sabab — kuzatuvchining hisobot odati. Ularni ajratish uchun oʻzgarmas qiymatlar quduq tubigacha zaxira (quduq chuqurligi va oʻrtacha sath farqi) bilan solishtirildi. Zaxira 0,5 m dan kam boʻlgan quduq-yillarning 49 foizida qiymat oʻzgarmas, zaxira 1,0–1,5 m boʻlganda atigi 5 foizida (2 059 ta quduq-yil; zaxira har 1 m ortganda bunday ehtimol 0,37 baravarga kamayadi, p < 0,001). Zaxirasi 1,5 m dan katta quduqlarda ham 9–15 foiz oʻzgarmas qiymat bor: ularning bir qismini hisobot odati tushuntiradi.
 
-**Quduq qurigan holatlar (kesilgan qiymatlar).** Qiymati oʻzgarib turgan quduqlarda ham quduq qurigan holatlar uchraydi: bir necha oʻn kunlik davomida sath quduq tubiga yetib, keyin yana koʻtariladi. Pasportda chuqurligi koʻrsatilgan quduqlarning yaroqli oʻlchovlari orasida 5 326 tasi (8,2 foiz) quduq chuqurligidan 0,1 m dan kamroq farq qiladi. Bu oʻlchovlar haqiqiy sathni emas, «sath quduq tubidan chuqur» degan holatni aks ettiradi. Kesilgan oʻlchovlar 2018-yildan keyin keskin koʻpaygan: 2009–2016-yillarda yiliga 29–155 ta, 2018–2024-yillarda 500–1 023 ta.
+**Quduq qurigan holatlar (kesilgan qiymatlar).** Qiymati oʻzgarib turgan quduqlarda ham quduq qurigan holatlar uchraydi: bir necha oʻn kunlik davomida sath quduq tubiga yetib, keyin yana koʻtariladi. Pasportda chuqurligi koʻrsatilgan quduqlarning yaroqli oʻlchovlari orasida 5 307 tasi (7,7 foiz) quduq chuqurligidan 0,1 m dan kamroq farq qiladi. Bu oʻlchovlar haqiqiy sathni emas, «sath quduq tubidan chuqur» degan holatni aks ettiradi. Kesilgan oʻlchovlar 2018-yildan keyin keskin koʻpaygan: 2009–2016-yillarda yiliga 29–137 ta, 2018–2025-yillarda 469–848 ta.
 
 Kesilgan oʻlchovlar sathni sayozroq koʻrsatadi: haqiqiy sath yozilgan qiymatdan chuqurroq. Shuning uchun ular chiqarilmadi, balki alohida belgilandi; ularning taʼsiri 3.2 va 3.3-§ larda hisobga olinadi.
 
-**Oʻlchov birligi xatolari.** 13 ta qiymat 20 dan katta (masalan, 400, 532, 197). Ular metr oʻrniga santimetrda yozilgan, shuning uchun 100 ga boʻlindi.
+**Oʻlchov birligi xatolari.** 12 ta qiymat 20 dan katta (masalan, 400, 532, 197). Ular metr oʻrniga santimetrda yozilgan, shuning uchun 100 ga boʻlindi.
 
 **Kuzatuv tarmogʻining oʻzgarishi.** Quduqlar tarkibi kuzatilgan davrda oʻzgarib turgan (19-ilova; u yerda har bir tahlilga kiritilgan quduqlar soni ham bor). 2009–2016-yillarda har yili 128–138 ta quduq kuzatilgan, quduqlar tarkibi yildan-yilga biroz oʻzgargan: yiliga 1–12 ta quduq qoʻshilgan va 1–8 tasi chiqib ketgan. 2018-yilda esa tarmoqqa birdaniga 60 ta yangi quduq qoʻshilgan va kuzatilgan quduqlar soni 188 taga yetgan; 2020-yilda yana 7 ta quduq qoʻshilgan. Bu 2013–2016-yillarda 120 ta yangi quduq qurilgani bilan mos keladi (2.2-§): yangi quduqlar kuzatuv jadvallariga asosan 2018-yildan kiritilgan.
 
-Bu oʻzgarish oʻlchovlarda aniq iz qoldirgan. 2018-yilgacha 5 m dan chuqur oʻlchovlar deyarli uchramaydi (0–0,1 foiz), 2018-yildan keyin esa ular har yili 3,2–4,3 foizni tashkil etadi. Kesilgan oʻlchovlar soni ham 2018-yildan koʻpaygan. Yangi quduqlarning bir qismi sizot suvi chuqurroq joylashgan hududlarga qoʻyilgan va ularning bir qismi chuqurroq (4–6 m) qurilgan. Shuning uchun yillarni barcha quduqlar oʻrtachasi boʻyicha solishtirish notoʻgʻri: 2018-yildagi oʻrtacha sath oʻzgarishi asosan quduqlar tarkibi oʻzgarganini koʻrsatadi. Koʻp yillik tahlil faqat doimiy kuzatilgan quduqlar boʻyicha bajarilishi kerak (3.2-§).
+Bu oʻzgarish oʻlchovlarda aniq iz qoldirgan. 2018-yilgacha 5 m dan chuqur oʻlchovlar deyarli uchramaydi (0–0,1 foiz), 2018-yildan keyin esa ular har yili 3,4–5,3 foizni tashkil etadi. Kesilgan oʻlchovlar soni ham 2018-yildan koʻpaygan. Yangi quduqlarning bir qismi sizot suvi chuqurroq joylashgan hududlarga qoʻyilgan va ularning bir qismi chuqurroq (4–6 m) qurilgan. Shuning uchun yillarni barcha quduqlar oʻrtachasi boʻyicha solishtirish notoʻgʻri: 2018-yildagi oʻrtacha sath oʻzgarishi asosan quduqlar tarkibi oʻzgarganini koʻrsatadi. Koʻp yillik tahlil faqat doimiy kuzatilgan quduqlar boʻyicha bajarilishi kerak (3.2-§).
 
 **Massivlar boʻyicha ishonchlilik.** Maʼlumotlar ishonchliligi massivlar orasida keskin farq qiladi (20-ilova).
 
-Ishonchlilik sizot suvi sathi bilan bevosita bogʻliq. Sath sayoz boʻlgan Mashʼal va Istiqlol massivlarida yaroqli oʻlchovlar 97–98 foiz, kesilganlar 3–6 foiz. Sath chuqur boʻlgan T.Mirzayev va Y.Oxunboboyev massivlarida esa oʻlchovlarning faqat 50–60 foizi yaroqli, yaroqlilarining ham 21–29 foizi kesilgan. Sababi aniq: sath chuqur joylarda sayoz quduqlar tez-tez quriydi.
+Ishonchlilik sizot suvi sathi bilan bevosita bogʻliq. Sath sayoz boʻlgan Mashʼal va Istiqlol massivlarida yaroqli oʻlchovlar 96–97 foiz, kesilganlar 2–7 foiz. Sath chuqur boʻlgan T.Mirzayev va Y.Oxunboboyev massivlarida esa oʻlchovlarning faqat 52–55 foizi yaroqli, yaroqlilarining ham 17–35 foizi kesilgan. Sababi aniq: sath chuqur joylarda sayoz quduqlar tez-tez quriydi.
 
 Demak, monitoring xatosi tasodifiy emas: u sizot suvi chuqur, yaʼni meliorativ jihatdan qulay hududlarda toʻplanadi. Natijada hudud boʻyicha oʻrtacha sath haqiqatdagidan sayozroq, meliorativ holat esa ogʻirroq koʻrinadi. T.Mirzayev va Y.Oxunboboyev massivlari uchun mavjud kuzatuv tarmogʻi sathni ishonchli oʻlchashga yaroqsiz; bu massivlarda quduqlarni chuqurlashtirish birinchi navbatdagi vazifa hisoblanadi (4.5-§).
 
-**Ishonchsiz maʼlumotlarning joylashuvi.** Koordinatasi aniqlangan 188 ta quduq boʻyicha yaroqli oʻlchovlar ulushi xaritaga tushirildi (3.1-rasm, a). Ishonchsiz quduqlar tuman boʻylab tasodifiy tarqalmagan. Yaroqli oʻlchovlari 75 foizdan kam boʻlgan 33 ta quduqdan 27 tasi va kamida uch yil oʻzgarmas qatorga ega 36 ta quduqdan 29 tasi tumanning janubi-sharqidagi T.Mirzayev, Y.Oxunboboyev, M.Toʻjiboyev va U.Qoraboyev massivlarida joylashgan.
+**Ishonchsiz maʼlumotlarning joylashuvi.** Koordinatasi aniqlangan 188 ta quduq boʻyicha yaroqli oʻlchovlar ulushi xaritaga tushirildi (3.1-rasm, a). Ishonchsiz quduqlar tuman boʻylab tasodifiy tarqalmagan. Yaroqli oʻlchovlari 75 foizdan kam boʻlgan 38 ta quduqdan 32 tasi va kamida uch yil oʻzgarmas qatorga ega 44 ta quduqdan 32 tasi tumanning janubi-sharqidagi T.Mirzayev, Y.Oxunboboyev, M.Toʻjiboyev va U.Qoraboyev massivlarida joylashgan.
 
-Bu taqsimotning sababi 3.1-rasm, b da koʻrinadi. Unda quduq tubigacha zaxira, yaʼni pasportdagi chuqurlik bilan 2019–2024-yillardagi oʻrtacha sath orasidagi farq koʻrsatilgan. 182 ta quduq boʻyicha zaxira medianasi 1,14 m, 80 ta quduqda u 1 m dan kam, 5 ta quduqda esa oʻrtacha sath pasportdagi chuqurlikdan chuqurroq qayd etilgan, yaʼni pasport maʼlumoti yoki oʻlchovning oʻzi notoʻgʻri. Zaxira qancha kichik boʻlsa, yaroqli oʻlchovlar shuncha kam: zaxirasi 1 m dan kam quduqlarda yaroqli oʻlchovlar oʻrtacha 81,5 foiz, qolganlarida 91,7 foiz. Sath chuqur joylarda quduqlar quriy boshlaydi, shuning uchun maʼlumot sifati quduq qayerda joylashganiga bogʻliq.
+Bu taqsimotning sababi 3.1-rasm, b da koʻrinadi. Unda quduq tubigacha zaxira, yaʼni pasportdagi chuqurlik bilan 2019–2025-yillardagi oʻrtacha sath orasidagi farq koʻrsatilgan. 176 ta quduq boʻyicha zaxira medianasi 1,14 m, 74 ta quduqda u 1 m dan kam, 7 ta quduqda esa oʻrtacha sath pasportdagi chuqurlikdan chuqurroq qayd etilgan, yaʼni pasport maʼlumoti yoki oʻlchovning oʻzi notoʻgʻri. Zaxira qancha kichik boʻlsa, yaroqli oʻlchovlar shuncha kam: zaxirasi 1 m dan kam quduqlarda yaroqli oʻlchovlar oʻrtacha 82,6 foiz, qolganlarida 96,1 foiz. Sath chuqur joylarda quduqlar quriy boshlaydi, shuning uchun maʼlumot sifati quduq qayerda joylashganiga bogʻliq.
 
 
 ![](figures/map2_data_quality.png){width=15.5cm}
 
 
 ::: {custom-style="Sarlavha-rasm"}
-3.1-rasm. Monitoring maʼlumotlari ishonchliligining quduqlar boʻyicha taqsimoti: a — quduqlar boʻyicha yaroqli oʻlchovlar ulushi, 2009–2024-yillar (massiv yozuvlarida — massiv boʻyicha ulush); b — quduq tubigacha zaxira (massiv yozuvlarida — mediana)
+3.1-rasm. Monitoring maʼlumotlari ishonchliligining quduqlar boʻyicha taqsimoti: a — quduqlar boʻyicha yaroqli oʻlchovlar ulushi, 2009–2025-yillar (massiv yozuvlarida — massiv boʻyicha ulush); b — quduq tubigacha zaxira (massiv yozuvlarida — mediana)
 :::
 
-**Umumiy baho.** Tekshiruvdan soʻng 64 761 ta oʻlchov (umumiy hajmning 87,7 foizi) tahlil uchun yaroqli deb topildi; ularning 8,2 foizi kesilgan qiymat sifatida belgilandi. Haqiqiy sathni aks ettiruvchi toʻliq oʻlchovlar umumiy hajmning taxminan 80 foizini tashkil etadi. Bu Marhamat tumani monitoring maʼlumotlari ishonchliligining son bilan ifodalangan bahosi.
+**Umumiy baho.** Tekshiruvdan soʻng 68 677 ta oʻlchov (umumiy hajmning 85,2 foizi) tahlil uchun yaroqli deb topildi; ularning 7,7 foizi kesilgan qiymat sifatida belgilandi. Haqiqiy sathni aks ettiruvchi toʻliq oʻlchovlar umumiy hajmning taxminan 80 foizini tashkil etadi. Bu Marhamat tumani monitoring maʼlumotlari ishonchliligining son bilan ifodalangan bahosi.
 
-**2025-yil bahori.** Tekshiruv 2025-yil mart va aprel oylaridagi 188 ta quduq oʻlchovlariga ham qoʻllanildi (56-ilova). Shu ikki oyning oltita oʻn kunligida qiymati bir xil boʻlgan quduqlar ulushi 32,4 foiz; 2021–2024-yillarning shu oylarida bu ulush 12,8–14,9 foiz edi. Demak, tekshiruv yangi maʼlumotlar uchun ham zarur. Yaroqli quduqlarda bahorgi oʻrtacha sath 2,03 m boʻlib, 2023–2024-yillar darajasida (2,04–2,09 m) qoldi.
+**2025-yil.** 2025-yil maʼlumotlarida yil boʻyi butunlay bir xil qiymatli quduq yoʻq, lekin 27 ta quduqda 36 ta oʻn kunlikdan kamida 30 tasida bir xil qiymat yozilgan, faqat bir-ikki oyda boshqa qiymat bor. Shuning uchun 1-qoida «yil oʻlchovlarining kamida 30/36 qismi bir xil» shaklida olindi va barcha yillarga bir xil qoʻllanildi (2.4-§). Bundan tashqari, 2025-yil mart va aprel oylari uchun ikki rasmiy manba bor: oylik hisobotlar va yillik jadval (56-ilova). Ular oʻrtacha bir xil (farq 0,01 m), lekin quduqlar boʻyicha oʻlchovlarning uchdan birida farq 0,3 m dan katta, Mashʼal va Paxtakor massivlarida esa ikki manba bir-biriga kuchsiz mos keladi. Tahlilda boshqa yillar kabi yillik jadval ishlatildi.
 
 Monitoringning asosiy kamchiliklari: quduqlar sizot suvi sathiga nisbatan sayoz, quduq qurigan holatlar va quduqlar tarkibidagi oʻzgarishlar hujjatlarda qayd etilmaydi. Ularni bartaraf etish boʻyicha tavsiyalar 4.5-§ da berilgan.
 
 ## 3.2-§. Sizot suvi sathining koʻp yillik va mavsumiy oʻzgarishi
 
-Ushbu paragrafda sizot suvi sathining 2009–2024-yillardagi oʻzgarishi uch darajada koʻrib chiqiladi: tuman, massivlar va alohida quduqlar. Har birida ikki savolga javob izlanadi: sath qaysi tomonga va qanday tezlikda oʻzgargan, bu natija 3.1-§ dagi maʼlumot nuqsonlariga qanchalik bogʻliq. Oʻzgarish Mann–Kendall mezoni \[74, 90\] va Sen qiyaligi \[117\] bilan baholandi; bu usullar chetki qiymatlarga chidamli va gidrologiyada keng qoʻllanadi \[66, 68\]. Sen qiyaligi haqiqiy yillar boʻyicha hisoblandi, shuning uchun 2010, 2013 va 2017-yillar oʻrnidagi boʻshliqlar natijani buzmaydi.
+Ushbu paragrafda sizot suvi sathining 2009–2025-yillardagi oʻzgarishi uch darajada koʻrib chiqiladi: tuman, massivlar va alohida quduqlar. Har birida ikki savolga javob izlanadi: sath qaysi tomonga va qanday tezlikda oʻzgargan, bu natija 3.1-§ dagi maʼlumot nuqsonlariga qanchalik bogʻliq. Oʻzgarish Mann–Kendall mezoni \[74, 90\] va Sen qiyaligi \[117\] bilan baholandi; bu usullar chetki qiymatlarga chidamli va gidrologiyada keng qoʻllanadi \[66, 68\]. Sen qiyaligi haqiqiy yillar boʻyicha hisoblandi, shuning uchun 2010, 2013 va 2017-yillar oʻrnidagi boʻshliqlar natijani buzmaydi.
 
-**Doimiy kuzatilgan quduqlar.** Tuman boʻyicha koʻp yillik oʻzgarish 13 yilning barchasida kuzatilgan va hech bir yilda oʻzgarmas qiymat bermagan quduqlar boʻyicha baholandi; ular 84 ta. Shunda har yili aynan bir xil quduqlar solishtiriladi. 2018-yilda qoʻshilgan 60 ta yangi quduqni (3.1-§) oʻrtachaga qoʻshish yillar farqini quduqlar tarkibi farqi bilan aralashtirib yuboradi. Natijalar 21-ilova va 3.2-rasmda keltirilgan. Yillik oʻrtachadan tashqari iyul–avgust (19–24-dekadalar) oʻrtacha sathi ham hisoblandi, chunki drenaj aynan shu davrda eng katta yuk bilan ishlaydi.
+**Doimiy kuzatilgan quduqlar.** Tuman boʻyicha koʻp yillik oʻzgarish 14 yilning barchasida kuzatilgan va hech bir yilda oʻzgarmas qiymat bermagan quduqlar boʻyicha baholandi; ular 79 ta. Shunda har yili aynan bir xil quduqlar solishtiriladi. 2018-yilda qoʻshilgan 60 ta yangi quduqni (3.1-§) oʻrtachaga qoʻshish yillar farqini quduqlar tarkibi farqi bilan aralashtirib yuboradi. Natijalar 21-ilova va 3.2-rasmda keltirilgan. Yillik oʻrtachadan tashqari iyul–avgust (19–24-dekadalar) oʻrtacha sathi ham hisoblandi, chunki drenaj aynan shu davrda eng katta yuk bilan ishlaydi.
 
-Bu quduqlarda yillik oʻrtacha sath 2009-yildagi 1,60 m dan 2024-yilda 1,99 m gacha chuqurlashgan. Oʻzgarish tasodifiy emas (Mann–Kendall mezoni, p = 0,0005). Sen qiyaligi yiliga 0,033 m (95 foizlik ishonch oraligʻi 0,022–0,046 m), oddiy toʻgʻri chiziq boʻyicha yiliga 0,032 m; ikki baho mos keladi. Iyul–avgustdagi sath ham xuddi shunday tezlikda chuqurlashgan: 1,44 m dan 1,80 m gacha, yiliga 0,031 m. Yozgi sath yillik oʻrtachadan har yili 0,11–0,28 m sayozroq, lekin ikkalasi bir xil oʻzgaradi. Demak, chuqurlashish sugʻorish mavsumiga ham tegishli.
+Bu quduqlarda yillik oʻrtacha sath 2009-yildagi 1,57 m dan 2025-yilda 2,05 m gacha chuqurlashgan. Oʻzgarish tasodifiy emas (Mann–Kendall mezoni, p = 0,0001). Sen qiyaligi yiliga 0,037 m (95 foizlik ishonch oraligʻi 0,028–0,045 m), oddiy toʻgʻri chiziq boʻyicha yiliga 0,035 m; ikki baho mos keladi. Iyul–avgustdagi sath ham xuddi shunday tezlikda chuqurlashgan: 1,41 m dan 1,87 m gacha, yiliga 0,037 m. Yozgi sath yillik oʻrtachadan har yili 0,13–0,26 m sayozroq, lekin ikkalasi bir xil oʻzgaradi. Demak, chuqurlashish sugʻorish mavsumiga ham tegishli.
 
 
 ![](figures/ch3_dynamics.png){width=15.5cm}
@@ -826,17 +826,17 @@ Bu quduqlarda yillik oʻrtacha sath 2009-yildagi 1,60 m dan 2024-yilda 1,99 m ga
 3.2-rasm. Sizot suvi sathi: a — koʻp yillik oʻzgarish (tekshirilmagan maʼlumot va doimiy kuzatilgan quduqlar); b — yil ichidagi oʻrtacha yoʻli oʻn kunliklar boʻyicha
 :::
 
-**Pogʻonali oʻzgarish.** Sath bir tekis emas, pogʻona bilan oʻzgargan. 2009–2016-yillarda oʻrtacha sath 1,63 m, 2018–2024-yillarda 1,92 m; farq 0,30 m. Har bir davr ichida esa sezilarli oʻzgarish yoʻq (Sen qiyaligi yiliga 0,021 va 0,022 m; p = 0,26 va 0,23). Pettitt mezoni \[102\] boʻyicha sakrash 2016-yildan keyin yuz bergan (p = 0,023), yozgi sathda ham shunday. Oʻzgarishning asosiy qismi 2016 va 2018-yillar orasida yuz bergan; 2017-yil boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emasligi sababli uzilishni bir yil aniqligida belgilab boʻlmaydi.
+**Pogʻonali oʻzgarish.** Sath bir tekis emas, asosan pogʻona bilan oʻzgargan. 2009–2016-yillarda oʻrtacha sath 1,60 m, 2018–2025-yillarda 1,93 m; farq 0,33 m. 2009–2016-yillar ichida sezilarli oʻzgarish yoʻq (yiliga 0,020 m; p = 0,26), 2018–2025-yillarda esa sath yiliga 0,033 m chuqurlashishda davom etgan (p = 0,035). Pettitt mezoni \[102\] boʻyicha sakrash 2016-yildan keyin yuz bergan (p = 0,018), yozgi sathda ham shunday. Oʻzgarishning asosiy qismi 2016 va 2018-yillar orasida yuz bergan; 2017-yil boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emasligi sababli uzilishni bir yil aniqligida belgilab boʻlmaydi.
 
 Bu pogʻonaning ikki mumkin boʻlgan izohi bor, mavjud maʼlumot ularni toʻliq ajratishga imkon bermaydi. Birinchisi haqiqiy meliorativ oʻzgarish: kadastrga koʻra tumandagi 90 ta kollektorning 55 tasi aynan 2016–2018-yillarda taʼmirlangan. Ikkinchisi oʻlchash tartibining oʻzgarishi: 2018-yilda kuzatuv tarmogʻi qayta tuzilgan (3.1-§). Doimiy kuzatilgan quduqlarni olish quduqlar tarkibi taʼsirini yoʻqotadi, lekin oʻsha quduqlarda oʻlchash tartibi oʻzgargan boʻlsa, buni yoʻqota olmaydi. Taʼmirning taʼsiri alohida usul bilan, taʼmirlangan va taʼmirlanmagan kollektorlar yaqinidagi quduqlarni solishtirish orqali 4.3-§ da baholanadi.
 
-**Quduq qurigan holatlarning taʼsiri.** Quduq quriganda sath oʻrniga quduq chuqurligi yoki unga yaqin qiymat yoziladi va bu sathni sayozroq koʻrsatadi \[65\]. Doimiy kuzatilgan quduqlarda bunday oʻlchovlar 3,5 foiz, lekin ular yillar boʻyicha notekis. Shuning uchun oʻzgarish tezligi ularsiz ham hisoblandi: sath 1,60 m dan 1,93 m gacha, yiliga 0,028 m (p = 0,0008), yaʼni 15 foiz kam. Davrlar orasidagi farq 0,30 m oʻrniga 0,26 m.
+**Quduq qurigan holatlarning taʼsiri.** Quduq quriganda sath oʻrniga quduq chuqurligi yoki unga yaqin qiymat yoziladi va bu sathni sayozroq koʻrsatadi \[65\]. Doimiy kuzatilgan quduqlarda bunday oʻlchovlar 3,4 foiz, lekin ular yillar boʻyicha notekis. Shuning uchun oʻzgarish tezligi ularsiz ham hisoblandi: sath 1,57 m dan 1,94 m gacha, yiliga 0,030 m (p = 0,0005), yaʼni 19 foiz kam. Davrlar orasidagi farq 0,33 m oʻrniga 0,28 m.
 
-**Qoʻshni yillar bogʻliqligi.** Ketma-ket yillar sathi bir-biriga kuchli bogʻliq, asosan pogʻona tufayli. Buni hisobga oluvchi Hamed–Rao tuzatishi bilan ham oʻzgarish ishonchli qoladi (p = 0,0005) \[62\]; boshqa tuzatish usulida (pre-whitening) esa p = 0,11, chunki bu usul 13 yillik qisqa qatorda oʻzgarishni sezmay qoladi. Shuning uchun natija ikki koʻrsatkich bilan beriladi: yillik tezlik va ikki davr orasidagi pogʻona (0,30 m; p < 0,001).
+**Qoʻshni yillar bogʻliqligi.** Ketma-ket yillar sathi bir-biriga kuchli bogʻliq, asosan pogʻona tufayli. Buni hisobga oluvchi Hamed–Rao tuzatishi bilan ham oʻzgarish ishonchli qoladi (p = 0,0001) \[62\]; boshqa tuzatish usulida (pre-whitening) esa p = 0,10, chunki bu usul 14 yillik qisqa qatorda oʻzgarishni sezmay qoladi. Shuning uchun natija ikki koʻrsatkich bilan beriladi: yillik tezlik va ikki davr orasidagi pogʻona (0,33 m; p < 0,001).
 
-Kesilgan qiymatlarni olib tashlash eng chuqur holatlarni chiqarib yuboradi va tezlikning pastki chegarasini beradi; ularni saqlash esa yuqori chegarasiga yaqin. Haqiqiy tezlik shu ikki baho oraligʻida — yiliga 0,028–0,033 m. Chuqurlashish xulosasi oʻzgarmaydi, tezlik esa ±15 foiz aniqlikda.
+Kesilgan qiymatlarni olib tashlash eng chuqur holatlarni chiqarib yuboradi va tezlikning pastki chegarasini beradi; ularni saqlash esa yuqori chegarasiga yaqin. Haqiqiy tezlik shu ikki baho oraligʻida — yiliga 0,030–0,037 m. Chuqurlashish xulosasi oʻzgarmaydi, tezlik esa taxminan ±10 foiz aniqlikda.
 
-**Tekshiruvsiz hisobning xatosi.** Agar barcha quduqlarning maʼlumoti tekshiruvsiz olinsa, oʻrtacha sath 1,89 m dan (2009) 2,47 m gacha (2024) oʻzgargan boʻlib chiqadi, tezlik yiliga 0,045 m. Bu doimiy kuzatilgan quduqlar bahosidan (yiliga 0,032 m) 1,4 baravar katta. Tekshiruvsiz oʻrtacha sathning oʻzi ham har yili 0,29–0,53 m chuqur. Sababi — 2018-yilda chuqurroq sathli yangi quduqlar qoʻshilgani va oʻzgarmas shartli qiymatlar.
+**Tekshiruvsiz hisobning xatosi.** Agar barcha quduqlarning maʼlumoti tekshiruvsiz olinsa, oʻrtacha sath 1,89 m dan (2009) 2,53 m gacha (2025) oʻzgargan boʻlib chiqadi, tezlik yiliga 0,044 m. Bu doimiy kuzatilgan quduqlar bahosidan (yiliga 0,035 m) 1,3 baravar katta. Tekshiruvsiz oʻrtacha sathning oʻzi ham har yili 0,31–0,55 m chuqur. Sababi — 2018-yilda chuqurroq sathli yangi quduqlar qoʻshilgani va oʻzgarmas shartli qiymatlar.
 
 **Massivlar boʻyicha oʻzgarish.** Tuman oʻrtachasi massivlar orasidagi farqlarni yashiradi. Shuning uchun doimiy kuzatilgan quduqlar massivlar boʻyicha guruhlandi (3.1-jadval). Y.Oxunboboyev massivida bunday quduq yoʻq: bu massivda oʻlchovlarning yarmi yaroqsiz (3.1-§), shuning uchun u jadvalga kiritilmadi.
 
@@ -849,26 +849,26 @@ Kesilgan qiymatlarni olib tashlash eng chuqur holatlarni chiqarib yuboradi va te
 **Doimiy kuzatilgan quduqlar boʻyicha sizot suvi sathining massivlardagi oʻzgarishi**
 :::
 
-| Massiv | Quduqlar soni | Sath 2009 y., m | Sath 2024 y., m | 2009–2016 oʻrtacha, m | 2018–2024 oʻrtacha, m | Mann–Kendall τ | p | Sen qiyaligi, m/yil |
+| Massiv | Quduqlar soni | Sath 2009 y., m | Sath 2025 y., m | 2009–2016 oʻrtacha, m | 2018–2025 oʻrtacha, m | Mann–Kendall τ | p | Sen qiyaligi, m/yil |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Istiqlol | 15 | 1,51 | 2,22 | 1,76 | 2,22 | 0,641 | 0,003 | +0,047 |
-| M.Toʻjiboyev | 10 | 1,79 | 1,98 | 1,62 | 1,88 | 0,667 | 0,002 | +0,040 |
-| Mashʼal | 17 | 1,46 | 1,82 | 1,46 | 1,80 | 0,641 | 0,003 | +0,031 |
-| Paxtakor | 9 | 1,85 | 2,43 | 1,92 | 2,32 | 0,667 | 0,002 | +0,041 |
-| T.Mirzayev | 6 | 1,46 | 2,11 | 1,48 | 1,85 | 0,795 | 0,0002 | +0,051 |
-| U.Qoraboyev | 9 | 1,64 | 2,17 | 1,57 | 2,04 | 0,718 | 0,0008 | +0,053 |
-| Z.M.Bobur | 9 | 1,89 | 1,51 | 1,84 | 1,55 | −0,487 | 0,024 | −0,031 |
-| Tuman | 84 | 1,60 | 1,99 | 1,63 | 1,92 | 0,744 | 0,0005 | +0,033 |
+| Istiqlol | 15 | 1,51 | 2,29 | 1,76 | 2,23 | 0,648 | 0,002 | +0,046 |
+| M.Toʻjiboyev | 10 | 1,79 | 1,85 | 1,62 | 1,88 | 0,626 | 0,002 | +0,033 |
+| Mashʼal | 15 | 1,36 | 1,78 | 1,36 | 1,74 | 0,670 | 0,001 | +0,037 |
+| Paxtakor | 8 | 1,82 | 2,39 | 1,89 | 2,32 | 0,692 | 0,0007 | +0,038 |
+| T.Mirzayev | 6 | 1,46 | 2,38 | 1,48 | 1,91 | 0,824 | 0,0001 | +0,058 |
+| U.Qoraboyev | 8 | 1,61 | 2,07 | 1,55 | 2,07 | 0,714 | 0,0005 | +0,058 |
+| Z.M.Bobur | 8 | 1,84 | 1,87 | 1,83 | 1,61 | −0,319 | 0,13 | −0,022 |
+| Tuman | 79 | 1,57 | 2,05 | 1,60 | 1,93 | 0,802 | 0,0001 | +0,037 |
 
-Yetti massivdan oltitasida sath ishonchli chuqurlashgan, tezlik yiliga 0,031 m dan 0,053 m gacha. Eng tez chuqurlashish tumanning sharqiy va janubiy qismlaridagi U.Qoraboyev va T.Mirzayev massivlarida kuzatiladi. Z.M.Bobur massivida jarayon teskari: sath 1,89 m dan 1,51 m gacha koʻtarilgan, yiliga 0,031 m tezlikda sayozlashgan (p = 0,024). Bu massiv tumanning shimoliy qismida joylashgan va 2018–2024-yillarda oʻrtacha sathi 1,55 m bilan tumanda eng sayoz massivga aylangan. Massivlar orasidagi tafovut ham kuchaygan: 2009-yilda massivlarning oʻrtacha sathi 1,46–1,89 m oraligʻida boʻlgan boʻlsa, 2024-yilda 1,51–2,43 m oraligʻida. Tuman oʻrtachasi esa bu ikki qarama-qarshi jarayonni bitta songa aralashtiradi.
+Yetti massivdan oltitasida sath ishonchli chuqurlashgan, tezlik yiliga 0,033 m dan 0,058 m gacha. Eng tez chuqurlashish tumanning sharqiy va janubiy qismlaridagi U.Qoraboyev va T.Mirzayev massivlarida kuzatiladi. Z.M.Bobur massivida esa sath chuqurlashmagan: butun davr boʻyicha oʻzgarish koʻtarilish tomonga (yiliga −0,022 m), lekin ishonchli emas (p = 0,13). Bu massiv tumanning shimoliy qismida joylashgan va 2018–2025-yillarda oʻrtacha sathi 1,61 m bilan tumanda eng sayoz massiv. Massivlar orasidagi tafovut ham kuchaygan: 2009-yilda massivlarning oʻrtacha sathi 1,36–1,84 m oraligʻida boʻlgan boʻlsa, 2025-yilda 1,78–2,39 m oraligʻida. Tuman oʻrtachasi esa massivlardagi turlicha jarayonlarni bitta songa aralashtiradi.
 
-Z.M.Bobur massividagi sayozlashish meliorativ jihatdan xavfli: sathning 1,5 m atrofigacha koʻtarilishi Oʻzbekiston sharoitida qabul qilingan kritik chuqurlikka yaqinlashish demakdir: bu chuqurlikda kapillyar koʻtarilish orqali tuz toʻplanishi tezlashadi \[55, 70\]. Massivdagi oʻzgarish tumanning umumiy pogʻonasidan farqli vaqtda yuz bergan: 2009–2018-yillarda sath 1,65–1,95 m oraligʻida boʻlgan, 2019-yildan boshlab esa 1,27–1,71 m oraligʻiga koʻtarilgan va 2022-yilda 1,27 m ga yetgan. Shu sababli bu massiv drenaj tarmogʻini birinchi navbatda tekshirish talab etiladigan hudud sifatida ajratiladi (4.5-§).
+Z.M.Bobur massividagi holat meliorativ jihatdan xavfli: sathning 1,5 m atrofigacha koʻtarilishi Oʻzbekiston sharoitida qabul qilingan kritik chuqurlikka yaqinlashish demakdir: bu chuqurlikda kapillyar koʻtarilish orqali tuz toʻplanishi tezlashadi \[55, 70\]. Massivdagi oʻzgarish tumanning umumiy pogʻonasidan farq qiladi: 2009–2018-yillarda sath 1,65–1,97 m oraligʻida boʻlgan, 2019–2024-yillarda 1,29–1,75 m oraligʻiga koʻtarilgan (2022-yilda 1,29 m), 2025-yilda esa yana 1,87 m gacha chuqurlashgan. Shu sababli bu massiv drenaj tarmogʻini birinchi navbatda tekshirish talab etiladigan hudud sifatida ajratiladi (4.5-§).
 
-**Quduqlar boʻyicha.** Massiv ichidagi farqni koʻrish uchun oʻzgarish har bir quduq boʻyicha hisoblandi. Bunda kamida 8 yil yaroqli maʼlumoti bor barcha quduqlar olindi; ular 122 ta. Natijalar 22-ilova va 3.3-rasmda keltirilgan.
+**Quduqlar boʻyicha.** Massiv ichidagi farqni koʻrish uchun oʻzgarish har bir quduq boʻyicha hisoblandi. Bunda kamida 8 yil yaroqli maʼlumoti bor barcha quduqlar olindi; ular 163 ta. Natijalar 22-ilova va 3.3-rasmda keltirilgan.
 
-122 ta quduqdan 86 tasida (70 foiz) sath chuqurlashgan, 36 tasida sayozlashgan. Ishonchli oʻzgarish 54 ta quduqda chuqurlashish, 9 tasida sayozlashish koʻrinishida. Koʻp quduqni bir vaqtda tekshirganda tasodifiy natijalarni chiqaruvchi tuzatishdan keyin ham (Benjamini–Hochberg \[38\]) 37 ta quduqda chuqurlashish va 6 tasida sayozlashish ishonchli qoladi. Oʻzgarish tezligining medianasi yiliga 0,023 m. Doimiy kuzatilgan 84 ta quduqda ham shunday: 65 tasida chuqurlashish, 19 tasida sayozlashish. Demak, tuman boʻyicha sath chuqurlashayotgan boʻlsa ham, quduqlarning taxminan toʻrtdan birida sath koʻtarilmoqda.
+163 ta quduqdan 118 tasida (72 foiz) sath chuqurlashgan, 45 tasida sayozlashgan. Ishonchli oʻzgarish 60 ta quduqda chuqurlashish, 7 tasida sayozlashish koʻrinishida. Koʻp quduqni bir vaqtda tekshirganda tasodifiy natijalarni chiqaruvchi tuzatishdan keyin ham (Benjamini–Hochberg \[38\]) 42 ta quduqda chuqurlashish va 3 tasida sayozlashish ishonchli qoladi. Oʻzgarish tezligining medianasi yiliga 0,025 m. Doimiy kuzatilgan 79 ta quduqda ham shunday: 63 tasida chuqurlashish, 16 tasida sayozlashish. Demak, tuman boʻyicha sath chuqurlashayotgan boʻlsa ham, quduqlarning taxminan toʻrtdan birida sath koʻtarilmoqda.
 
-Sayozlashayotgan quduqlar hudud boʻyicha tasodifiy tarqalmagan (3.3-rasm). Ularning katta qismi Z.M.Bobur massivida, tumanning shimolida toʻplangan: bu massivdagi 23 ta quduqdan faqat 5 tasida sath chuqurlashgan. Qolgan massivlarda chuqurlashayotgan quduqlar ulushi 74–100 foiz. Rasmda toʻldirilgan belgilar ishonchli oʻzgarishli quduqlarni bildiradi; ular sharqiy va janubi-gʻarbiy qismlarda zich. 3.3-rasm, b da 3.1-jadvaldagi massivlar boʻyicha oʻzgarish koʻrsatilgan: Z.M.Bobur massivi sath koʻtarilayotgan yagona massiv (yiliga −3,1 sm), qolgan massivlarda sath yiliga 3,1–5,3 sm chuqurlashmoqda.
+Sayozlashayotgan quduqlar hudud boʻyicha tasodifiy tarqalmagan (3.3-rasm). Ularning katta qismi Z.M.Bobur massivida, tumanning shimolida toʻplangan: bu massivdagi 25 ta quduqdan faqat 9 tasida sath chuqurlashgan. Qolgan massivlarda chuqurlashayotgan quduqlar ulushi 67–100 foiz. Rasmda toʻldirilgan belgilar ishonchli oʻzgarishli quduqlarni bildiradi; ular sharqiy va janubi-gʻarbiy qismlarda zich. 3.3-rasm, b da 3.1-jadvaldagi massivlar boʻyicha oʻzgarish koʻrsatilgan: Z.M.Bobur massivida sath koʻtarilish tomonga oʻzgargan yagona massiv (yiliga −2,2 sm, ishonchli emas), qolgan massivlarda sath yiliga 3,3–5,8 sm chuqurlashmoqda.
 
 
 ![](figures/fig34_trend_map.png){width=15.5cm}
@@ -878,49 +878,49 @@ Sayozlashayotgan quduqlar hudud boʻyicha tasodifiy tarqalmagan (3.3-rasm). Ular
 3.3-rasm. Sizot suvi sathining oʻzgarish tezligi (Sen qiyaligi, sm/yil): a — quduqlar boʻyicha (▲ — koʻtarilish, ▼ — chuqurlashish; toʻldirilgan belgilar — ishonchli oʻzgarish, p < 0,05); b — massivlar boʻyicha doimiy kuzatilgan quduqlar (3.1-jadval)
 :::
 
-Quduqdagi oʻzgarish qaysi omillarga bogʻliqligi Spearman korrelyatsiyasi bilan tekshirildi. Eng kuchli bogʻlanish quduqning hozirgi sathi bilan: 2019–2024-yillarda sathi chuqur quduqlarda chuqurlashish tezroq (ρ = +0,55). Bu bogʻlanishning bir qismi tabiiy: tez chuqurlashgan quduq oxirgi yillarda chuqur sath beradi. Shu bilan birga sathi allaqachon sayoz boʻlgan joylarda chuqurlashish deyarli kuzatilmaydi: tuman boʻyicha oʻrtacha yaxshilanish eng muammoli quduqlarga yetib bormagan. Kollektorgacha masofa bilan bogʻlanish kuchsizroq, lekin ishonchli (ρ = +0,25): kollektordan uzoqdagi quduqlarda sath tezroq chuqurlashgan. Bu bogʻlanish 3.4-§ da batafsil koʻrib chiqiladi.
+Quduqdagi oʻzgarish qaysi omillarga bogʻliqligi Spearman korrelyatsiyasi bilan tekshirildi. Eng kuchli bogʻlanish quduqning hozirgi sathi bilan: 2019–2025-yillarda sathi chuqur quduqlarda chuqurlashish tezroq (ρ = +0,51). Bu bogʻlanishning bir qismi tabiiy: tez chuqurlashgan quduq oxirgi yillarda chuqur sath beradi. Shu bilan birga sathi allaqachon sayoz boʻlgan joylarda chuqurlashish deyarli kuzatilmaydi: tuman boʻyicha oʻrtacha yaxshilanish eng muammoli quduqlarga yetib bormagan. Kollektorgacha masofa bilan bogʻlanish kuchsizroq, lekin ishonchli (ρ = +0,30): kollektordan uzoqdagi quduqlarda sath tezroq chuqurlashgan. Bu bogʻlanish 3.4-§ da batafsil koʻrib chiqiladi.
 
-**Mavsumiy oʻzgarish.** Tekshirilgan maʼlumotlarda sath yil ichida aniq mavsumiy oʻzgaradi (3.2-rasm, b). Sath yanvar–fevralda eng chuqur (2,03–2,04 m), mart oxiridan koʻtarila boshlaydi va iyul oxirida eng sayoz holatga yetadi (1,56 m). May oyining ikkinchi yarmidan avgust oxirigacha sath 1,56–1,62 m oraligʻida turadi, sentabrdan boshlab yana chuqurlashadi. Yil ichidagi tebranish 0,48 m. Bu yoʻl sugʻorish mavsumi bilan mos keladi: 2.1-§ da koʻrsatilganidek, yogʻinlarning 65 foizi noyabr–aprelda tushadi, lekin sath shu davrda eng chuqur, koʻtarilish esa sugʻorish mavsumiga toʻgʻri keladi. Demak, sathni asosan sugʻorish va kanallardan sizib chiqqan suv belgilaydi \[130\]; lekin quduqlar atrofida berilgan suv hajmi nomaʼlum, shuning uchun bu son bilan tekshirilmadi.
+**Mavsumiy oʻzgarish.** Tekshirilgan maʼlumotlarda sath yil ichida aniq mavsumiy oʻzgaradi (3.2-rasm, b). Sath yanvar–fevralda eng chuqur (2,00–2,05 m), mart oxiridan koʻtarila boshlaydi va iyul oxirida eng sayoz holatga yetadi (1,57 m). May oyining ikkinchi yarmidan avgust oxirigacha sath 1,57–1,62 m oraligʻida turadi, sentabrdan boshlab yana chuqurlashadi. Yil ichidagi tebranish 0,48 m. Bu yoʻl sugʻorish mavsumi bilan mos keladi: 2.1-§ da koʻrsatilganidek, yogʻinlarning 65 foizi noyabr–aprelda tushadi, lekin sath shu davrda eng chuqur, koʻtarilish esa sugʻorish mavsumiga toʻgʻri keladi. Demak, sathni asosan sugʻorish va kanallardan sizib chiqqan suv belgilaydi \[130\]; lekin quduqlar atrofida berilgan suv hajmi nomaʼlum, shuning uchun bu son bilan tekshirilmadi.
 
-Massivlar boʻyicha mavsumiy oʻzgarish sezilarli farq qiladi (23 va 24-ilovalar): tebranish 0,32 m dan (T.Mirzayev) 0,85 m gacha (U.Qoraboyev).
+Massivlar boʻyicha mavsumiy oʻzgarish sezilarli farq qiladi (23 va 24-ilovalar): tebranish 0,35 m dan (Mashʼal) 0,80 m gacha (U.Qoraboyev).
 
-Massivlarni mavsumiy oʻzgarish boʻyicha ikki guruhga ajratish mumkin. Birinchi guruhda (Istiqlol, M.Toʻjiboyev, U.Qoraboyev) sath sugʻorish mavsumining avjida, iyul oxirida eng sayoz holatga yetadi. Bu massivlarda tebranish katta (0,43–0,85 m), yozgi koʻtarilish asosan sugʻorish suvining sizib oʻtishi bilan bogʻliq. Ikkinchi guruhda (Mashʼal, T.Mirzayev, Z.M.Bobur) sath may oyida eng sayoz boʻladi va yozda koʻtarilish toʻxtaydi. Bunday yoʻl vegetatsiya oldidan oʻtkaziladigan shoʻr yuvish va bahorgi sugʻorishlarning taʼsiri kuchliroq ekanini, yozda esa drenaj tarmogʻi ortiqcha suvni olib keta olishini koʻrsatadi. Paxtakor massivi oraliq holatda: eng sayoz sath iyun oʻrtasida.
+Massivlarni mavsumiy oʻzgarish boʻyicha ikki guruhga ajratish mumkin. Birinchi guruhda (Istiqlol, M.Toʻjiboyev, U.Qoraboyev, Z.M.Bobur, T.Mirzayev) sath sugʻorish mavsumining avjida, iyul oxiri – avgustda eng sayoz holatga yetadi; yozgi koʻtarilish asosan sugʻorish suvining sizib oʻtishi bilan bogʻliq, tebranish U.Qoraboyevda eng katta (0,80 m). Mashʼal massivida esa sath may oyida eng sayoz boʻladi va yozda koʻtarilish toʻxtaydi, tebranish eng kichik (0,35 m). Bunday yoʻl vegetatsiya oldidan oʻtkaziladigan shoʻr yuvish va bahorgi sugʻorishlarning taʼsiri kuchliroq ekanini, yozda esa drenaj tarmogʻi ortiqcha suvni olib keta olishini koʻrsatadi. Paxtakor massivi oraliq holatda: eng sayoz sath iyun oʻrtasida.
 
-U.Qoraboyev massivining yozgi eng sayoz sathi (1,45 m) tumandagi eng past koʻrsatkich, qishki eng chuqur sathi esa (2,29 m) eng chuqurlaridan biri. Massivning yillik oʻrtacha sathi (3.1-jadval) qoniqarli koʻrinsa ham, yozda sath kritik chuqurlikka yetadi. Bu massivda yillik oʻrtacha sath eng tez chuqurlashgan (yiliga 0,053 m), shuning uchun yillik oʻrtacha koʻrsatkich undagi holatni haqiqatdagidan yaxshiroq koʻrsatadi. Shu sababli drenaj tizimi samaradorligini baholashda yillik oʻrtacha emas, yozgi eng sayoz holat asosiy mezon boʻlishi kerak.
+U.Qoraboyev massivining yozgi eng sayoz sathi (1,49 m) tumandagi eng past koʻrsatkichlardan biri, qishki eng chuqur sathi esa (2,29 m) eng chuqurlaridan biri. Massivning yillik oʻrtacha sathi (3.1-jadval) qoniqarli koʻrinsa ham, yozda sath kritik chuqurlikka yetadi. Bu massivda yillik oʻrtacha sath eng tez chuqurlashgan (yiliga 0,058 m), shuning uchun yillik oʻrtacha koʻrsatkich undagi holatni haqiqatdagidan yaxshiroq koʻrsatadi. Shu sababli drenaj tizimi samaradorligini baholashda yillik oʻrtacha emas, yozgi eng sayoz holat asosiy mezon boʻlishi kerak.
 
 ## 3.3-§. Sizot suvi sathi xaritasi va uning aniqligi
 
 Quduqlar sathni faqat alohida nuqtalarda beradi, qarorlar esa maydon boʻyicha qabul qilinadi: qaysi massivning qancha qismida sath kritik chuqurlikdan sayoz, qayerda drenajni tekshirish kerak. Quduqlar orasidagi sathni topish uchun kriging usuli qoʻllanildi \[60, 91, 131\]. Uning afzalligi — har bir nuqtada baho bilan birga uning xatosini ham beradi \[48, 71\]. Shuning uchun sath xaritasidan tashqari xato xaritasi va sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi tuziladi. Hisoblar 2.4-§ da bayon etilgan tartibda bajarildi.
 
-**Boshlangʻich maʼlumotlar.** Xarita ikki koʻrsatkich boʻyicha tuzildi. Birinchisi har bir quduqning 2019–2024-yillardagi tozalangan oʻrtacha sathi; bunday quduqlar 168 ta. Ikkinchisi shu yillardagi iyul–avgust oylari oʻrtacha sathi (167 ta quduq). Yozgi sath drenajni baholashning asosiy mezoni (3.2-§), shuning uchun u alohida xaritalandi. Koʻp yillik oʻrtacha bitta yilning tasodifiy xatolarini kamaytiradi. Qoʻshni quduqlar orasidagi masofaning medianasi 606 m.
+**Boshlangʻich maʼlumotlar.** Xarita ikki koʻrsatkich boʻyicha tuzildi. Birinchisi har bir quduqning 2019–2025-yillardagi tozalangan oʻrtacha sathi; bunday quduqlar 162 ta. Ikkinchisi shu yillardagi iyul–avgust oylari oʻrtacha sathi (161 ta quduq). Yozgi sath drenajni baholashning asosiy mezoni (3.2-§), shuning uchun u alohida xaritalandi. Koʻp yillik oʻrtacha bitta yilning tasodifiy xatolarini kamaytiradi. Qoʻshni quduqlar orasidagi masofaning medianasi 608 m.
 
-Ikkala koʻrsatkichda ham qiymatlar notekis taqsimlangan (25-ilova). Yillik sathning oʻrtachasi 2,39 m, medianasi 2,25 m: sathi 4–6 m boʻlgan kam sonli quduqlar oʻrtachani oshiradi. Yozgi sath medianasi 1,93 m. Kriging uchun bu muhim emas, lekin ehtimollik xaritasida hisobga olinadi.
+Ikkala koʻrsatkichda ham qiymatlar notekis taqsimlangan (25-ilova). Yillik sathning oʻrtachasi 2,35 m, medianasi 2,24 m: sathi 4–6 m boʻlgan kam sonli quduqlar oʻrtachani oshiradi. Yozgi sath medianasi 1,97 m. Kriging uchun bu muhim emas, lekin ehtimollik xaritasida hisobga olinadi.
 
-**Variogramma.** Variogramma 500 m qadam bilan 10 km gacha hisoblandi (26-ilova, a). Eng qisqa masofada (0,5–1,0 km) u 0,52–0,57 m², yaʼni qiymatlar umumiy tarqoqligining (0,97 m²) qariyb yarmi. Demak, qoʻshni quduqlar sathi ham bir-biridan ancha farq qiladi: 500 m oraliqdagi ikki quduq orasidagi farq hududning istalgan ikki qudugʻi orasidagi farqning yarmiga teng. Masofa ortgan sari variogramma toʻgʻri chiziq boʻylab oʻsadi va toʻxtamaydi. Bu sathda tuman boʻylab umumiy yoʻnalish borligini koʻrsatadi \[97, 131\].
+**Variogramma.** Variogramma 500 m qadam bilan 10 km gacha hisoblandi (26-ilova, a). Eng qisqa masofada (0,5–1,0 km) u 0,47–0,48 m², yaʼni qiymatlar umumiy tarqoqligining (0,80 m²) qariyb 60 foizi. Demak, qoʻshni quduqlar sathi ham bir-biridan ancha farq qiladi: 500 m oraliqdagi ikki quduq orasidagi farq hududning istalgan ikki qudugʻi orasidagi farqdan unchalik kichik emas. Masofa ortgan sari variogramma toʻgʻri chiziq boʻylab oʻsadi va toʻxtamaydi. Bu sathda tuman boʻylab umumiy yoʻnalish borligini koʻrsatadi \[97, 131\].
 
-Bu umumiy yoʻnalish koordinatalar boʻyicha regressiya bilan tasdiqlandi: u sathdagi farqlarning 18 foizini tushuntiradi (p < 0,001). Sath sharq tomonga har kilometrda 0,10 m, janub tomonga har kilometrda 0,07 m chuqurlashadi. Yozgi sath uchun ham manzara oʻxshash. Bu yoʻnalish tumanning umumiy relyefiga va 3.2-§ da aniqlangan massivlar farqiga mos keladi: sayoz sathli Z.M.Bobur, Istiqlol va Mashʼal massivlari tumanning shimoliy va gʻarbiy qismida, chuqur sathli Y.Oxunboboyev va T.Mirzayev massivlari janubda joylashgan.
+Bu umumiy yoʻnalish koordinatalar boʻyicha regressiya bilan tasdiqlandi: u sathdagi farqlarning 17 foizini tushuntiradi (p < 0,001). Sath sharq tomonga har kilometrda 0,10 m, janub tomonga har kilometrda 0,05 m chuqurlashadi. Yozgi sath uchun ham manzara oʻxshash. Bu yoʻnalish tumanning umumiy relyefiga va 3.2-§ da aniqlangan massivlar farqiga mos keladi: sayoz sathli Z.M.Bobur, Istiqlol va Mashʼal massivlari tumanning shimoliy va gʻarbiy qismida, chuqur sathli Y.Oxunboboyev va T.Mirzayev massivlari janubda joylashgan.
 
 Turli yoʻnalishlar boʻyicha variogrammalar (26-ilova, b) deyarli farq qilmaydi: gʻarb–sharq yoʻnalishida sath biroz silliqroq oʻzgaradi, lekin farq kichik va barqaror emas, shuning uchun hisobga olinmadi.
 
 **Egri chiziqni tanlash.** Variogrammaga uchta nazariy egri chiziq (sferik, eksponensial va Gauss) moslashtirildi \[97\]. Bunda 10 km gacha masofa olindi, chunki kriging bahosini asosan eng yaqin quduqlar belgilaydi. Solishtirish uchun dasturning avtomatik tanlovi ham keltirilgan. Har bir variantning aniqligi quduqlarni navbat bilan chiqarib tekshirildi (27-ilova).
 
-Eng kichik xatoni ikkala eksponensial variant berdi (0,813–0,819 m). Biroq ular oʻz xatosini turlicha baholaydi: avtomatik variant xatoni taxminan 20 foiz kam koʻrsatadi, qoʻlda moslashtirilgan variant (nagget 0,50 m²) esa haqiqatga yaqin. Xato va ehtimollik xaritalari uchun aynan xatoni toʻgʻri baholash muhim, shuning uchun barcha xaritalar shu variant boʻyicha tuzildi.
+Eng kichik xatoni ikkala eksponensial variant berdi (0,778–0,793 m). Biroq ular oʻz xatosini turlicha baholaydi: avtomatik variant naggetni deyarli nolga teng oladi va xatoni qariyb ikki baravar kam koʻrsatadi, qoʻlda moslashtirilgan variant (nagget 0,42 m²) esa haqiqatga yaqin. Xato va ehtimollik xaritalari uchun aynan xatoni toʻgʻri baholash muhim, shuning uchun barcha xaritalar shu variant boʻyicha tuzildi.
 
 **Boshqa usullar bilan solishtirish.** Oddiy kriging yana ikki usul bilan solishtirildi. Universal krigingda sathning tuman boʻylab umumiy yoʻnalishi hisobga olinadi \[48, 131\]. Regressiya-krigingda sath avval drenaj tarmogʻi koʻrsatkichlari (kollektorgacha masofa, 1 km radiusdagi kollektorlar uzunligi) boʻyicha baholanadi, qolgan farq esa kriging bilan toʻldiriladi \[67\]. Bundan tashqari ikki oddiy usul — eng yaqin quduq qiymati va barcha quduqlar oʻrtachasi — ham hisoblandi (28-ilova).
 
-Umumiy yoʻnalishni yoki tarmoq koʻrsatkichlarini qoʻshish xaritani yaxshilamaydi: farq 0,01–0,02 m va oddiy kriging foydasiga. Tarmoq koʻrsatkichlari sath bilan bogʻlangan (3.4-§), lekin bashorat uchun juda kuchsiz. Eng yaqin quduq qiymati esa hudud oʻrtachasidan ham yomon baho beradi (1,052 m ga qarshi 0,991 m). Demak, alohida quduq oʻz atrofini toʻliq ifodalamaydi. Shu sababli bitta quduq oʻlchovi boʻyicha unga qoʻshni dalaning meliorativ holati haqida xulosa chiqarish xatoga olib keladi. Kriging hudud oʻrtachasiga nisbatan xatoni atigi 17 foizga kamaytiradi: yillik sath uchun 0,99 m dan 0,82 m gacha, yozgi sath uchun 0,93 m dan 0,77 m gacha.
+Umumiy yoʻnalishni yoki tarmoq koʻrsatkichlarini qoʻshish xaritani deyarli yaxshilamaydi: farq 0,01 m dan oshmaydi. Tarmoq koʻrsatkichlari sath bilan bogʻlangan (3.4-§), lekin bashorat uchun juda kuchsiz. Eng yaqin quduq qiymati esa hudud oʻrtachasidan ham yomon baho beradi (1,004 m ga qarshi 0,899 m). Demak, alohida quduq oʻz atrofini toʻliq ifodalamaydi. Shu sababli bitta quduq oʻlchovi boʻyicha unga qoʻshni dalaning meliorativ holati haqida xulosa chiqarish xatoga olib keladi. Kriging hudud oʻrtachasiga nisbatan xatoni atigi 12–13 foizga kamaytiradi: yillik sath uchun 0,90 m dan 0,78 m gacha, yozgi sath uchun 0,82 m dan 0,73 m gacha.
 
-**Oʻrtacha yillik sath xaritasi.** Natijada ikki xarita olindi (3.4-rasm): sath xaritasi va uning xatosi xaritasi. Xaritalar tuman chegarasi ichida, faqat eng yaqin quduqqacha masofa 1,5 km dan oshmaydigan hudud uchun tuzildi; bu hudud tuman maydonining 82 foizini qamraydi. Unda baholangan sath 1,57–4,52 m oraligʻida, hududning 32 foizida sath 2,0 m dan sayoz. Sayoz sathli zona tumanning shimoli-sharqidan janubi-gʻarbiga choʻzilgan va kollektor tarmogʻi zich joylashgan hududga toʻgʻri keladi; chuqur sathli zonalar janubda va sharqda joylashgan. Xato 0,79–1,11 m, quduqlar siyrak joylarda va hudud chekkalarida eng katta. Xato xaritasi kuzatuv tarmogʻini toʻldirish uchun asos boʻladi: yangi quduq xato eng katta joyga qoʻyilganda eng koʻp maʼlumot beradi (4.5-§).
+**Oʻrtacha yillik sath xaritasi.** Natijada ikki xarita olindi (3.4-rasm): sath xaritasi va uning xatosi xaritasi. Xaritalar tuman chegarasi ichida, faqat eng yaqin quduqqacha masofa 1,5 km dan oshmaydigan hudud uchun tuzildi; bu hudud tuman maydonining 81 foizini qamraydi. Unda baholangan sath 1,62–4,31 m oraligʻida, hududning 29 foizida sath 2,0 m dan sayoz. Sayoz sathli zona tumanning shimoli-sharqidan janubi-gʻarbiga choʻzilgan va kollektor tarmogʻi zich joylashgan hududga toʻgʻri keladi; chuqur sathli zonalar janubda va sharqda joylashgan. Xato 0,72–0,99 m, quduqlar siyrak joylarda va hudud chekkalarida eng katta. Xato xaritasi kuzatuv tarmogʻini toʻldirish uchun asos boʻladi: yangi quduq xato eng katta joyga qoʻyilganda eng koʻp maʼlumot beradi (4.5-§).
 
 
 ![](figures/fig35_kriging.png){width=15.5cm}
 
 
 ::: {custom-style="Sarlavha-rasm"}
-3.4-rasm. Oddiy kriging natijalari: a — sizot suvi sathining 2019–2024-yillardagi oʻrtacha xaritasi (chiziqlar — 0,5 m oraliqdagi teng chuqurlik chiziqlari); b — xarita xatosi. Nuqtalar — kuzatuv quduqlari, yashil chiziqlar — kollektorlar
+3.4-rasm. Oddiy kriging natijalari: a — sizot suvi sathining 2019–2025-yillardagi oʻrtacha xaritasi (chiziqlar — 0,5 m oraliqdagi teng chuqurlik chiziqlari); b — xarita xatosi. Nuqtalar — kuzatuv quduqlari, yashil chiziqlar — kollektorlar
 :::
 
-**Kriging xaritasi sayoz joylarni yashiradi.** Kriging bahosi qoʻshni quduqlarning oʻrtachasi, shuning uchun xarita haqiqatdan silliqroq va eng sayoz hamda eng chuqur qiymatlar unda yoʻqoladi \[60, 71\]. Qoʻshni quduqlar farqi katta boʻlgani uchun bu hududda silliqlash kuchli. Yozda 167 ta quduqdan 39 tasida (23 foiz) sath 1,5 m dan sayoz, kriging xaritasida esa bunday maydon hududning 1,1 foizi: xarita sayoz sathli maydonni oʻn baravardan ortiq kam koʻrsatadi. Bu farq quduqlar sayoz joylarda zichroq boʻlgani uchun emas: hudud kataklarga boʻlinib tenglashtirilganda ham sayoz quduqlar 20–24 foiz. Har bir quduq qolganlari boʻyicha baholanganda kriging 167 tadan faqat bittasida sathni 1,5 m dan sayoz deb topadi. Demak, kam koʻrsatish usulning oʻzidan kelib chiqadi.
+**Kriging xaritasi sayoz joylarni yashiradi.** Kriging bahosi qoʻshni quduqlarning oʻrtachasi, shuning uchun xarita haqiqatdan silliqroq va eng sayoz hamda eng chuqur qiymatlar unda yoʻqoladi \[60, 71\]. Qoʻshni quduqlar farqi katta boʻlgani uchun bu hududda silliqlash kuchli. Yozda 161 ta quduqdan 39 tasida (24 foiz) sath 1,5 m dan sayoz, kriging xaritasida esa bunday maydon hududning atigi 0,4 foizi: xarita sayoz sathli maydonni oʻnlab baravar kam koʻrsatadi. Bu farq quduqlar sayoz joylarda zichroq boʻlgani uchun emas: hudud kataklarga boʻlinib tenglashtirilganda ham sayoz quduqlar 21–25 foiz. Har bir quduq qolganlari boʻyicha baholanganda kriging 161 ta quduqning birortasida ham sathni 1,5 m dan sayoz deb topmaydi. Demak, kam koʻrsatish usulning oʻzidan kelib chiqadi.
 
 **Sayoz sath ehtimoli xaritasi.** Bu muammoni hal etish uchun xaritaga sath emas, ehtimol chiqarildi: har bir katakda yozgi sathning kritik chuqurlikdan (1,5 m) sayoz boʻlish ehtimoli kriging bahosi va uning xatosi orqali hisoblandi:
 
@@ -933,26 +933,26 @@ bu yerda ẑ — kriging bahosi, $\sigma_{K}$ — bahoning standart xatosi, $z_{
 
 
 ::: {custom-style="Sarlavha-rasm"}
-3.5-rasm. Iyul–avgustdagi sizot suvi sathi, 2019–2024-yillar oʻrtachasi: a — kriging bahosi; b — sathning 1,5 m dan sayoz boʻlish ehtimoli (qora chiziq — 0,3; massiv yozuvlarida — ehtimollik 0,3 dan katta maydon ulushi)
+3.5-rasm. Iyul–avgustdagi sizot suvi sathi, 2019–2025-yillar oʻrtachasi: a — kriging bahosi; b — sathning 1,5 m dan sayoz boʻlish ehtimoli (qora chiziq — 0,3; massiv yozuvlarida — ehtimollik 0,3 dan katta maydon ulushi)
 :::
 
-Ehtimollik xaritasi boʻyicha Mashʼal, Z.M.Bobur va Istiqlol massivlari ajralib turadi: bu massivlar maydonining 55–71 foizida yozgi sathning kritik chuqurlikdan sayoz boʻlish ehtimoli 0,3 dan katta, 1,5 m dan sayoz quduqlar ulushi 33–46 foiz. Tumandagi 1,5 m dan sayoz 39 ta quduqning 31 tasi aynan shu uch massivga toʻgʻri keladi. Paxtakor, U.Qoraboyev, T.Mirzayev va M.Toʻjiboyev massivlarida xavfli maydon 17–28 foiz, Y.Oxunboboyev massivida esa yozda ham sath 2,0 m dan chuqur. Biroq bu massiv maydonining atigi 57 foizi xarita bilan qoplangan va 3.1-§ ga koʻra uning maʼlumotlari eng kam ishonchli; shuning uchun bu massiv boʻyicha xulosa shartli.
+Ehtimollik xaritasi boʻyicha Mashʼal, Z.M.Bobur va Istiqlol massivlari ajralib turadi: bu massivlar maydonining 44–66 foizida yozgi sathning kritik chuqurlikdan sayoz boʻlish ehtimoli 0,3 dan katta, 1,5 m dan sayoz quduqlar ulushi 33–46 foiz. Tumandagi 1,5 m dan sayoz 39 ta quduqning 31 tasi aynan shu uch massivga toʻgʻri keladi. Paxtakor, U.Qoraboyev, T.Mirzayev va M.Toʻjiboyev massivlarida xavfli maydon 6–25 foiz, Y.Oxunboboyev massivida esa yozda ham sath 2,0 m dan chuqur. Biroq bu massiv maydonining atigi 57 foizi xarita bilan qoplangan va 3.1-§ ga koʻra uning maʼlumotlari eng kam ishonchli; shuning uchun bu massiv boʻyicha xulosa shartli.
 
-Massivlarni tartiblashda ehtimollik sath xaritasidan ishonchliroq. Masalan, U.Qoraboyev massivida maydonning 45 foizida baholangan sath 2,0 m dan sayoz, lekin sathning 1,5 m dan sayoz boʻlish ehtimoli 0,3 dan katta boʻlgan maydon atigi 19 foiz. Istiqlol massivida esa bu ikki koʻrsatkich bir-biriga yaqin (61 va 55 foiz): U.Qoraboyevda sath koʻpincha 1,5–2,0 m oraligʻida turadi, Istiqlolda esa kritik chegaradan pastga tushadi. 3.2-§ dagi mavsumiy tahlil (U.Qoraboyevda yozgi minimum 1,45 m) bilan birga olinganda, U.Qoraboyev uchun xavf qisqa muddatli, Istiqlol, Mashʼal va Z.M.Bobur uchun esa barqaror ekani koʻrinadi.
+Massivlarni tartiblashda ehtimollik sath xaritasidan ishonchliroq. Masalan, U.Qoraboyev massivida maydonning 35 foizida baholangan yozgi sath 2,0 m dan sayoz, lekin sathning 1,5 m dan sayoz boʻlish ehtimoli 0,3 dan katta boʻlgan maydon atigi 6 foiz. Istiqlol massivida esa bu ikki koʻrsatkich bir-biriga yaqin (56 va 44 foiz): U.Qoraboyevda sath koʻpincha 1,5–2,0 m oraligʻida turadi, Istiqlolda esa kritik chegaradan pastga tushadi. 3.2-§ dagi mavsumiy tahlil (U.Qoraboyevda yozgi minimum 1,49 m) bilan birga olinganda, U.Qoraboyev uchun xavf qisqa muddatli, Istiqlol, Mashʼal va Z.M.Bobur uchun esa barqaror ekani koʻrinadi.
 
-**Kritik chuqurlik va usul tanlovi.** 1,5 m chegarasi Oʻzbekiston sharoiti uchun adabiyotdan olingan \[55, 70\], biroq tuproq va minerallashuvga qarab u 2,0–2,5 m gacha olinadi. Shu sababli hisob 2,0 va 2,5 m uchun ham bajarildi (29-ilova). Chegara 2,0 m boʻlganda yozda sathi undan sayoz quduqlar 55 foiz, ehtimoli 0,3 dan katta maydon tumanning 71 foizi; 2,5 m boʻlganda mos ravishda 78 va 86 foiz. Foizlar chegaraga kuchli bogʻliq, massivlar tartibi esa yoʻq: krigingning boshqa turlarida ham Mashʼal, Z.M.Bobur va Istiqlol birinchi uchta oʻrinda. Ulardan biri (indikator kriging) xavfli maydonni ikki baravar kichik koʻrsatadi (19 foizga qarshi 40 foiz), shuning uchun foizlar taxminiy, massivlar tartibi esa ishonchli.
+**Kritik chuqurlik va usul tanlovi.** 1,5 m chegarasi Oʻzbekiston sharoiti uchun adabiyotdan olingan \[55, 70\], biroq tuproq va minerallashuvga qarab u 2,0–2,5 m gacha olinadi. Shu sababli hisob 2,0 va 2,5 m uchun ham bajarildi (29-ilova). Chegara 2,0 m boʻlganda yozda sathi undan sayoz quduqlar 54 foiz, ehtimoli 0,3 dan katta maydon tumanning 71 foizi; 2,5 m boʻlganda mos ravishda 80 va 91 foiz. Foizlar chegaraga kuchli bogʻliq, massivlar tartibi esa yoʻq: krigingning boshqa turlarida ham Mashʼal, Z.M.Bobur va Istiqlol birinchi uchta oʻrinda. Ulardan biri (indikator kriging) xavfli maydonni qariyb ikki baravar kichik koʻrsatadi (18 foizga qarshi 34 foiz), shuning uchun foizlar taxminiy, massivlar tartibi esa ishonchli.
 
-**Quduqlar sonining xarita aniqligiga taʼsiri.** Kuzatuv tarmogʻini rejalashtirish (4.5-§) uchun asosiy savol: quduqlar koʻpaytirilsa, xarita qanchalik aniqlashadi? Bunga quduqlarni sunʼiy kamaytirish tajribasi bilan javob berildi. 168 ta quduqdan tasodifiy 34 tasi nazorat uchun ajratildi, qolgan 134 tasidan esa 25, 40, 55, 70, 85 va 100 foizi tanlanib, ular boʻyicha nazorat quduqlaridagi sath baholandi. Tajriba har bir zichlik uchun 40 marta takrorlandi. Natijalar 30-ilovada keltirilgan.
+**Quduqlar sonining xarita aniqligiga taʼsiri.** Kuzatuv tarmogʻini rejalashtirish (4.5-§) uchun asosiy savol: quduqlar koʻpaytirilsa, xarita qanchalik aniqlashadi? Bunga quduqlarni sunʼiy kamaytirish tajribasi bilan javob berildi. 162 ta quduqdan tasodifiy 34 tasi nazorat uchun ajratildi, qolgan 128 tasidan esa 25, 40, 55, 70, 85 va 100 foizi tanlanib, ular boʻyicha nazorat quduqlaridagi sath baholandi. Tajriba har bir zichlik uchun 40 marta takrorlandi. Natijalar 30-ilovada keltirilgan.
 
-34 ta quduq (qoʻshni quduqlar orasi 1,2 km) boʻyicha xato 0,98 m boʻlib, hududiy oʻrtacha bilan baholashdan farq qilmaydi. Quduqlar soni 54 taga (980 m) yetganda xato 0,90 m gacha, 94 taga (800 m) yetganda 0,86 m gacha kamayadi. Shundan keyin xato deyarli oʻzgarmaydi: 114 va 134 ta quduqda 0,84–0,86 m. Demak, quduqlar orasini 800 m dan qisqartirish xaritani aniqlashtirmaydi. Sababi — qoʻshni quduqlar orasidagi katta farq: 500 m dan kichik masofadagi oʻzgarishni ushlash uchun quduqlar orasini bir necha baravar qisqartirish kerak boʻlardi.
+32 ta quduq (qoʻshni quduqlar orasi 1,2 km) boʻyicha xato 0,84 m boʻlib, hududiy oʻrtacha bilan baholashdan kam farq qiladi; 51 va 70 ta quduqda ham xato shunday (0,84–0,85 m). Quduqlar soni 90 taga (810 m) yetganda xato 0,79 m gacha kamayadi. Shundan keyin xato deyarli oʻzgarmaydi: 109 va 128 ta quduqda 0,78–0,80 m. Demak, quduqlar orasini 800 m dan qisqartirish xaritani aniqlashtirmaydi. Sababi — qoʻshni quduqlar orasidagi katta farq: 500 m dan kichik masofadagi oʻzgarishni ushlash uchun quduqlar orasini bir necha baravar qisqartirish kerak boʻlardi.
 
 Kuzatuv tarmogʻini xarita aniqligi uchun bir tekis zichlashtirish samarasiz: mavjud quduqlar soni bilan hudud boʻyicha umumiy manzara olinadi, undan keyingi har bir yangi quduq xaritani deyarli yaxshilamaydi. Yangi quduqlarni aniq savolga javob beradigan joylarga qoʻyish kerak: taʼmirlanadigan kollektorlar yaqiniga (taʼmir samarasini oʻlchash uchun, 4.3-§), sayoz sath ehtimoli yuqori massivlarga va xato eng katta chekka hududlarga (4.5-§).
 
 ## 3.4-§. Sizot suvi sathining drenaj tarmogʻi, kanallar va relyefga bogʻliqligi
 
-Drenaj nazariyasiga koʻra kollektor va zovurlar sizot suvi sathini oʻz tubi atrofidagi chuqurlikda ushlab turadi, ularning taʼsiri esa masofa ortishi bilan susayadi \[69, 78, 108\]. Shu sababli toʻgʻri ishlayotgan tarmoqda sath kollektorga yaqin joyda chuqurroq, oraliqlarda esa sayozroq boʻlishi kutiladi \[122\]. Ushbu paragrafda bu kuzatuv maʼlumotlari bilan tekshiriladi. 2.3-§ dagi GAT bazasi har bir quduq uchun quyidagilarni hisoblash imkonini berdi: eng yaqin kollektorgacha masofa, eng yaqin kanalgacha masofa, quduq atrofidagi 1 km radiusda joylashgan kollektorlar uzunligi (tarmoq zichligi) va quduqning mutlaq balandligi. Bundan tashqari, kadastr bilan bogʻlangan kollektorlar uchun eng yaqin kollektorning ishga tushirilgan yili, drenaj moduli (kollektor oxiridagi sarfning xizmat maydoniga nisbati) va solishtirma uzunligi olindi. Tahlil 2019–2024-yillardagi oʻrtacha sathi maʼlum boʻlgan 168 ta quduq boʻyicha bajarildi.
+Drenaj nazariyasiga koʻra kollektor va zovurlar sizot suvi sathini oʻz tubi atrofidagi chuqurlikda ushlab turadi, ularning taʼsiri esa masofa ortishi bilan susayadi \[69, 78, 108\]. Shu sababli toʻgʻri ishlayotgan tarmoqda sath kollektorga yaqin joyda chuqurroq, oraliqlarda esa sayozroq boʻlishi kutiladi \[122\]. Ushbu paragrafda bu kuzatuv maʼlumotlari bilan tekshiriladi. 2.3-§ dagi GAT bazasi har bir quduq uchun quyidagilarni hisoblash imkonini berdi: eng yaqin kollektorgacha masofa, eng yaqin kanalgacha masofa, quduq atrofidagi 1 km radiusda joylashgan kollektorlar uzunligi (tarmoq zichligi) va quduqning mutlaq balandligi. Bundan tashqari, kadastr bilan bogʻlangan kollektorlar uchun eng yaqin kollektorning ishga tushirilgan yili, drenaj moduli (kollektor oxiridagi sarfning xizmat maydoniga nisbati) va solishtirma uzunligi olindi. Tahlil 2019–2025-yillardagi oʻrtacha sathi maʼlum boʻlgan 162 ta quduq boʻyicha bajarildi.
 
-**Kollektorgacha masofa.** Sath kollektorga yaqinlashgan sari sayozlashadi (3.2-jadval). Kollektordan 150 m gacha boʻlgan quduqlarda oʻrtacha sath 1,98 m, 800 m dan uzoqdagilarda 3,10 m. Spearman korrelyatsiyasi ρ = +0,40 (95 foizlik ishonch oraligʻi 0,26–0,53). Bogʻlanish qishda ham, yozda ham saqlanadi (ρ = +0,38 va +0,37). Yozda sathi 1,5 m dan sayoz quduqlar ulushi kollektorga eng yaqin guruhda 38 foiz, eng uzoq guruhda esa nolga teng.
+**Kollektorgacha masofa.** Sath kollektorga yaqinlashgan sari sayozlashadi (3.2-jadval). Kollektordan 150 m gacha boʻlgan quduqlarda oʻrtacha sath 1,95 m, 800 m dan uzoqdagilarda 3,17 m. Spearman korrelyatsiyasi ρ = +0,42 (95 foizlik ishonch oraligʻi 0,28–0,54). Bogʻlanish qishda ham, yozda ham saqlanadi (ρ = +0,41 va +0,40). Yozda sathi 1,5 m dan sayoz quduqlar ulushi kollektorga eng yaqin guruhda 39 foiz, eng uzoq guruhda esa nolga teng.
 
 
 ::: {custom-style="Jadval-raqam"}
@@ -965,46 +965,46 @@ Drenaj nazariyasiga koʻra kollektor va zovurlar sizot suvi sathini oʻz tubi at
 
 | Kollektorgacha masofa | Quduqlar soni | Yillik oʻrtacha sath, m | Yanvar–fevral sathi, m | Iyul–avgust sathi, m | Mavsumiy koʻtarilish, m | Yozda 1,5 m dan sayoz quduqlar, % | Sen qiyaligi medianasi, sm/yil |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0–150 m | 47 | 1,98 | 2,21 | 1,81 | 0,39 | 38 | +1,7 |
-| 150–400 m | 57 | 2,30 | 2,54 | 2,08 | 0,46 | 28 | +2,2 |
-| 400–800 m | 33 | 2,48 | 2,79 | 2,22 | 0,57 | 15 | +2,2 |
-| 800 m dan uzoq | 31 | 3,10 | 3,36 | 2,71 | 0,65 | 0 | +6,3 |
+| 0–150 m | 46 | 1,95 | 2,18 | 1,77 | 0,41 | 39 | +1,8 |
+| 150–400 m | 56 | 2,24 | 2,48 | 2,02 | 0,46 | 29 | +2,1 |
+| 400–800 m | 32 | 2,37 | 2,68 | 2,13 | 0,56 | 16 | +2,9 |
+| 800 m dan uzoq | 28 | 3,17 | 3,43 | 2,77 | 0,65 | 0 | +6,3 |
 
-Izoh: mavsumiy koʻrsatkichlar 2019–2024-yillar boʻyicha (oxirgi guruhda 30 ta quduq); Sen qiyaligi kamida 8 yil maʼlumotli 112 ta quduq boʻyicha.
+Izoh: mavsumiy koʻrsatkichlar 2019–2025-yillar boʻyicha (oxirgi guruhda 27 ta quduq); Sen qiyaligi kamida 8 yil maʼlumotli 149 ta quduq boʻyicha.
 
-**Masofa zonalari xaritasi.** Masofa zonalari tumandagi barcha kollektor va zovurlar atrofida chizildi (3.6-rasm). Tuman maydonining 18 foizi kollektordan 150 m gacha, 19 foizi 150–400 m, 15 foizi 400–800 m oraligʻida, 47 foizi esa 800 m dan uzoqda joylashgan. Eng katta uzoq zona janubdagi Y.Oxunboboyev massivi va tumanning togʻ oldi chekkalariga toʻgʻri keladi. Kuzatuv quduqlari esa asosan tarmoq yaqinida: 168 ta quduqdan 104 tasi (62 foiz) kollektordan 400 m gacha, 800 m dan uzoqda atigi 31 tasi (18 foiz). Shu sababli monitoring tarmoq taʼsiridan tashqaridagi hududni, yaʼni tuman maydonining qariyb yarmini, kam qamraydi.
+**Masofa zonalari xaritasi.** Masofa zonalari tumandagi barcha kollektor va zovurlar atrofida chizildi (3.6-rasm). Tuman maydonining 18 foizi kollektordan 150 m gacha, 19 foizi 150–400 m, 15 foizi 400–800 m oraligʻida, 47 foizi esa 800 m dan uzoqda joylashgan. Eng katta uzoq zona janubdagi Y.Oxunboboyev massivi va tumanning togʻ oldi chekkalariga toʻgʻri keladi. Kuzatuv quduqlari esa asosan tarmoq yaqinida: 162 ta quduqdan 102 tasi (63 foiz) kollektordan 400 m gacha, 800 m dan uzoqda atigi 28 tasi (17 foiz). Shu sababli monitoring tarmoq taʼsiridan tashqaridagi hududni, yaʼni tuman maydonining qariyb yarmini, kam qamraydi.
 
-Xaritada 3.2-jadvaldagi qonuniyat yaqqol koʻrinadi. Yozda 1,5 m dan sayoz 39 ta quduqning 31 tasi Z.M.Bobur, Mashʼal va Istiqlol massivlarida, asosan 0–400 m zonalarda joylashgan (3.6-rasm, a). Sath eng tez chuqurlashayotgan massivlar esa tarmoq siyrak boʻlgan janub va janubi-sharqda: Sen qiyaligining medianasi Y.Oxunboboyevda yiliga 6,8 sm, M.Toʻjiboyevda 4,1 sm, T.Mirzayevda 3,7 sm (3.6-rasm, b).
+Xaritada 3.2-jadvaldagi qonuniyat yaqqol koʻrinadi. Yozda 1,5 m dan sayoz 39 ta quduqning 31 tasi Z.M.Bobur, Mashʼal va Istiqlol massivlarida, asosan 0–400 m zonalarda joylashgan (39 tadan 34 tasi; 3.6-rasm, a). Sath eng tez chuqurlashayotgan massivlar esa tarmoq siyrak boʻlgan janub va janubi-sharqda: Sen qiyaligining medianasi M.Toʻjiboyevda yiliga 6,6 sm, T.Mirzayevda 4,2 sm, Y.Oxunboboyevda undan ham katta, lekin u yerda bunday quduqlar atigi 5 ta (3.6-rasm, b).
 
 
 ![](figures/map3_collector_zones.png){width=15.5cm}
 
 
 ::: {custom-style="Sarlavha-rasm"}
-3.6-rasm. Kollektorlardan masofa zonalari: a — yozgi (iyul–avgust) sizot suvi sathi, 2019–2024-yillar; b — sathning oʻzgarish tezligi (Sen qiyaligi; toʻldirilgan belgilar — ishonchli oʻzgarish, p < 0,05)
+3.6-rasm. Kollektorlardan masofa zonalari: a — yozgi (iyul–avgust) sizot suvi sathi, 2019–2025-yillar; b — sathning oʻzgarish tezligi (Sen qiyaligi; toʻldirilgan belgilar — ishonchli oʻzgarish, p < 0,05)
 :::
 
-**Tarmoq zichligi.** Zichlik bilan bogʻlanish yanada kuchli: ρ = −0,47. Regressiya boʻyicha quduq atrofidagi 1 km radiusda kollektor uzunligi har 1 km ga ortganda sath oʻrtacha 0,18 m ga sayozroq boʻladi. Zichlik yozgi sath bilan ham xuddi shunday bogʻlangan (ρ = −0,45).
+**Tarmoq zichligi.** Zichlik bilan bogʻlanish yanada kuchli: ρ = −0,47. Regressiya boʻyicha quduq atrofidagi 1 km radiusda kollektor uzunligi har 1 km ga ortganda sath oʻrtacha 0,17 m ga sayozroq boʻladi. Zichlik yozgi sath bilan ham xuddi shunday bogʻlangan (ρ = −0,46).
 
-**Bogʻlanish shakli.** Sath va kollektorgacha masofa orasidagi bogʻlanish chiziqli emas (31-ilova, a). Ikki qismli toʻgʻri chiziq bilan sinish nuqtasi 850 m da topildi: shu masofagacha sath har 100 m da oʻrtacha 0,12 m chuqurlashadi, undan keyin deyarli oʻzgarmaydi (har 100 m da 0,02 m). Bu oddiy toʻgʻri chiziqdan yaxshiroq (p = 0,018), lekin sinish nuqtasining ishonch oraligʻi keng (100–1 075 m), chunki 800 m dan uzoqda quduqlar kam (31 ta). Shuning uchun 850 m kollektor taʼsir qiladigan hududning taxminiy kengligi sifatida qaraladi.
+**Bogʻlanish shakli.** Sath va kollektorgacha masofa orasidagi bogʻlanish chiziqli emas (31-ilova, a). Ikki qismli toʻgʻri chiziq bilan sinish nuqtasi taxminan 1 000 m da topildi: shu masofagacha sath har 100 m da oʻrtacha 0,11 m chuqurlashadi, undan keyin deyarli oʻzgarmaydi (har 100 m da 0,03 m). Bu oddiy toʻgʻri chiziqdan yaxshiroq (p = 0,022), lekin sinish nuqtasining ishonch oraligʻi keng (250–1 075 m), chunki 800 m dan uzoqda quduqlar kam (28 ta). Shuning uchun 0,8–1,0 km kollektor taʼsir qiladigan hududning taxminiy kengligi sifatida qaraladi.
 
-**Kanallar va relyef.** Kanalgacha masofa bilan bogʻlanish kuchsiz (ρ = −0,18) va boshqa omillar hisobga olinganda yoʻqoladi. Balandlik bilan bogʻlanish ham kuchsiz (ρ = +0,23): balandlik sathdagi farqlarning atigi 2 foizini tushuntiradi. Demak, tekis vodiyda relyef sizot oqimining yoʻnalishini belgilaydi, lekin sath chuqurligini belgilamaydi.
+**Kanallar va relyef.** Kanalgacha masofa bilan bogʻlanish kuchsiz (ρ = −0,16) va boshqa omillar hisobga olinganda yoʻqoladi. Balandlik bilan bogʻlanish ham kuchsiz (ρ = +0,24): balandlik sathdagi farqlarning atigi 3 foizini tushuntiradi. Demak, tekis vodiyda relyef sizot oqimining yoʻnalishini belgilaydi, lekin sath chuqurligini belgilamaydi.
 
-**Uch omil birga.** Uch omil birga olinganda (32-ilova) faqat tarmoq koʻrsatkichi ishonchli boʻlib qoladi. Ular birgalikda sathdagi farqlarning 15–20 foizini tushuntiradi.
+**Uch omil birga.** Uch omil birga olinganda (32-ilova) faqat tarmoq koʻrsatkichi ishonchli boʻlib qoladi. Ular birgalikda sathdagi farqlarning 19–21 foizini tushuntiradi.
 
-**Qoʻshni quduqlar taʼsirini tekshirish.** Yaqin quduqlar sathi oʻxshash (3.3-§), shuning uchun ular toʻliq mustaqil kuzatuv emas va oddiy hisob natijani ishonchliroq koʻrsatishi mumkin. Buni tekshirish uchun hudud 2×2 km kataklarga boʻlinib, hisob kataklar boʻyicha takrorlandi (33-ilova; Moran indeksi \[94\]). Sathning masofa va zichlik bilan bogʻlanishi bu holda ham saqlanadi: ρ ning ishonch oraligʻi +0,26 … +0,52 va −0,58 … −0,33. Massivlar ichida U.Qoraboyev va M.Toʻjiboyevda bogʻlanish ishonchli qoladi, Istiqlol va Z.M.Bobur massivlarida esa chegarada.
+**Qoʻshni quduqlar taʼsirini tekshirish.** Yaqin quduqlar sathi oʻxshash (3.3-§), shuning uchun ular toʻliq mustaqil kuzatuv emas va oddiy hisob natijani ishonchliroq koʻrsatishi mumkin. Buni tekshirish uchun hudud 2×2 km kataklarga boʻlinib, hisob kataklar boʻyicha takrorlandi (33-ilova; Moran indeksi \[94\]). Sathning masofa va zichlik bilan bogʻlanishi bu holda ham saqlanadi: ρ ning ishonch oraligʻi +0,28 … +0,54 va −0,59 … −0,32. Massivlar ichida U.Qoraboyev va M.Toʻjiboyevda bogʻlanish ishonchli qoladi, Istiqlol va Z.M.Bobur massivlarida esa chegarada.
 
 **Massivlar ichidagi bogʻlanish.** Topilgan bogʻlanish massivlar orasidagi farqning natijasi boʻlishi mumkin edi: masalan, Y.Oxunboboyev massivida quduqlar kollektordan oʻrtacha 3,2 km uzoqda va sath ham eng chuqur. Buni tekshirish uchun bogʻlanish faqat bir massiv ichidagi quduqlarni solishtirib baholandi \[34\] (33-ilova).
 
-Bunda bogʻlanish atigi 9–10 foizga kuchsizlanadi va ishonchli qoladi, yaʼni uni massivlar orasidagi emas, massiv ichidagi farq belgilaydi. Kollektorgacha masofa bilan bogʻlanish toʻrtta massivda ishonchli: U.Qoraboyev (ρ = +0,60), M.Toʻjiboyev (ρ = +0,50), Istiqlol (ρ = +0,40) va Z.M.Bobur (ρ = +0,39). T.Mirzayev massivida yoʻnalish shu, lekin quduqlar kam (ρ = +0,42; p = 0,13). Mashʼal va Paxtakor massivlarida esa bogʻlanish yoʻq (ρ = −0,22 va −0,08). Mashʼal massivida sath 3.2-§ va 3.3-§ ga koʻra tumandagi eng sayozlar qatorida va quduqlar kollektorga yaqin joylashgan (oʻrtacha 284 m), Paxtakor esa eng kichik massiv (19 ta quduq). Bu massivlarda sathni kollektorlar joylashuvidan koʻra boshqa mahalliy omillar belgilaydi.
+Bunda bogʻlanish atigi 12–17 foizga kuchsizlanadi va ishonchli qoladi, yaʼni uni massivlar orasidagi emas, massiv ichidagi farq belgilaydi. Kollektorgacha masofa bilan bogʻlanish toʻrtta massivda ishonchli: U.Qoraboyev (ρ = +0,61), M.Toʻjiboyev (ρ = +0,58), Z.M.Bobur (ρ = +0,41) va Istiqlol (ρ = +0,39; p = 0,053). T.Mirzayev massivida yoʻnalish shu, lekin quduqlar kam (ρ = +0,32; p = 0,34). Mashʼal va Paxtakor massivlarida esa bogʻlanish yoʻq (ρ = −0,26 va −0,11). Mashʼal massivida sath 3.2-§ va 3.3-§ ga koʻra tumandagi eng sayozlar qatorida va quduqlar kollektorga yaqin joylashgan (oʻrtacha 284 m), Paxtakor esa eng kichik massiv (19 ta quduq). Bu massivlarda sathni kollektorlar joylashuvidan koʻra boshqa mahalliy omillar belgilaydi.
 
-**Mavsumiy koʻtarilish.** Agar kollektor sathning yozgi koʻtarilishini cheklasa, kollektorga yaqin quduqlarda mavsumiy koʻtarilish kichikroq boʻlishi kerak. Maʼlumotlarda shunday manzara kuzatiladi: kollektorgacha 150 m boʻlgan quduqlarda sath yanvar–fevraldan iyul–avgustgacha oʻrtacha 0,39 m ga, 800 m dan uzoqdagilarda 0,65 m ga koʻtariladi (3.2-jadval va 31-ilova, b). Biroq bu farqni kollektor taʼsiri deb talqin qilib boʻlmaydi. Mavsumiy koʻtarilish birinchi navbatda qishki sathga bogʻliq: sathi chuqur quduqda koʻtarilish uchun joy koʻp. Qishki sath va masofa birga olinganda qishki sath har 1 m chuqurlashganda koʻtarilish 0,23 m ga ortadi, masofaning taʼsiri esa yoʻqoladi. Bundan tashqari, kollektordan uzoqdagi quduqlarda kesilgan oʻlchovlar ulushi ancha yuqori (9,9 foizga qarshi 29,7 foiz), shuning uchun u yerda qishki sath haqiqatda yanada chuqurroq va mavsumiy koʻtarilish kam baholangan. Mavjud maʼlumotlar kollektorlarning sath koʻtarilishini cheklash taʼsirini alohida ajratib koʻrsatishga imkon bermaydi.
+**Mavsumiy koʻtarilish.** Agar kollektor sathning yozgi koʻtarilishini cheklasa, kollektorga yaqin quduqlarda mavsumiy koʻtarilish kichikroq boʻlishi kerak. Maʼlumotlarda shunday manzara kuzatiladi: kollektorgacha 150 m boʻlgan quduqlarda sath yanvar–fevraldan iyul–avgustgacha oʻrtacha 0,41 m ga, 800 m dan uzoqdagilarda 0,65 m ga koʻtariladi (3.2-jadval va 31-ilova, b). Biroq bu farqni kollektor taʼsiri deb talqin qilib boʻlmaydi. Mavsumiy koʻtarilish birinchi navbatda qishki sathga bogʻliq: sathi chuqur quduqda koʻtarilish uchun joy koʻp. Qishki sath va masofa birga olinganda qishki sath har 1 m chuqurlashganda koʻtarilish 0,23 m ga ortadi, masofaning taʼsiri esa yoʻqoladi. Bundan tashqari, kollektordan uzoqdagi quduqlarda kesilgan oʻlchovlar ulushi ancha yuqori (8,4 foizga qarshi 29,1 foiz), shuning uchun u yerda qishki sath haqiqatda yanada chuqurroq va mavsumiy koʻtarilish kam baholangan. Mavjud maʼlumotlar kollektorlarning sath koʻtarilishini cheklash taʼsirini alohida ajratib koʻrsatishga imkon bermaydi.
 
-**Kollektorlarning kadastr koʻrsatkichlari.** 87 ta quduq kadastrda nomi bilan aniqlangan 41 ta kollektordan 500 m gacha masofada joylashgan. Bu kollektorlar 1948–1985-yillarda ishga tushirilgan, oʻrtacha yoshi 68 yil. Loyiha drenaj moduli asosan 0,40–1,54 l/(s·ga), medianasi 0,83 l/(s·ga). Bu koʻrsatkichlarning hech biri quduqdagi sath bilan bogʻlanmagan (kollektor yoshi, drenaj moduli va solishtirma uzunlik bilan ρ = +0,03…+0,11). Guruhlar boʻyicha oʻrtachalar ham bir tomonlama oʻzgarmaydi (34-ilova).
+**Kollektorlarning kadastr koʻrsatkichlari.** 85 ta quduq kadastrda nomi bilan aniqlangan 41 ta kollektordan 500 m gacha masofada joylashgan. Bu kollektorlar 1948–1985-yillarda ishga tushirilgan, oʻrtacha yoshi 68 yil. Loyiha drenaj moduli asosan 0,40–1,54 l/(s·ga), medianasi 0,83 l/(s·ga). Bu koʻrsatkichlarning hech biri quduqdagi sath bilan bogʻlanmagan (kollektor yoshi, drenaj moduli va solishtirma uzunlik bilan ρ = −0,01…+0,12). Guruhlar boʻyicha oʻrtachalar ham bir tomonlama oʻzgarmaydi (34-ilova).
 
-Ular birga olinganda ham faqat kollektorgacha masofa ishonchli, uchala koʻrsatkich esa sathdagi farqlarning atigi 5 foizini tushuntiradi. Kadastr koʻrsatkichlari kollektorning hozirgi ish holatini aks ettirmaydi: drenaj moduli loyihaviy qiymat boʻlib, kollektorning loyqa bosishi, oʻsimlik bilan qoplanishi va chiqish qismidagi suv sathi hisobga olinmagan. Kollektorning haqiqiy holatini baholash uchun gidrometrik oʻlchovlar (oqim sarfi, suv sathi) va texnik koʻrik maʼlumotlari zarur \[40, 128\]. Bu koʻrsatkichlarni monitoring tizimiga kiritish taklifi 4.5-§ da beriladi.
+Ular birga olinganda ham faqat kollektorgacha masofa ishonchli, uchala koʻrsatkich esa sathdagi farqlarning atigi 7 foizini tushuntiradi. Kadastr koʻrsatkichlari kollektorning hozirgi ish holatini aks ettirmaydi: drenaj moduli loyihaviy qiymat boʻlib, kollektorning loyqa bosishi, oʻsimlik bilan qoplanishi va chiqish qismidagi suv sathi hisobga olinmagan. Kollektorning haqiqiy holatini baholash uchun gidrometrik oʻlchovlar (oqim sarfi, suv sathi) va texnik koʻrik maʼlumotlari zarur \[40, 128\]. Bu koʻrsatkichlarni monitoring tizimiga kiritish taklifi 4.5-§ da beriladi.
 
-**Koʻp yillik oʻzgarish va tarmoq.** Sathning koʻp yillik oʻzgarishi ham kollektorgacha masofaga bogʻliq (3.2-jadval va 31-ilova, c). Kollektordan 150 m gacha boʻlgan quduqlarda Sen qiyaligining medianasi yiliga 1,7 sm, 800 m dan uzoqdagilarda esa yiliga 6,3 sm: uzoqdagi quduqlarda sath qariyb toʻrt baravar tez chuqurlashgan. Farq yiliga 4,7 sm, lekin uning ishonch oraligʻi keng (0,4–7,8 sm; p = 0,006), shuning uchun «toʻrt baravar» taxminiy. Bogʻlanish ishonchli (masofa bilan ρ = +0,25, zichlik bilan ρ = −0,34) va massiv ichida solishtirganda ham saqlanadi.
+**Koʻp yillik oʻzgarish va tarmoq.** Sathning koʻp yillik oʻzgarishi ham kollektorgacha masofaga bogʻliq (3.2-jadval va 31-ilova, c). Kollektordan 150 m gacha boʻlgan quduqlarda Sen qiyaligining medianasi yiliga 1,8 sm, 800 m dan uzoqdagilarda esa yiliga 6,3 sm: uzoqdagi quduqlarda sath qariyb uch yarim baravar tez chuqurlashgan. Farq yiliga 4,5 sm, ishonch oraligʻi 1,6–8,0 sm (p = 0,0002), shuning uchun «uch yarim baravar» taxminiy. Bogʻlanish ishonchli (masofa bilan ρ = +0,30, zichlik bilan ρ = −0,45) va massiv ichida solishtirganda ham saqlanadi.
 
 Bu bogʻliqlik 3.2-§ da aniqlangan chuqurlashishning sababi haqida maʼlumot beradi. Agar chuqurlashish asosan 2016–2018-yillardagi kollektorlar taʼmirining natijasi boʻlganida, u kollektorlarga yaqin joylarda eng kuchli boʻlishi kerak edi. Kuzatuvda esa aksincha: chuqurlashish kollektordan uzoqda eng kuchli. Bunga ikki izoh bor. Birinchisi: chuqurlashishni tuman miqyosidagi omil, masalan sugʻorish suvi hajmi yoki sugʻorish rejimining oʻzgarishi belgilaydi va bu omil drenaj taʼsiridagi joylarda kamroq seziladi. Ikkinchisi: kollektor yaqinida sath kollektor tubining chuqurligi bilan cheklangan va u yerda sath kam oʻzgaradi, kollektordan uzoqda esa sath erkinroq oʻzgaradi. Ikkala izoh ham bir xulosaga olib keladi: tumandagi sath chuqurlashishini toʻgʻridan-toʻgʻri drenaj tarmogʻi taʼmiriga bogʻlab boʻlmaydi. Taʼmir samarasi 4.3-§ da alohida, taʼmirlangan va taʼmirlanmagan kollektorlar yonidagi quduqlarni solishtirib baholanadi.
 
@@ -1012,7 +1012,7 @@ Bu bogʻliqlik 3.2-§ da aniqlangan chuqurlashishning sababi haqida maʼlumot be
 
 Bir yildagi turli joylarni solishtirib drenaj samarasini baholab boʻlmaydi: tarmogʻi zich hududda sath sayoz boʻlishi tarmoq yomon ishlayotganini bildirmaydi. Massivlar oʻrtachasini solishtirishga tayangan baholar shu sababli notoʻgʻri xulosaga olib kelishi mumkin. Kadastrdagi loyihaviy koʻrsatkichlar (yosh, drenaj moduli) kollektorning hozirgi samaradorligini baholash uchun yaroqsiz. Drenaj taʼsirini aniqlash uchun vaqt boʻyicha taqqoslash zarur: bir xil quduqda tarmoq holati oʻzgarishidan oldingi va keyingi sath. Bunday tahlil 4.3-§ da bajariladi.
 
-Koʻrib chiqilgan omillar sathdagi farqlarning 67–85 foizini tushuntirmaydi. Bu 3.3-§ dagi xulosa bilan mos: sath qisqa masofada mahalliy omillar (sugʻorish rejimi, tuproqning suv oʻtkazuvchanligi, ichki zovurlar holati) taʼsirida oʻzgaradi va bu omillar boʻyicha quduq darajasidagi maʼlumot mavjud emas.
+Koʻrib chiqilgan omillar sathdagi farqlarning qariyb 80 foizini tushuntirmaydi. Bu 3.3-§ dagi xulosa bilan mos: sath qisqa masofada mahalliy omillar (sugʻorish rejimi, tuproqning suv oʻtkazuvchanligi, ichki zovurlar holati) taʼsirida oʻzgaradi va bu omillar boʻyicha quduq darajasidagi maʼlumot mavjud emas.
 
 ## 3.5-§. Sizot suvlari minerallashuvi va shoʻrlanish xavfi
 
@@ -1040,9 +1040,9 @@ Ikki manba bir-biri bilan ham solishtirildi. 2009-yilda ikki manba yaxshi mos ke
 
 **Minerallashuvning sath va tarmoq bilan bogʻliqligi.** Quduqlar boʻyicha minerallashuv sath bilan kuchsiz bogʻlangan (ρ = −0,12…−0,16; ishonchli emas): sath sayoz joyda minerallashuv biroz yuqori. Kollektorgacha masofa, tarmoq zichligi va kanalgacha masofa bilan bogʻlanish umuman yoʻq. Minerallashuvning hududiy taqsimotini massivlar miqyosidagi gidrogeologik sharoit (sizot oqimining yoʻnalishi, suvli qatlam tarkibi, sizot suvining hududda turib qolish vaqti) belgilaydi \[57, 70\]. Tumanning gʻarbiy qismida minerallashuv yuqoriligi 3.3-§ dagi sathning umumiy yoʻnalishi bilan mos: sizot suvi shimoli-gʻarbiy qismda sayozroq va u yerda bugʻlanish orqali tuz toʻplanishi kuchliroq.
 
-**Shoʻrlanish xavfi.** Sath va minerallashuv birgalikda baholash uchun quduqlar ikki belgi boʻyicha guruhlandi: yozgi sath (2019–2024-yillar, iyul–avgust) va minerallashuv medianasi (2004–2010-yillar). Natijalar 38-ilovada keltirilgan.
+**Shoʻrlanish xavfi.** Sath va minerallashuv birgalikda baholash uchun quduqlar ikki belgi boʻyicha guruhlandi: yozgi sath (2019–2025-yillar, iyul–avgust) va minerallashuv medianasi (2004–2010-yillar). Natijalar 38-ilovada keltirilgan.
 
-Yozgi sath 2,0 m dan sayoz va minerallashuv 1 g/l dan yuqori boʻlgan quduqlar 56 ta (50 foiz); shundan 29 tasida (26 foiz) yozgi sath 1,5 m dan ham sayoz. Bu quduqlar shoʻrlanish xavfi eng yuqori nuqtalar hisoblanadi. Ular massivlar boʻyicha notekis taqsimlangan (37-ilova): Mashʼal va Z.M.Bobur massivlarida 17 tadan, Istiqlol massivida 12 ta, qolgan toʻrtta massivda jami 10 ta; xavfli quduqlarning 82 foizi uchta massivga toʻgʻri keladi. Bu 3.3-§ dagi ehtimollik xaritasiga mos: oʻsha uchta massivda yozda sath kritik chuqurlikdan sayoz boʻlish ehtimoli eng yuqori. Sath va minerallashuv boʻyicha alohida baholar bir xil massivlarni ajratadi.
+Yozgi sath 2,0 m dan sayoz va minerallashuv 1 g/l dan yuqori boʻlgan quduqlar 56 ta (50 foiz); shundan 29 tasida (26 foiz) yozgi sath 1,5 m dan ham sayoz. Bu quduqlar shoʻrlanish xavfi eng yuqori nuqtalar hisoblanadi. Ular massivlar boʻyicha notekis taqsimlangan (37-ilova): Mashʼal massivida 18 ta, Z.M.Bobur massivida 17 ta, Istiqlol massivida 11 ta, qolgan toʻrtta massivda jami 10 ta; xavfli quduqlarning 82 foizi uchta massivga toʻgʻri keladi. Bu 3.3-§ dagi ehtimollik xaritasiga mos: oʻsha uchta massivda yozda sath kritik chuqurlikdan sayoz boʻlish ehtimoli eng yuqori. Sath va minerallashuv boʻyicha alohida baholar bir xil massivlarni ajratadi.
 
 Xavfli quduqlarning joylashuvi va massivlar boʻyicha ulushi 3.8-rasmda koʻrsatilgan. Xaritada sath va minerallashuv bitta rang shkalasida birga berilgan, xavf guruhi belgi shakli bilan ajratilgan. Xavfli quduqlar ulushi Mashʼal massivida 81 foiz (21 tadan 17 tasi), Z.M.Bobur massivida 74 foiz, Istiqlolda 63 foiz, Paxtakor va M.Toʻjiboyev massivlarida 27–29 foiz, U.Qoraboyev va T.Mirzayev massivlarida esa 8–11 foiz. Y.Oxunboboyev massivi boʻyicha 2004–2010-yillarda minerallashuv oʻlchanmagan.
 
@@ -1051,7 +1051,7 @@ Xavfli quduqlarning joylashuvi va massivlar boʻyicha ulushi 3.8-rasmda koʻrsat
 
 
 ::: {custom-style="Sarlavha-rasm"}
-3.8-rasm. Shoʻrlanish xavfi: a — quduqlar boʻyicha yozgi sath (2019–2024) va minerallashuv (2004–2010) birgalikda; b — massivlar boʻyicha xavfli quduqlar ulushi (yozgi sath < 2,0 m va minerallashuv ≥ 1 g/l)
+3.8-rasm. Shoʻrlanish xavfi: a — quduqlar boʻyicha yozgi sath (2019–2025) va minerallashuv (2004–2010) birgalikda; b — massivlar boʻyicha xavfli quduqlar ulushi (yozgi sath < 2,0 m va minerallashuv ≥ 1 g/l)
 :::
 
 **2025-yilda zovur suvi boʻyicha tekshiruv.** 2010-yildan keyin sizot suvi minerallashuvi quduqlarda oʻlchanmagan, lekin 2025-yilda massivlardan suv chiqaradigan kollektorlarda zovur suvining minerallashuvi har oy oʻlchangan (75-ilova). Eng yuqori qiymatlar Mashʼal (Polvontosh kollektori, yillik oʻrtacha 1,40 g/l) va Paxtakor (Gʻarbiy kollektori, 1,36 g/l) massivlarida; bu ikki kollektorda minerallashuv may va iyul–sentabrda 2,0–2,7 g/l gacha koʻtariladi. Istiqlol kollektorida u 0,95 g/l, Z.M.Bobur kollektorlarida 0,72–0,76 g/l. Mashʼal massivining eng yuqori oʻrinda turishi 2004–2010-yillardagi sizot suvi maʼlumotlariga va tavsiyanomadagi 2024-yil maʼlumotlariga \[33\] mos keladi. Z.M.Bobur massivida esa kollektor suvi kam minerallashgan, garchi 2004–2010-yillarda bu massivda minerallashgan sizot suvli quduqlar boʻlgan; bu farqni quduqlarda qayta oʻlchab tekshirish kerak (T-8). Zovur suvi bir necha manbaning aralashmasi, shuning uchun u quduqlardagi oʻlchov oʻrnini bosmaydi.
@@ -1062,17 +1062,17 @@ Bu bahoning cheklovi shundaki, sath va minerallashuv turli davrlarga tegishli. 2
 
 ## 3.6-§. Marhamat tumani natijalarini Andijon viloyati tumanlari bilan solishtirish
 
-Oldingi natijalar bitta tumanga tegishli. Ularni umumlashtirish uchun ikki savolga javob kerak: Marhamatdagi maʼlumot sifati viloyat uchun odatiymi yoki istisnomi, va «sath chuqur joylarda maʼlumot ishonchsiz» degan qonuniyat (3.1-§) boshqa tumanlarda ham bormi. Buning uchun meliorativ ekspeditsiyaning Andijon viloyatidagi 14 ta tuman boʻyicha 2009–2023-yillardagi kuzatuv jadvallari tahlil qilindi. Jadvallar Marhamat tumani jadvallari bilan bir xil shaklda: har bir quduq uchun yiliga 36 ta oʻn kunlik oʻlchov. Jami 1 972 ta quduq va 854 676 ta oʻlchov mavjud (massivlar va tumanlar boʻyicha jami qatorlari chiqarilgan).
+Oldingi natijalar bitta tumanga tegishli. Ularni umumlashtirish uchun ikki savolga javob kerak: Marhamatdagi maʼlumot sifati viloyat uchun odatiymi yoki istisnomi, va «sath chuqur joylarda maʼlumot ishonchsiz» degan qonuniyat (3.1-§) boshqa tumanlarda ham bormi. Buning uchun meliorativ ekspeditsiyaning Andijon viloyatidagi 14 ta tuman boʻyicha 2009–2023 va 2025-yillardagi kuzatuv jadvallari tahlil qilindi (2024-yil boʻyicha viloyat jadvali mavjud emas). Jadvallar Marhamat tumani jadvallari bilan bir xil shaklda: har bir quduq uchun yiliga 36 ta oʻn kunlik oʻlchov. Jami 1 973 ta quduq va 914 169 ta oʻlchov mavjud (massivlar va tumanlar boʻyicha jami qatorlari chiqarilgan).
 
-Barcha tumanlarga 3.1-§ dagi tekshiruv qoidalari bir xil tartibda qoʻllanildi. Har bir tumanda 1–3 yil boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emas, bu yillar tahlildan chiqarildi. Qolgan yillar boʻyicha yil ichidagi oʻzgarmas qatorlar (7 tadan ortiq oʻlchovi boʻlgan va barcha oʻlchovlari bir xil qiymatga ega quduq-yillar) va oʻlchov birligi xatolari aniqlandi. Qoʻshimcha koʻrsatkich sifatida bir xonali yaxlit qiymatlar (masalan, 2,0; 2,5; 3,0 m) ulushi hisoblandi: santimetr aniqligida oʻlchanadigan koʻrsatkichda bunday qiymatlarning koʻpligi oʻlchov taxminiy yozilganini bildirishi mumkin. Natijalar 39-ilovada keltirilgan. Marhamat tumani boʻyicha bu yerda olingan koʻrsatkichlar 3.1-§ dagilar bilan mos keladi (yaroqli oʻlchovlar ulushi 88,2 va 87,7 foiz), farq faqat davr chegarasi (2024-yil viloyat jadvalida yoʻq) bilan bogʻliq.
+Barcha tumanlarga 3.1-§ dagi tekshiruv qoidalari bir xil tartibda qoʻllanildi. Har bir tumanda 1–3 yil boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emas, bu yillar tahlildan chiqarildi. Qolgan yillar boʻyicha yil ichidagi oʻzgarmas qatorlar (6 tadan ortiq oʻlchovi boʻlgan va kamida 30/36 ulushida bir xil qiymatga ega quduq-yillar) va oʻlchov birligi xatolari aniqlandi. Qoʻshimcha koʻrsatkich sifatida bir xonali yaxlit qiymatlar (masalan, 2,0; 2,5; 3,0 m) ulushi hisoblandi: santimetr aniqligida oʻlchanadigan koʻrsatkichda bunday qiymatlarning koʻpligi oʻlchov taxminiy yozilganini bildirishi mumkin. Natijalar 39-ilovada keltirilgan. Marhamat tumani boʻyicha bu yerda olingan koʻrsatkichlar 3.1-§ dagilar bilan mos keladi (yaroqli oʻlchovlar ulushi ikkala hisobda ham 85,2 foiz).
 
-**Maʼlumotlar sifatining tumanlar orasidagi farqi.** Tumanlar maʼlumotlar sifati boʻyicha katta farq qiladi. Oltinkoʻl, Boʻston, Shahrixon, Ulugʻnor, Buloqboshi va Baliqchi tumanlarida oʻzgarmas qatorlar 5 foizdan kam, yaroqli oʻlchovlar 96–100 foiz. Asaka, Paxtaobod, Qoʻrgʻontepa va Jalaquduq tumanlarida esa quduq-yillarning 22–29 foizida yil davomida bitta qiymat yozilgan. Marhamat tumani 14 ta tuman ichida 9-oʻrinda, viloyat medianasidan (10,6 foiz oʻzgarmas qator) biroz yomonroq. Marhamat tumanidagi maʼlumot nuqsonlari istisno emas: viloyatning toʻrtdan bir qismidan koʻprogʻida ular yanada jiddiyroq. Yaxlit qiymatlar ulushi oʻzgarmas qiymatlar ulushi bilan bogʻlangan (ρ = +0,65): sifati past tumanlarda oʻlchovlar ham taxminiyroq yozilgan.
+**Maʼlumotlar sifatining tumanlar orasidagi farqi.** Tumanlar maʼlumotlar sifati boʻyicha katta farq qiladi. Oltinkoʻl, Boʻston, Shahrixon, Ulugʻnor va Baliqchi tumanlarida oʻzgarmas qatorlar 5 foizdan kam, yaroqli oʻlchovlar 96–100 foiz. Asaka, Paxtaobod, Qoʻrgʻontepa va Jalaquduq tumanlarida esa quduq-yillarning 26–38 foizida yil davomida amalda bitta qiymat yozilgan. Marhamat tumani 14 ta tuman ichida 9-oʻrinda, viloyat medianasidan (12,6 foiz oʻzgarmas qator) biroz yomonroq. Marhamat tumanidagi maʼlumot nuqsonlari istisno emas: viloyatning uchdan bir qismida ular yanada jiddiyroq. Yaxlit qiymatlar ulushi oʻzgarmas qiymatlar ulushi bilan bogʻlangan (ρ = +0,67): sifati past tumanlarda oʻlchovlar ham taxminiyroq yozilgan.
 
-**Ishonchlilik va sath chuqurligi.** 3.1-§ da Marhamat tumani massivlari boʻyicha aniqlangan qonuniyat viloyat miqyosida ham toʻliq tasdiqlanadi. Oʻzgarmas qiymatlar ulushi tumandagi sath chuqurligi bilan kuchli bogʻlangan (ρ = +0,85; 95 foizlik oraliq 0,48–0,99), yaroqli oʻlchovlar ulushi esa teskari bogʻlangan (ρ = −0,82). Sathi sayoz tumanlarda (Boʻston, Oltinkoʻl, Baliqchi; 2019–2023-yillardagi mediana 1,6–1,8 m) maʼlumotlar deyarli nuqsonsiz, sathi chuqur tumanlarda (Asaka, Paxtaobod; 2,7–2,9 m) esa eng koʻp nuqsonli. Bu 3.1-§ dagi izohni tasdiqlaydi: oʻzgarmas qatorlar asosan sath quduq tubidan pastga tushganda quduqning qurib qolishi va kuzatuvchining haqiqiy sath oʻrniga shartli qiymat yozishi. Kuzatuv quduqlarining chuqurligi sath chuqur hududlar uchun yetarli emas va bu muammo bitta tuman emas, butun viloyat monitoring tarmogʻiga xos.
+**Ishonchlilik va sath chuqurligi.** 3.1-§ da Marhamat tumani massivlari boʻyicha aniqlangan qonuniyat viloyat miqyosida ham toʻliq tasdiqlanadi. Oʻzgarmas qiymatlar ulushi tumandagi sath chuqurligi bilan kuchli bogʻlangan (ρ = +0,82; 95 foizlik oraliq 0,43–0,95), yaroqli oʻlchovlar ulushi esa teskari bogʻlangan (ρ = −0,82). Sathi sayoz tumanlarda (Boʻston, Oltinkoʻl, Baliqchi; mediana 1,6–1,8 m) maʼlumotlar deyarli nuqsonsiz, sathi chuqur tumanlarda (Asaka, Paxtaobod; 2,7–2,8 m) esa eng koʻp nuqsonli. Bu 3.1-§ dagi izohni tasdiqlaydi: oʻzgarmas qatorlar asosan sath quduq tubidan pastga tushganda quduqning qurib qolishi va kuzatuvchining haqiqiy sath oʻrniga shartli qiymat yozishi. Kuzatuv quduqlarining chuqurligi sath chuqur hududlar uchun yetarli emas va bu muammo bitta tuman emas, butun viloyat monitoring tarmogʻiga xos.
 
 Maʼlumotlar nuqsoni tasodifiy emas: u aynan sath chuqur joylarda va yillarda toʻplanadi. Shuning uchun nuqsonli qiymatlarni oddiygina chiqarib tashlash sathni sayozroq koʻrsatadi, ularni tekshiruvsiz qoldirish esa shartli qiymatlarni haqiqiy oʻlchov sifatida qabul qilishga olib keladi. Ikkala holda ham xato bir tomonga yoʻnalgan. Bu muammoni faqat quduqlarni chuqurlashtirish yoki kesilgan qiymatlarni maxsus usullar bilan hisobga olish orqali hal etish mumkin \[65\].
 
-**Sizot suvi koʻrsatkichlari.** Har bir tuman uchun 3.2-§ dagi tartibda doimiy kuzatilgan quduqlar tanlandi va sathning koʻp yillik oʻzgarishi, 2019–2023-yillardagi yozgi sath va mavsumiy tebranish hisoblandi (40-ilova va 3.9-rasm).
+**Sizot suvi koʻrsatkichlari.** Har bir tuman uchun 3.2-§ dagi tartibda doimiy kuzatilgan quduqlar tanlandi va sathning koʻp yillik oʻzgarishi, 2019–2025-yillardagi yozgi sath va mavsumiy tebranish hisoblandi (40-ilova va 3.9-rasm).
 
 
 ![](figures/fig312_region.png){width=15.5cm}
@@ -1082,27 +1082,27 @@ Maʼlumotlar nuqsoni tasodifiy emas: u aynan sath chuqur joylarda va yillarda to
 3.9-rasm. Andijon viloyati tumanlari: a — yaroqli oʻlchovlar ulushi; b — doimiy kuzatilgan quduqlar boʻyicha sathning oʻzgarish tezligi va yozgi sath medianasi (qalin chiziq — Marhamat tumani)
 :::
 
-Sath chuqurlashishi butun viloyatga xos: 14 ta tumanning 12 tasida ishonchli chuqurlashish aniqlandi, qolgan ikkitasida (Oltinkoʻl, Boʻston) ham yoʻnalish shu, lekin ishonchli emas. Hech bir tumanda sath koʻtarilmagan. Tumanlar boʻyicha chuqurlashish tezligining medianasi yiliga 3,3 sm; Marhamat tumani (yiliga 3,3 sm) aynan viloyat medianasida turadi. Bu 3.2-§ va 3.4-§ dagi xulosani kuchaytiradi: Marhamat tumanidagi chuqurlashish tumanning oʻz drenaj tarmogʻidagi oʻzgarishlardan koʻra viloyat miqyosidagi omillar, xususan suv taʼminoti va sugʻorish rejimi bilan bogʻliq boʻlishi ehtimoli yuqori. Biroq bu qiyos taʼmir taʼsirini toʻliq istisno etmaydi, chunki boshqa tumanlarda ham shu yillarda kollektorlar taʼmiri olib borilgan boʻlishi mumkin va bu haqda viloyat boʻyicha maʼlumot tahlil qilinmadi; taʼmir samarasi 4.3-§ da alohida baholanadi.
+Sath chuqurlashishi butun viloyatga xos: 14 ta tumanning 13 tasida ishonchli chuqurlashish aniqlandi, qolgan bittasida (Oltinkoʻl) ham yoʻnalish shu, lekin ishonchli emas. Hech bir tumanda sath koʻtarilmagan. Tumanlar boʻyicha chuqurlashish tezligining medianasi yiliga 3,1 sm; Marhamat tumani (yiliga 3,5 sm) viloyat medianasiga yaqin. Bu 3.2-§ va 3.4-§ dagi xulosani kuchaytiradi: Marhamat tumanidagi chuqurlashish tumanning oʻz drenaj tarmogʻidagi oʻzgarishlardan koʻra viloyat miqyosidagi omillar, xususan suv taʼminoti va sugʻorish rejimi bilan bogʻliq boʻlishi ehtimoli yuqori. Biroq bu qiyos taʼmir taʼsirini toʻliq istisno etmaydi, chunki boshqa tumanlarda ham shu yillarda kollektorlar taʼmiri olib borilgan boʻlishi mumkin va bu haqda viloyat boʻyicha maʼlumot tahlil qilinmadi; taʼmir samarasi 4.3-§ da alohida baholanadi.
 
-Chuqurlashish tezligi tumandagi yozgi sath bilan bogʻlangan (ρ = +0,70; 95 foizlik oraliq 0,21–0,91): sathi chuqur Paxtaobod (yiliga 10,3 sm) va Asaka (6,4 sm) tumanlarida sath eng tez chuqurlashmoqda, sathi sayoz Boʻston, Oltinkoʻl va Ulugʻnor tumanlarida deyarli oʻzgarmaydi; quduqlar darajasida ham (3.2-§) chuqur quduqlarda chuqurlashish tezroq. Biroq tezlik maʼlumot sifati bilan ham bogʻlangan (ρ = −0,74): eng tez chuqurlashayotgan tumanlarda hisob eng kam va eng ishonchsiz quduqlarga (25–57 ta) tayanadi. Maʼlumot sifati hisobga olinganda tezlik va sath chuqurligi bogʻlanishi yoʻqoladi (r = 0,19; p = 0,52). Shuning uchun tumanlar boʻyicha tezliklarni ehtiyotkorlik bilan talqin qilish kerak.
+Chuqurlashish tezligi tumandagi yozgi sath bilan bogʻlangan (ρ = +0,84; 95 foizlik oraliq 0,49–0,96): sathi chuqur Paxtaobod (yiliga 8,3 sm) va Asaka (6,3 sm) tumanlarida sath eng tez chuqurlashmoqda, sathi sayoz Boʻston, Oltinkoʻl va Ulugʻnor tumanlarida deyarli oʻzgarmaydi; quduqlar darajasida ham (3.2-§) chuqur quduqlarda chuqurlashish tezroq. Biroq tezlik maʼlumot sifati bilan ham bogʻlangan (ρ = −0,86): eng tez chuqurlashayotgan tumanlarda hisob eng kam va eng ishonchsiz quduqlarga (25–27 ta) tayanadi. Maʼlumot sifati hisobga olinganda tezlik va sath chuqurligi bogʻlanishi kuchsizlanadi va ishonchli boʻlmay qoladi (r = 0,48; p = 0,08). Shuning uchun tumanlar boʻyicha tezliklarni ehtiyotkorlik bilan talqin qilish kerak.
 
-Marhamat tumani yozgi sathning medianasi boʻyicha viloyatda oʻrtacha oʻrinda (1,92 m; 7-oʻrin), lekin sathi 1,5 m dan sayoz quduqlar ulushi boʻyicha Boʻston tumanidan keyin ikkinchi (22,9 foiz; viloyat jadvallari boʻyicha 2019–2023-yillar). Mavsumiy tebranish boʻyicha ham Marhamat Xoʻjaobod tumanidan keyin ikkinchi (0,48 m). Marhamatning oʻziga xosligi — sath hududlar va mavsumlar boʻyicha kuchli oʻzgaradi: tumanda bir vaqtning oʻzida sathi chuqur va sayoz hududlar mavjud, yozda esa sath boshqa tumanlarga qaraganda koʻproq koʻtariladi. Bu 3.2–3.3-§ larda massivlar boʻyicha aniqlangan farqlar bilan mos va tadqiqotda massivlar darajasidagi yondashuv tanlanganini asoslaydi.
+Marhamat tumani yozgi sathning medianasi boʻyicha viloyatda oʻrtacha oʻrinda (1,92 m; 7-oʻrin), lekin sathi 1,5 m dan sayoz quduqlar ulushi boʻyicha Boʻston tumanidan keyin ikkinchi (24,7 foiz). Mavsumiy tebranish boʻyicha ham Marhamat Xoʻjaobod tumanidan keyin ikkinchi (0,48 m; Paxtaobod bilan teng). Marhamatning oʻziga xosligi — sath hududlar va mavsumlar boʻyicha kuchli oʻzgaradi: tumanda bir vaqtning oʻzida sathi chuqur va sayoz hududlar mavjud, yozda esa sath boshqa tumanlarga qaraganda koʻproq koʻtariladi. Bu 3.2–3.3-§ larda massivlar boʻyicha aniqlangan farqlar bilan mos va tadqiqotda massivlar darajasidagi yondashuv tanlanganini asoslaydi.
 
 ## III bob boʻyicha xulosalar
 
-1. Marhamat tumani boʻyicha 2009–2024-yillardagi sizot suvi sathi kuzatuvlari (13 yil, 188 ta quduq, 73 868 ta oʻlchov) ishlab chiqilgan tartib boʻyicha tekshirildi. 270 ta quduq-yilda yil davomida bitta qiymat yozilgani, 2018-yilda kuzatuv tarmogʻi qayta tuzilgani (60 ta yangi quduq) va yaroqli oʻlchovlarning 8,2 foizi quduq qurigan holatni aks ettiruvchi kesilgan qiymat ekani aniqlandi. Oʻlchovlarning 87,7 foizi tahlil uchun yaroqli, haqiqiy sathni toʻliq aks ettiruvchi oʻlchovlar esa umumiy hajmning taxminan 80 foizi.
-2. Maʼlumotlar nuqsoni tasodifiy emas: ishonchlilik sath chuqurligiga bogʻliq. Sathi sayoz Mashʼal va Istiqlol massivlarida yaroqli oʻlchovlar 97–98 foiz, sathi chuqur T.Mirzayev va Y.Oxunboboyev massivlarida 50–60 foiz. Bu qonuniyat Andijon viloyatining 14 ta tumani miqyosida ham tasdiqlandi: oʻzgarmas qiymatlar ulushi tumandagi sath chuqurligi bilan kuchli bogʻlangan (ρ = +0,85). Uning sababi kuzatuv quduqlarining chuqurligi sath chuqur hududlar uchun yetarli emasligi.
-3. Doimiy kuzatilgan 84 ta quduq boʻyicha sizot suvi sathi 2009-yildagi 1,60 m dan 2024-yilda 1,99 m gacha chuqurlashgan, tezlik yiliga 0,028–0,033 m. Bu natija quduq qurigan holatlarga va hisoblash usuliga bogʻliq emas. Oʻzgarish asosan 2016-yildan keyin pogʻona koʻrinishida yuz bergan: 2009–2016-yillarda oʻrtacha sath 1,63 m, 2018–2024-yillarda 1,92 m.
-4. Tekshiruvsiz maʼlumot boʻyicha oʻzgarish tezligi (yiliga 0,045 m) toʻgʻri bahodan (yiliga 0,032 m) 1,4 baravar katta, oʻrtacha sathning oʻzi esa 0,29–0,53 m chuqur. Demak, maʼlumotlarni tekshirmasdan oʻzgarishni toʻgʻri baholab boʻlmaydi.
-5. Tuman oʻrtachasi massivlardagi qarama-qarshi oʻzgarishlarni yashiradi. Oltita massivda sath yiliga 0,031–0,053 m chuqurlashgan, Z.M.Bobur massivida esa yiliga 0,031 m koʻtarilgan va 2019-yildan keyin 1,27–1,71 m oraligʻiga yetgan. Kamida 8 yil maʼlumotli 122 ta quduqdan 36 tasida sath sayozlashgan, ularning asosiy qismi Z.M.Bobur massivida joylashgan.
-6. Sathning yil ichidagi tebranishi tuman boʻyicha 0,48 m, massivlar boʻyicha 0,32 m dan (T.Mirzayev) 0,85 m gacha (U.Qoraboyev). Eng chuqur holat yanvar–fevralda, eng sayoz holat may–iyulda kuzatiladi. Yogʻinning asosiy qismi noyabr–aprelda boʻlsa-da, sath yozda koʻtariladi: demak, uni asosan sugʻorish va kanallardan sizib chiqqan suv belgilaydi. Yillik oʻrtacha sath ayrim massivlardagi yozgi xavfli holatni yashiradi, shuning uchun drenaj tizimini baholashda yozgi eng sayoz holat asosiy mezon boʻlishi kerak.
-7. Sath qoʻshni quduqlar orasida ham keskin farq qiladi: eng yaqin quduq qiymati sathni hudud oʻrtachasidan ham yomonroq baholaydi. Kriging xaritasining xatosi 0,82 m, hudud oʻrtachasidan atigi 17 foiz kichik; umumiy yoʻnalish yoki drenaj tarmogʻi koʻrsatkichlarini qoʻshish xaritani yaxshilamaydi.
-8. Kriging xaritasi sayoz sathli maydonni oʻn baravardan ortiq kam koʻrsatadi: yozda quduqlarning 23 foizida sath 1,5 m dan sayoz, xaritada esa bunday maydon 1,1 foiz. Shu sababli meliorativ holatni baholash uchun sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi taklif etildi. Unga koʻra Mashʼal, Z.M.Bobur va Istiqlol massivlari maydonining 55–71 foizida yozgi sath 1,5 m dan sayoz boʻlish ehtimoli 0,3 dan yuqori.
-9. Quduqlarni sunʼiy kamaytirish tajribasiga koʻra, quduqlar soni 94 tadan (quduqlar orasi taxminan 800 m) oshirilganda xarita aniqligi oshmaydi. Kuzatuv tarmogʻini bir tekis zichlashtirish samarasiz; yangi quduqlar muayyan meliorativ savolga javob beradigan joylarga qoʻyilishi kerak.
-10. Sizot suvi kollektorlarga yaqin va tarmoq zich joylarda sayozroq (ρ = +0,40 va −0,47); bogʻlanish taxminan 850 m gacha kuzatiladi va massivlar ichida ham saqlanadi. Buning sababi, ehtimol, tarmoq tabiatan sayoz sathli joylarga qurilgani; shuning uchun bir yildagi turli joylarni solishtirib drenaj samarasini baholab boʻlmaydi. Kollektorlarning kadastrdagi koʻrsatkichlari (yoshi, drenaj moduli, solishtirma uzunligi) sath bilan bogʻlanmagan; relyef va kanalgacha masofa sath oʻzgaruvchanligini deyarli tushuntirmaydi.
-11. Sath kollektordan 800 m dan uzoqdagi quduqlarda kollektor yaqinidagiga qaraganda tezroq chuqurlashgan (medianalar yiliga 6,3 va 1,7 sm; farqning 95 foizlik ishonch oraligʻi 0,4–7,8 sm). Viloyatda ham sath 14 ta tumanning 12 tasida ishonchli chuqurlashgan va Marhamat tumanidagi tezlik (yiliga 3,3 sm) viloyat medianasiga teng. Bu natijalar tumandagi chuqurlashishni drenaj tarmogʻi taʼmirining natijasi deb hisoblashga asos bermaydi; taʼmir samarasi alohida usul bilan baholanishi kerak.
+1. Marhamat tumani boʻyicha 2009–2025-yillardagi sizot suvi sathi kuzatuvlari (14 yil, 188 ta quduq, 80 636 ta oʻlchov) ishlab chiqilgan tartib boʻyicha tekshirildi. 350 ta quduq-yilda yil davomida amalda bitta qiymat yozilgani, 2018-yilda kuzatuv tarmogʻi qayta tuzilgani (60 ta yangi quduq) va yaroqli oʻlchovlarning 7,7 foizi quduq qurigan holatni aks ettiruvchi kesilgan qiymat ekani aniqlandi. Oʻlchovlarning 85,2 foizi tahlil uchun yaroqli, haqiqiy sathni toʻliq aks ettiruvchi oʻlchovlar esa umumiy hajmning taxminan 79 foizi.
+2. Maʼlumotlar nuqsoni tasodifiy emas: ishonchlilik sath chuqurligiga bogʻliq. Sathi sayoz Mashʼal va Istiqlol massivlarida yaroqli oʻlchovlar 96–97 foiz, sathi chuqur T.Mirzayev va Y.Oxunboboyev massivlarida 52–55 foiz. Bu qonuniyat Andijon viloyatining 14 ta tumani miqyosida ham tasdiqlandi: oʻzgarmas qiymatlar ulushi tumandagi sath chuqurligi bilan kuchli bogʻlangan (ρ = +0,82). Uning sababi kuzatuv quduqlarining chuqurligi sath chuqur hududlar uchun yetarli emasligi.
+3. Doimiy kuzatilgan 79 ta quduq boʻyicha sizot suvi sathi 2009-yildagi 1,57 m dan 2025-yilda 2,05 m gacha chuqurlashgan, tezlik yiliga 0,030–0,037 m. Chuqurlashish xulosasi quduq qurigan holatlarga va hisoblash usuliga bogʻliq emas. Oʻzgarish asosan 2016-yildan keyin pogʻona koʻrinishida yuz bergan: 2009–2016-yillarda oʻrtacha sath 1,60 m, 2018–2025-yillarda 1,93 m; 2018-yildan keyin ham sath yiliga taxminan 3 sm chuqurlashishda davom etmoqda.
+4. Tekshiruvsiz maʼlumot boʻyicha oʻzgarish tezligi (yiliga 0,044 m) toʻgʻri bahodan (yiliga 0,035 m) 1,3 baravar katta, oʻrtacha sathning oʻzi esa 0,31–0,55 m chuqur. Demak, maʼlumotlarni tekshirmasdan oʻzgarishni toʻgʻri baholab boʻlmaydi.
+5. Tuman oʻrtachasi massivlardagi turlicha oʻzgarishlarni yashiradi. Oltita massivda sath yiliga 0,033–0,058 m chuqurlashgan, Z.M.Bobur massivida esa chuqurlashmagan: 2019–2024-yillarda sath 1,29–1,75 m oraligʻiga koʻtarilgan, 2025-yilda 1,87 m ga qaytgan, butun davr boʻyicha oʻzgarish ishonchli emas. Kamida 8 yil maʼlumotli 163 ta quduqdan 45 tasida sath sayozlashgan, ularning katta qismi Z.M.Bobur massivida joylashgan.
+6. Sathning yil ichidagi tebranishi tuman boʻyicha 0,48 m, massivlar boʻyicha 0,35 m dan (Mashʼal) 0,80 m gacha (U.Qoraboyev). Eng chuqur holat yanvar–fevralda, eng sayoz holat may–avgustda kuzatiladi. Yogʻinning asosiy qismi noyabr–aprelda boʻlsa-da, sath yozda koʻtariladi: demak, uni asosan sugʻorish va kanallardan sizib chiqqan suv belgilaydi. Yillik oʻrtacha sath ayrim massivlardagi yozgi xavfli holatni yashiradi, shuning uchun drenaj tizimini baholashda yozgi eng sayoz holat asosiy mezon boʻlishi kerak.
+7. Sath qoʻshni quduqlar orasida ham keskin farq qiladi: eng yaqin quduq qiymati sathni hudud oʻrtachasidan ham yomonroq baholaydi. Kriging xaritasining xatosi 0,78 m, hudud oʻrtachasidan atigi 13 foiz kichik; umumiy yoʻnalish yoki drenaj tarmogʻi koʻrsatkichlarini qoʻshish xaritani deyarli yaxshilamaydi.
+8. Kriging xaritasi sayoz sathli maydonni oʻnlab baravar kam koʻrsatadi: yozda quduqlarning 24 foizida sath 1,5 m dan sayoz, xaritada esa bunday maydon 0,4 foiz. Shu sababli meliorativ holatni baholash uchun sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi taklif etildi. Unga koʻra Mashʼal, Z.M.Bobur va Istiqlol massivlari maydonining 44–66 foizida yozgi sath 1,5 m dan sayoz boʻlish ehtimoli 0,3 dan yuqori.
+9. Quduqlarni sunʼiy kamaytirish tajribasiga koʻra, quduqlar soni 90 tadan (quduqlar orasi taxminan 800 m) oshirilganda xarita aniqligi oshmaydi. Kuzatuv tarmogʻini bir tekis zichlashtirish samarasiz; yangi quduqlar muayyan meliorativ savolga javob beradigan joylarga qoʻyilishi kerak.
+10. Sizot suvi kollektorlarga yaqin va tarmoq zich joylarda sayozroq (ρ = +0,42 va −0,47); bogʻlanish taxminan 0,8–1,0 km gacha kuzatiladi va massivlar ichida ham saqlanadi. Buning sababi, ehtimol, tarmoq tabiatan sayoz sathli joylarga qurilgani; shuning uchun bir yildagi turli joylarni solishtirib drenaj samarasini baholab boʻlmaydi. Kollektorlarning kadastrdagi koʻrsatkichlari (yoshi, drenaj moduli, solishtirma uzunligi) sath bilan bogʻlanmagan; relyef va kanalgacha masofa sath oʻzgaruvchanligini deyarli tushuntirmaydi.
+11. Sath kollektordan 800 m dan uzoqdagi quduqlarda kollektor yaqinidagiga qaraganda tezroq chuqurlashgan (medianalar yiliga 6,3 va 1,8 sm; farqning 95 foizlik ishonch oraligʻi 1,6–8,0 sm). Viloyatda ham sath 14 ta tumanning 13 tasida ishonchli chuqurlashgan va Marhamat tumanidagi tezlik (yiliga 3,5 sm) viloyat medianasiga (3,1 sm) yaqin. Bu natijalar tumandagi chuqurlashishni drenaj tarmogʻi taʼmirining natijasi deb hisoblashga asos bermaydi; taʼmir samarasi alohida usul bilan baholanishi kerak.
 12. Minerallashuv boʻyicha 26 yillik maʼlumotdan faqat 2004–2010-yillar ishonchli. Bu davrda qiymatlarning 60 foizi 1–3 g/l, ishonchli koʻp yillik va mavsumiy oʻzgarish aniqlanmagan; massivlar orasidagi farq uch baravarga yetadi (Mashʼalda 2,47 g/l, T.Mirzayev va U.Qoraboyevda 0,80–0,84 g/l). 2010-yildan keyingi minerallashuv dinamikasi hujjatlashtirilmagan.
-13. 2019–2024-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv birgalikda baholanganda quduqlarning yarmi (113 tadan 56 tasi) shoʻrlanish xavfi ostida (yozgi sath 2,0 m dan sayoz, minerallashuv 1 g/l dan yuqori), ularning 82 foizi Mashʼal, Z.M.Bobur va Istiqlol massivlarida joylashgan. Ehtimollik xaritasi va shoʻrlanish xavfi bir xil ustuvor massivlarni ajratadi; bu massivlar IV bobda drenaj tarmogʻini birinchi navbatda tekshirish va kuzatuv tarmogʻini takomillashtirish hududi sifatida qaraladi.
+13. 2019–2025-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv birgalikda baholanganda quduqlarning yarmi (111 tadan 56 tasi) shoʻrlanish xavfi ostida (yozgi sath 2,0 m dan sayoz, minerallashuv 1 g/l dan yuqori), ularning 82 foizi Mashʼal, Z.M.Bobur va Istiqlol massivlarida joylashgan. Ehtimollik xaritasi va shoʻrlanish xavfi bir xil ustuvor massivlarni ajratadi; bu massivlar IV bobda drenaj tarmogʻini birinchi navbatda tekshirish va kuzatuv tarmogʻini takomillashtirish hududi sifatida qaraladi.
 
 
 
@@ -1151,7 +1151,7 @@ Taʼmir yillari massivlar boʻyicha bloklarga ajraladi. Mashʼal massivida kolle
 
 Massivlar drenaj tarmogʻining taʼminlanganligi va holati boʻyicha katta farq qiladi. Ochiq tarmoqning umumiy solishtirma uzunligi (kollektorlar va ichki zovurlar) Istiqlol massivida 48,6 m/ga, Mashʼal massivida 38,7 m/ga, M.Toʻjiboyev massivida esa atigi 6,8 m/ga. Ichki zovurlar holati boʻyicha Mashʼal massivi boshqalardan ajralib turadi: u yerda zovurlarning 79 foizi taʼmirlangan, qolgan massivlarda esa 0–53 foizi. Toʻrtta koʻrsatkich (tarmoq zichligi, taʼmirsiz ichki zovurlar ulushi, kollektorlar yoshi va oxirgi taʼmirdan beri oʻtgan muddat) boʻyicha massivlarning oʻrtacha oʻrni hisoblanganda eng zaif tarmoq Y.Oxunboboyev, M.Toʻjiboyev va Z.M.Bobur massivlarida, eng yaxshisi Mashʼal massivida ekani aniqlandi.
 
-Bu bahoni III bob natijalari bilan solishtirish mumkin. Z.M.Bobur massivi tarmogʻi zaif massivlar qatorida (umumiy solishtirma uzunlik 20,6 m/ga, ichki zovurlarning 82 foizi taʼmirsiz) va aynan shu massivda sizot suvi sathi koʻtarilmoqda (3.2-§), shoʻrlanish xavfi ostidagi quduqlar soni esa eng koʻp (3.5-§). Istiqlol massivida tarmoq zich, lekin ichki zovurlarning 74 foizi taʼmirsiz va kollektorlar tumandagi eng eskilari (oʻrtacha 75 yil). Mashʼal massivida tarmoq eng yaxshi holatda boʻlsa ham, sath sayoz va minerallashuv yuqori: bu yerda holatni tarmoq emas, tabiiy sharoit belgilaydi. Y.Oxunboboyev va M.Toʻjiboyev massivlarida tarmoq siyrak, lekin sath chuqur, shuning uchun bu yerda drenajga ehtiyoj ham kam. Tarmoq holati va meliorativ holat birgalikda qaralganda Z.M.Bobur va Istiqlol massivlari birinchi navbatdagi hudud sifatida ajraladi; bu xulosa 4.5-§ dagi tavsiyalarga asos boʻladi.
+Bu bahoni III bob natijalari bilan solishtirish mumkin. Z.M.Bobur massivi tarmogʻi zaif massivlar qatorida (umumiy solishtirma uzunlik 20,6 m/ga, ichki zovurlarning 82 foizi taʼmirsiz) va aynan shu massivda sizot suvi sathi boshqa massivlardagidek chuqurlashmagan, 2019–2024-yillarda esa koʻtarilgan (3.2-§), shoʻrlanish xavfi ostidagi quduqlar soni esa eng koʻplar qatorida (3.5-§). Istiqlol massivida tarmoq zich, lekin ichki zovurlarning 74 foizi taʼmirsiz va kollektorlar tumandagi eng eskilari (oʻrtacha 75 yil). Mashʼal massivida tarmoq eng yaxshi holatda boʻlsa ham, sath sayoz va minerallashuv yuqori: bu yerda holatni tarmoq emas, tabiiy sharoit belgilaydi. Y.Oxunboboyev va M.Toʻjiboyev massivlarida tarmoq siyrak, lekin sath chuqur, shuning uchun bu yerda drenajga ehtiyoj ham kam. Tarmoq holati va meliorativ holat birgalikda qaralganda Z.M.Bobur va Istiqlol massivlari birinchi navbatdagi hudud sifatida ajraladi; bu xulosa 4.5-§ dagi tavsiyalarga asos boʻladi.
 
 **Cheklov.** Kadastrda faqat oxirgi taʼmir yili yozilgan; undan oldingi taʼmirlar va nosozliklar hisobi yoʻq. Shuning uchun ishonchlilikning odatdagi koʻrsatkichlarini (buzilishlar soni, buzilishlar orasidagi oʻrtacha muddat) hisoblab boʻlmaydi. «Taʼmir qayd etilmagan» degan yozuv taʼmir boʻlmaganini ham, hisobga olinmaganini ham bildirishi mumkin. Kollektorlarni massivlarga bogʻlash xaritadagi nomlangan boʻlaklarga tayanadi, shuning uchun massivlar boʻyicha yosh va taʼmir koʻrsatkichlari taxminiy. Bu kamchiliklarni bartaraf etish uchun kadastrga nosozliklar va barcha taʼmirlar jurnalini kiritish taklif etiladi (4.5-§).
 
@@ -1214,7 +1214,7 @@ Talabdan past kollektorlar bitta massivda toʻplanmagan, tuman boʻylab tarqoq j
 4.2-rasm. Kollektorlarning kadastr boʻyicha solishtirma sarfi va iyuldagi talab etiladigan drenaj moduli (4.1-jadval): a — kollektorlar boʻyicha; b — massivlar boʻyicha talabdan (0,43 l/(s·ga)) past kollektorlar uzunligining ulushi
 :::
 
-**Sizot suvi sathi boʻyicha tekshiruv.** Suv balansi hisobi taxminiy maʼlumotlarga tayanadi, shuning uchun u kuzatilgan sizot suvi sathi bilan tekshirildi. 3.2-§ ga koʻra sath mart oxiridan iyul oxirigacha, taxminan 120 sutka davomida, oʻrtacha 0,48 m ga koʻtariladi. Sathning koʻtarilishi sizot suviga tushayotgan suv drenaj orqali chiqayotgan suvdan koʻpligini bildiradi. Bu ortiqcha suv tuproqning suv beruvchanlik koeffitsiyenti μ orqali baholanadi: qumoq tuproqlar uchun μ = 0,05–0,15 qabul qilinganda u 24–72 mm ni yoki 0,02–0,07 l/(s·ga) ni tashkil etadi. Bu qiymat talab etiladigan drenaj modulining 5–45 foiziga teng. Mavjud tarmoq sugʻorish mavsumida sizot suviga tushayotgan suvning asosiy qismini olib chiqadi, lekin toʻliq emas: drenaj quvvatidagi taqchillik tuman oʻrtachasida talabning 5–45 foizini tashkil etadi. Bu baho yuqoridagi kadastr qiyosidan koʻra yumshoqroq, chunki u butun tuman boʻyicha oʻrtacha holatni aks ettiradi; massivlar boʻyicha esa mavsumiy koʻtarilish 0,32–0,85 m oraligʻida (3.2-§), shuning uchun taqchillik U.Qoraboyev massivida oʻrtachadan qariyb ikki baravar, Paxtakor massivida 1,4 baravar katta.
+**Sizot suvi sathi boʻyicha tekshiruv.** Suv balansi hisobi taxminiy maʼlumotlarga tayanadi, shuning uchun u kuzatilgan sizot suvi sathi bilan tekshirildi. 3.2-§ ga koʻra sath mart oxiridan iyul oxirigacha, taxminan 120 sutka davomida, oʻrtacha 0,48 m ga koʻtariladi. Sathning koʻtarilishi sizot suviga tushayotgan suv drenaj orqali chiqayotgan suvdan koʻpligini bildiradi. Bu ortiqcha suv tuproqning suv beruvchanlik koeffitsiyenti μ orqali baholanadi: qumoq tuproqlar uchun μ = 0,05–0,15 qabul qilinganda u 24–72 mm ni yoki 0,02–0,07 l/(s·ga) ni tashkil etadi. Bu qiymat talab etiladigan drenaj modulining 5–45 foiziga teng. Mavjud tarmoq sugʻorish mavsumida sizot suviga tushayotgan suvning asosiy qismini olib chiqadi, lekin toʻliq emas: drenaj quvvatidagi taqchillik tuman oʻrtachasida talabning 5–45 foizini tashkil etadi. Bu baho yuqoridagi kadastr qiyosidan koʻra yumshoqroq, chunki u butun tuman boʻyicha oʻrtacha holatni aks ettiradi; massivlar boʻyicha esa mavsumiy koʻtarilish 0,35–0,80 m oraligʻida (3.2-§), shuning uchun taqchillik U.Qoraboyev massivida oʻrtachadan 1,7 baravar, Paxtakor massivida 1,4 baravar katta.
 
 **2025-yilda oʻlchangan oqim bilan tekshiruv.** Meliorativ uchastka 2025-yilda tumandan suv chiqaradigan oltita xoʻjaliklararo kollektorda suv sarfi va minerallashuvini har oy oʻlchagan (75-ilova). Tuman boʻyicha zovur oqimi yanvarda 4,58 m³/s dan noyabrda 8,73 m³/s gacha oʻzgargan, iyulda 6,62 m³/s boʻlgan. Uni sugʻoriladigan maydonga (17 965 ga) boʻlganda iyuldagi drenaj moduli 0,37 l/(s·ga) chiqadi (xarita maydoni boʻyicha 0,32). Bu suv balansi boʻyicha hisoblangan oʻrta daraja talabi oraligʻiga (0,26–0,43 l/(s·ga), 4.1-jadval) toʻgʻri keladi. Biroq oʻlchangan oqim qoʻshni hududlardan keladigan suvni ham oʻz ichiga oladi: yillik oqim (211,2 mln m³) tumanga olingan suvdan (147,3 mln m³) 43 foiz koʻp. Eng katta oqim noyabrda, kuzgi-qishki shoʻr yuvish va nam toʻplash davrida kuzatilgan. Suv-tuz balansida esa 2025-yil zovur oqimi 118,5 mln m³ deb olingan; ikki hisobot orasidagi farqni meliorativ ekspeditsiya bilan aniqlashtirish kerak. Oylik oʻlchov hozir faqat tumandan chiqish joylarida yuritiladi; T-9 tavsiyasi uni massivlar ichidagi asosiy kollektorlarga kengaytirishni nazarda tutadi (4.5-§).
 
@@ -1232,7 +1232,7 @@ Oʻzanni oʻsimlik qoplashi oʻtkazish qobiliyatini 29 foizga, oʻsimlik bilan b
 
 3.4-§ da koʻrsatilganidek, drenaj taʼsirini bir yildagi turli joylarni solishtirib aniqlab boʻlmaydi: kollektorlar sath tabiatan sayoz joylarga qurilgan. Shuning uchun taʼmir samarasi vaqt boʻyicha baholandi: bir xil quduqda taʼmirdan oldingi va keyingi sath solishtirildi, barcha quduqlarga bir xil taʼsir qilgan yillik oʻzgarishlar esa kollektordan uzoqdagi quduqlar yordamida chiqarib tashlandi. Bu usul «farqlar farqi» deb ataladi va tadbirlar samarasini baholashda keng qoʻllanadi \[34\].
 
-**Usul.** Xaritadagi kollektor chiziqlariga kadastrdagi nom va taʼmir yili biriktirildi; bu 60 ta kollektor uchun bajarildi (2.3-§). Quduqlar ikki guruhga ajratildi. Birinchisi — nomi va taʼmir yili maʼlum kollektordan 300 m gacha masofadagi quduqlar (36 ta, 28 ta kollektor yonida). Ikkinchisi (solishtirish guruhi) — har qanday kollektordan 600 m dan uzoqdagi quduqlar (49 ta). 300–600 m oraliqdagi quduqlar guruhlar aralashmasligi uchun olinmadi. Jami 819 ta quduq-yil; oʻzgarmas qiymatli quduq-yillar va mustaqil maʼlumoti boʻlmagan yillar 3.1-§ dagi tartibda chiqarildi. Hisob formulasi:
+**Usul.** Xaritadagi kollektor chiziqlariga kadastrdagi nom va taʼmir yili biriktirildi; bu 60 ta kollektor uchun bajarildi (2.3-§). Quduqlar ikki guruhga ajratildi. Birinchisi — nomi va taʼmir yili maʼlum kollektordan 300 m gacha masofadagi quduqlar (36 ta, 28 ta kollektor yonida). Ikkinchisi (solishtirish guruhi) — har qanday kollektordan 600 m dan uzoqdagi quduqlar (45 ta). 300–600 m oraliqdagi quduqlar guruhlar aralashmasligi uchun olinmadi. Jami 858 ta quduq-yil (2009–2025); oʻzgarmas qiymatli quduq-yillar va mustaqil maʼlumoti boʻlmagan yillar 3.1-§ dagi tartibda chiqarildi. Hisob formulasi:
 
 $$h_{it} = \alpha_i + \gamma_t + \beta \, D_{it} + \varepsilon_{it} \qquad\qquad (4.4)$$
 
@@ -1253,29 +1253,29 @@ Usulning asosiy sharti: taʼmir boʻlmaganda ikki guruhda sath bir xil oʻzgarga
 
 | Variant | β, m | 95 foizlik ishonch oraligʻi | p | Quduq-yillar |
 | --- | --- | --- | --- | --- |
-| Asosiy model, yillik oʻrtacha sath | −0,12 | −0,33 … +0,09 | 0,26 | 819 |
-| Yozgi sath (iyul–avgust) | −0,07 | −0,27 … +0,13 | 0,50 | 803 |
-| Mavsumiy koʻtarilish (qishki sath − yozgi sath) | −0,05 | −0,20 … +0,11 | 0,56 | 803 |
-| Faqat hech qachon oʻzgarmas qator bermagan quduqlar | −0,20 | −0,39 … −0,02 | 0,04 | 618 |
-| Faqat 2009–2016-yillar | −0,03 | −0,14 … +0,08 | 0,61 | 289 |
-| Faqat 2018–2024-yillar | −0,16 | −0,44 … +0,12 | 0,27 | 530 |
-| Faqat taʼmirlangan kollektor yonidagi quduqlar | +0,08 | −0,08 … +0,25 | 0,33 | 424 |
-| Kollektordan 150 m gacha (17 ta quduq) | −0,09 | −0,33 … +0,14 | 0,44 | 819 |
-| Kollektordan 150–300 m (19 ta quduq) | −0,15 | −0,45 … +0,15 | 0,33 | 819 |
-| Soxta taʼmir yili (3 yil oldin) | +0,04 | −0,08 … +0,16 | 0,51 | 543 |
-| Taʼmir yili boʻyicha guruhlab (Callaway–SantʼAnna), keyingi 0–3 yil | −0,11 | −0,29 … +0,10 | 0,26 | 819 |
-| Taʼmir yili boʻyicha guruhlab, barcha keyingi yillar | −0,27 | −0,49 … −0,05 | 0,02 | 819 |
-| Taʼmirsiz kutiladigan sath bilan solishtirish | −0,18 | −0,39 … +0,02 | 0,08 | 819 |
+| Asosiy model, yillik oʻrtacha sath | −0,14 | −0,34 … +0,06 | 0,16 | 858 |
+| Yozgi sath (iyul–avgust) | −0,13 | −0,33 … +0,07 | 0,20 | 843 |
+| Mavsumiy koʻtarilish (qishki sath − yozgi sath) | +0,03 | −0,12 … +0,17 | 0,71 | 843 |
+| Faqat hech qachon oʻzgarmas qator bermagan quduqlar | −0,19 | −0,39 … −0,00 | 0,05 | 659 |
+| Faqat 2009–2016-yillar | −0,05 | −0,16 … +0,06 | 0,40 | 275 |
+| Faqat 2018–2025-yillar | −0,17 | −0,43 … +0,10 | 0,21 | 583 |
+| Faqat taʼmirlangan kollektor yonidagi quduqlar | +0,08 | −0,07 … +0,23 | 0,29 | 455 |
+| Kollektordan 150 m gacha (17 ta quduq) | −0,12 | −0,33 … +0,10 | 0,28 | 858 |
+| Kollektordan 150–300 m (19 ta quduq) | −0,16 | −0,46 … +0,13 | 0,28 | 858 |
+| Soxta taʼmir yili (3 yil oldin) | +0,02 | −0,09 … +0,13 | 0,76 | 550 |
+| Taʼmir yili boʻyicha guruhlab (Callaway–SantʼAnna), keyingi 0–3 yil | −0,16 | −0,32 … −0,03 | 0,01 | 858 |
+| Taʼmir yili boʻyicha guruhlab, barcha keyingi yillar | −0,31 | −0,50 … −0,11 | 0,004 | 858 |
+| Taʼmirsiz kutiladigan sath bilan solishtirish | −0,21 | −0,39 … +0,01 | 0,06 | 858 |
 
 Izoh: oxirgi uch qatorda ishonch oraligʻi quduqlarni takroriy tanlash usuli bilan hisoblangan.
 
-Hech bir variantda taʼmirdan keyin sath chuqurlashgani aniqlanmadi. Asosiy baho −0,12 m, ishonch oraligʻi nolni oʻz ichiga oladi. Oraliqning yuqori chegarasi +0,09 m, yaʼni taʼmirlangan kollektor yonida sath uzoqdagi quduqlarga nisbatan 0,09 m dan ortiq chuqurlashgan boʻlishi ehtimoldan uzoq. Yozgi sath va mavsumiy koʻtarilish boʻyicha ham taʼsir yoʻq: agar taʼmir kollektorning oʻtkazish qobiliyatini tiklagan boʻlsa (4.2-§), u eng avvalo yozgi koʻtarilishni kamaytirishi kerak edi, lekin mavsumiy koʻtarilish oʻzgarmagan (−0,05 m; p = 0,56). Kollektorga yaqinroq quduqlarda (150 m gacha) taʼsir uzoqroqdagilardan katta emas, garchi shunday boʻlishi kutilgan boʻlsa ham.
+Hech bir variantda taʼmirdan keyin sath chuqurlashgani aniqlanmadi. Asosiy baho −0,14 m, ishonch oraligʻi nolni oʻz ichiga oladi. Oraliqning yuqori chegarasi +0,06 m, yaʼni taʼmirlangan kollektor yonida sath uzoqdagi quduqlarga nisbatan 0,06 m dan ortiq chuqurlashgan boʻlishi ehtimoldan uzoq. Yozgi sath va mavsumiy koʻtarilish boʻyicha ham taʼsir yoʻq: agar taʼmir kollektorning oʻtkazish qobiliyatini tiklagan boʻlsa (4.2-§), u eng avvalo yozgi koʻtarilishni kamaytirishi kerak edi, lekin mavsumiy koʻtarilish oʻzgarmagan (+0,03 m; p = 0,71). Kollektorga yaqinroq quduqlarda (150 m gacha) taʼsir uzoqroqdagilardan katta emas, garchi shunday boʻlishi kutilgan boʻlsa ham.
 
-Variantlar orasida ishora oʻzgaradi, yaʼni barqaror taʼsir yoʻq. Bitta variantdagi ishonchli manfiy baho (−0,20 m) uzoqdagi quduqlarda 2018-yildan keyin sath kuchliroq chuqurlashgani bilan bogʻliq va taʼmir taʼsiri deb qaralmaydi; bu 3.4-§ dagi xulosaga mos. Soxta taʼmir yili bilan tekshiruvda (taʼmir yili 3 yil oldinga surilib, faqat haqiqiy taʼmirdan oldingi yillar olinganda) taʼsir nolga yaqin (+0,04 m): usul yoʻq taʼsirni «topib» qoʻymaydi.
+Variantlar orasida ishora oʻzgaradi, yaʼni barqaror chuqurlashtiruvchi taʼsir yoʻq. Ayrim variantlardagi ishonchli manfiy baholar (−0,16 … −0,31 m) uzoqdagi quduqlarda 2018-yildan keyin sath kuchliroq chuqurlashgani bilan bogʻliq va taʼmir taʼsiri deb qaralmaydi; bu 3.4-§ dagi xulosaga mos. Soxta taʼmir yili bilan tekshiruvda (taʼmir yili 3 yil oldinga surilib, faqat haqiqiy taʼmirdan oldingi yillar olinganda) taʼsir nolga yaqin (+0,02 m): usul yoʻq taʼsirni «topib» qoʻymaydi.
 
-**Kollektorlar turli yillarda taʼmirlangani hisobga olingan tekshiruv.** Kollektorlar 2010–2020-yillarda turli yillarda taʼmirlangan. Bunday holda oddiy hisob notoʻgʻri natija berishi mumkin: oldin taʼmirlangan quduqlar keyin taʼmirlanganlar uchun solishtirish boʻlib qoladi \[59\]. Shuning uchun taʼsir yana ikki usulda hisoblandi. Birinchisida (Callaway va SantʼAnna \[43\]) bir yilda taʼmirlangan kollektorlar yonidagi quduqlar faqat hech qachon taʼmirlanmagan kollektorlardan uzoqdagi quduqlar bilan solishtirildi. Ikkinchisida \[39\] taʼmir boʻlmaganda sath qanday boʻlishi taʼmirdan oldingi yillar va uzoqdagi quduqlar boʻyicha hisoblab topildi va haqiqiy sath bilan solishtirildi. Taʼmirdan keyingi 0–3 yilda natijalar −0,11 m (−0,29 … +0,10 m) va −0,18 m (−0,39 … +0,02 m), asosiy hisobga mos. Barcha keyingi yillar olinganda baho −0,27 m gacha ortadi; uning manbai quyidagi yillar boʻyicha bahodagi uzoq muddatli qiymat bilan bir xil. Hech bir usul taʼmirdan keyin sath chuqurlashganini koʻrsatmadi.
+**Kollektorlar turli yillarda taʼmirlangani hisobga olingan tekshiruv.** Kollektorlar 2010–2020-yillarda turli yillarda taʼmirlangan. Bunday holda oddiy hisob notoʻgʻri natija berishi mumkin: oldin taʼmirlangan quduqlar keyin taʼmirlanganlar uchun solishtirish boʻlib qoladi \[59\]. Shuning uchun taʼsir yana ikki usulda hisoblandi. Birinchisida (Callaway va SantʼAnna \[43\]) bir yilda taʼmirlangan kollektorlar yonidagi quduqlar faqat hech qachon taʼmirlanmagan kollektorlardan uzoqdagi quduqlar bilan solishtirildi. Ikkinchisida \[39\] taʼmir boʻlmaganda sath qanday boʻlishi taʼmirdan oldingi yillar va uzoqdagi quduqlar boʻyicha hisoblab topildi va haqiqiy sath bilan solishtirildi. Taʼmirdan keyingi 0–3 yilda natijalar −0,16 m (−0,32 … −0,03 m) va −0,21 m (−0,39 … +0,01 m): ishorasi asosiy hisob bilan bir xil, yaʼni sath chuqurlashmagan, aksincha biroz sayozroq. Barcha keyingi yillar olinganda baho −0,31 m gacha ortadi; uning manbai quyidagi yillar boʻyicha bahodagi uzoq muddatli qiymat bilan bir xil. Hech bir usul taʼmirdan keyin sath chuqurlashganini koʻrsatmadi.
 
-**Taʼmirdan oldingi va keyingi yillar boʻyicha baho.** Taʼmir taʼsiri vaqt oʻtib namoyon boʻlishi mumkin, shuning uchun taʼmir yiliga nisbatan har bir yil alohida baholandi (4.3-rasm). Taʼmirdan oldingi yillarda ikki guruh farqi nolga teng (p = 0,18): bu usulning asosiy shartini tasdiqlaydi. Taʼmir yili va undan keyingi uch yilda farq −0,07 … −0,10 m va ishonchli emas. Faqat taʼmirdan 4 va undan koʻp yil oʻtganda farq −0,25 m (p = 0,04): sath biroz sayozlashgan. Bu baho 2010–2015-yillarda taʼmirlangan oz sonli kollektorlar yonidagi quduqlarga tayanadi, sakkizta bahodan bittasi tasodifan ishonchli chiqishi ham mumkin; shuning uchun u taʼmir taʼsiri deb qaralmaydi.
+**Taʼmirdan oldingi va keyingi yillar boʻyicha baho.** Taʼmir taʼsiri vaqt oʻtib namoyon boʻlishi mumkin, shuning uchun taʼmir yiliga nisbatan har bir yil alohida baholandi (4.3-rasm). Taʼmirdan oldingi yillarda ikki guruh farqi nolga teng (p = 0,29): bu usulning asosiy shartini tasdiqlaydi. Taʼmir yili va undan keyingi uch yilda farq −0,10 … −0,14 m, faqat taʼmir yilida chegarada ishonchli (p = 0,04). Taʼmirdan 4 va undan koʻp yil oʻtganda farq −0,28 m (p = 0,01): sath biroz sayozlashgan. Bu baho 2010–2015-yillarda taʼmirlangan oz sonli kollektorlar yonidagi quduqlarga tayanadi, sakkizta bahodan bittasi tasodifan ishonchli chiqishi ham mumkin; shuning uchun u taʼmir taʼsiri deb qaralmaydi.
 
 
 ![](figures/ch4_event_study.png){width=15.5cm}
@@ -1285,12 +1285,12 @@ Variantlar orasida ishora oʻzgaradi, yaʼni barqaror taʼsir yoʻq. Bitta varia
 4.3-rasm. Kollektor taʼmirining sizot sathiga taʼsiri yillar boʻyicha: taʼmir yiliga nisbatan har bir yilda uzoqdagi quduqlarga nisbatan sath farqi va 95 foizlik ishonch oraligʻi (asos — taʼmirdan bir yil oldin)
 :::
 
-Taʼmirlangan kollektorlar taʼmir yili boʻyicha ham ajratildi. 2017-yilgacha taʼmirlangan kollektorlar yonidagi 28 ta quduq boʻyicha taʼsir −0,06 m (p = 0,59), 2018–2020-yillarda taʼmirlanganlar yonidagi 8 ta quduq boʻyicha −0,26 m (p = 0,11). Hech bir guruhda chuqurlashish yoʻq.
+Taʼmirlangan kollektorlar taʼmir yili boʻyicha ham ajratildi. 2017-yilgacha taʼmirlangan kollektorlar yonidagi 28 ta quduq boʻyicha taʼsir −0,09 m (p = 0,43), 2018–2020-yillarda taʼmirlanganlar yonidagi 8 ta quduq boʻyicha −0,26 m (p = 0,08). Hech bir guruhda chuqurlashish yoʻq.
 
 **Talqin va cheklovlar.** Natija «taʼmir samarasiz» degan xulosani bermaydi. U faqat mavjud maʼlumotda mahalliy taʼsir koʻrinmasligini bildiradi. Buning toʻrt sababi boʻlishi mumkin.
 
-- Quduqlar kam. Taʼmirlangan kollektorlar yonida 36 ta quduq bor; bunday namuna bilan 0,29 m dan kichik taʼsirni ishonchli aniqlab boʻlmaydi (4.5-§).
-- Taʼmir taʼsiri mahalliy emas, hududiy boʻlishi mumkin. Kollektorlar yagona tarmoq boʻlib ishlaydi; 2016–2018-yillarda 55 ta kollektor birdaniga taʼmirlangan. Bunday holda uzoqdagi quduqlar ham taʼsir ostida qoladi va farq yoʻqoladi. Biroq bu izohga ikki natija qarshi turadi: sath chuqurlashishi kollektordan uzoqdagi quduqlarda kuchliroq (3.4-§) va u viloyatning 14 ta tumanidan 12 tasida ham kuzatiladi (3.6-§).
+- Quduqlar kam. Taʼmirlangan kollektorlar yonida 36 ta quduq bor; bunday namuna bilan 0,28 m dan kichik taʼsirni ishonchli aniqlab boʻlmaydi (4.5-§).
+- Taʼmir taʼsiri mahalliy emas, hududiy boʻlishi mumkin. Kollektorlar yagona tarmoq boʻlib ishlaydi; 2016–2018-yillarda 55 ta kollektor birdaniga taʼmirlangan. Bunday holda uzoqdagi quduqlar ham taʼsir ostida qoladi va farq yoʻqoladi. Biroq bu izohga ikki natija qarshi turadi: sath chuqurlashishi kollektordan uzoqdagi quduqlarda kuchliroq (3.4-§) va u viloyatning 14 ta tumanidan 13 tasida ham kuzatiladi (3.6-§).
 - 2018-yilda kuzatuv tarmogʻi oʻzgargan, bu taʼmirlar bilan bir vaqtga toʻgʻri kelib, ikki taʼsirni ajratishni qiyinlashtiradi.
 - Kadastrda faqat oxirgi taʼmir yili bor; ilgarigi taʼmirlar hisobga olinmagan, taʼmir hajmi va turi esa koʻpchilik kollektorlar uchun koʻrsatilmagan. Taʼmir kollektorning qaysi qismida bajarilgani ham nomaʼlum, shuning uchun baʼzi quduqlar taʼmirlanmagan qism yonida boʻlishi mumkin. Bu bahoni nolga tomon kamaytiradi, yaʼni haqiqiy taʼsir baholangandan kattaroq boʻlishi mumkin.
 
@@ -1318,7 +1318,7 @@ Narx kollektorning suv sarfi va yoshiga bogʻliq emas. Biroq taʼmirlangan uchas
 4.4-rasm. Kollektorlar taʼmir xarajatlari (2017–2020-yillar): a — 1 ga sugʻoriladigan maydonga xarajat va taʼmirlangan kollektorlar taʼmir turi boʻyicha; b — meliorativ xavf (yozda sath 1,5 m dan sayoz boʻlish ehtimoli 0,3 dan katta maydon ulushi, 3.3-§) va xarajat (doira yuzasi)
 :::
 
-Taʼmir xarajatlari massivlar orasida 14 baravar farq qiladi: 1 ga sugʻoriladigan maydonga hisoblaganda Istiqlol massivida 3 648 ming soʻm, M.Toʻjiboyev massivida 261 ming soʻm; Y.Oxunboboyev massivida kollektor yoʻq. Xarajat va meliorativ xavf oʻrtasida ishonchli bogʻlanish yoʻq (yettita massiv; p = 0,29). Bu nomuvofiqlik xaritada yaqqol koʻrinadi (4.4-rasm, b): eng katta doiralar xavf oʻrtacha boʻlgan Istiqlol va xavf past (19 foiz) boʻlgan U.Qoraboyev massivlarida, xavf eng yuqori Mashʼal va Z.M.Bobur massivlarida esa xarajat oʻrtacha darajada. Xaritadagi 36 ta taʼmirlangan kollektordan 34 tasida narx kapital taʼmirga mos keladi (4.4-rasm, a). Z.M.Bobur massivi meliorativ xavf boʻyicha birinchi oʻrinlarda (sayoz sath ehtimoli yuqori maydon 58 foiz, shoʻrlanish xavfli quduqlar 17 ta, sath koʻtarilmoqda), lekin unga toʻgʻri kelgan xarajat tuman oʻrtachasidan (1 867 ming soʻm/ga) past: 1 793 ming soʻm/ga. U.Qoraboyev massivida esa xavf past (19 foiz, 1 ta quduq), xarajat esa ikkinchi oʻrinda (2 715 ming soʻm/ga). 4.1-§ dagi kabi bu yerda ham taʼmir mablagʻlari kollektorlarning holatiga ham, hududning meliorativ ehtiyojiga ham bogʻliq holda taqsimlanmagan.
+Taʼmir xarajatlari massivlar orasida 14 baravar farq qiladi: 1 ga sugʻoriladigan maydonga hisoblaganda Istiqlol massivida 3 648 ming soʻm, M.Toʻjiboyev massivida 261 ming soʻm; Y.Oxunboboyev massivida kollektor yoʻq. Xarajat va meliorativ xavf oʻrtasida ishonchli bogʻlanish yoʻq (yettita massiv; p = 0,70). Bu nomuvofiqlik xaritada yaqqol koʻrinadi (4.4-rasm, b): eng katta doiralar xavf oʻrtacha boʻlgan Istiqlol va xavf past (6 foiz) boʻlgan U.Qoraboyev massivlarida, xavf eng yuqori Mashʼal va Z.M.Bobur massivlarida esa xarajat oʻrtacha darajada. Xaritadagi 36 ta taʼmirlangan kollektordan 34 tasida narx kapital taʼmirga mos keladi (4.4-rasm, a). Z.M.Bobur massivi meliorativ xavf boʻyicha birinchi oʻrinlarda (sayoz sath ehtimoli yuqori maydon 48 foiz, shoʻrlanish xavfli quduqlar 17 ta, sath chuqurlashmagan), lekin unga toʻgʻri kelgan xarajat tuman oʻrtachasidan (1 867 ming soʻm/ga) past: 1 793 ming soʻm/ga. U.Qoraboyev massivida esa xavf past (6 foiz, 1 ta quduq), xarajat esa ikkinchi oʻrinda (2 715 ming soʻm/ga). 4.1-§ dagi kabi bu yerda ham taʼmir mablagʻlari kollektorlarning holatiga ham, hududning meliorativ ehtiyojiga ham bogʻliq holda taqsimlanmagan.
 
 **Amaliy natijalar.** 1 km taʼmirning 2026-yil narxlaridagi haqiqiy narxi (mediana 348 mln soʻm, uchastka uzunligiga qarab 289–586 mln soʻm) rejalashtirish hisoblari uchun asos boʻladi. Yengil tozalash va kapital taʼmir narxi taxminan oʻn baravar farq qiladi; 4.2-§ ga koʻra oʻzandagi oʻsimlik va loyqa oʻtkazish qobiliyatini 29–61 foizga kamaytiradi, shuning uchun koʻp hollarda arzon tozalash ishlari oʻtkazish qobiliyatining katta qismini tiklashi mumkin. Taʼmir mablagʻlarini taqsimlashda meliorativ xavf koʻrsatkichlarini (III bob) hisobga olish zarur: 2017–2020-yillardagi xarajatlar xavf yuqori massivlarga ustuvor yoʻnaltirilmagan. Biroq qaysi tur va qaysi joydagi taʼmir qancha meliorativ natija berishi oʻlchanmagan ekan (4.3-§), bu tanlovni miqdoriy asoslab boʻlmaydi.
 
@@ -1334,7 +1334,7 @@ Kuzatuv tarmogʻi boʻyicha (T-5 – T-9): sath chuqur hududlarda quduqlarni 5�
 
 Tizimni boshqarish boʻyicha (T-10 – T-15): taʼmir va nosozliklar daftarini yuritish, taʼmir navbatini kollektor holati va meliorativ xavf boʻyicha aniqlash, qoʻshni kollektorlarni birgalikda taʼmirlash va taʼmir turini oʻzan holatiga qarab tanlash, taʼmir rejasini monitoring bilan muvofiqlashtirish, ichki zovurlarni inventarizatsiya qilish va sugʻorish samaradorligini oshirish.
 
-**Ustuvor massivlar.** III bob va 4.1–4.4-§ koʻrsatkichlari massivlar boʻyicha birlashtirildi (4.3-jadval): meliorativ xavf (yozgi sayoz sath ehtimoli, shoʻrlanish xavfi, sathning oʻzgarishi), tarmoq holati va 2017–2020-yillardagi xarajatlar (2026-yil narxlarida). Xavf yuqori deb olindi, agar ehtimoli 0,3 dan katta maydon 50 foizdan ortiq yoki shoʻrlanish xavfli quduqlar 10 tadan koʻp boʻlsa. I guruh: xavf yuqori, tarmoq zaif yoki oʻrta; II guruh: xavf yuqori, tarmoq yaxshi; III guruh: xavf past; maʼlumotlarining yarmidan koʻpi yaroqsiz massiv alohida (monitoring) guruhda. Chegaralar oʻzgartirilganda (ehtimollik 29–54 foiz, quduqlar soni 5–11) va krigingning boshqa turlarida (29-ilova) ham guruhlar tarkibi oʻzgarmaydi. Kritik chuqurlik 2,0 m olinganda Paxtakor massivi ehtimollik boʻyicha yuqori xavf chegarasidan oʻtadi, lekin shoʻrlanish xavfli quduqlar soni (4 ta) boʻyicha past qoladi.
+**Ustuvor massivlar.** III bob va 4.1–4.4-§ koʻrsatkichlari massivlar boʻyicha birlashtirildi (4.3-jadval): meliorativ xavf (yozgi sayoz sath ehtimoli, shoʻrlanish xavfi, sathning oʻzgarishi), tarmoq holati va 2017–2020-yillardagi xarajatlar (2026-yil narxlarida). Xavf yuqori deb olindi, agar ehtimoli 0,3 dan katta maydon 50 foizdan ortiq yoki shoʻrlanish xavfli quduqlar 10 tadan koʻp boʻlsa. I guruh: xavf yuqori, tarmoq zaif yoki oʻrta; II guruh: xavf yuqori, tarmoq yaxshi; III guruh: xavf past; maʼlumotlarining yarmidan koʻpi yaroqsiz massiv alohida (monitoring) guruhda. Chegaralar oʻzgartirilganda (ehtimollik 25–65 foiz, quduqlar soni 4–10) va krigingning boshqa turlarida (29-ilova) ham guruhlar tarkibi oʻzgarmaydi. Kritik chuqurlik 2,0 m olinganda Paxtakor, U.Qoraboyev va M.Toʻjiboyev massivlari ehtimollik boʻyicha yuqori xavf chegarasidan oʻtadi, lekin shoʻrlanish xavfli quduqlar soni (1–4 ta) boʻyicha past qoladi.
 
 
 ::: {custom-style="Jadval-raqam"}
@@ -1347,20 +1347,20 @@ Tizimni boshqarish boʻyicha (T-10 – T-15): taʼmir va nosozliklar daftarini y
 
 | Massiv | Yozgi sayoz sath ehtimoli 0,3 dan katta maydon, % | Shoʻrlanish xavfli quduqlar | Sathning oʻzgarishi, m/yil | Tarmoq holati (4.1-§) | Taʼmir xarajati, ming soʻm/ga (2026-yil narxlarida) | Ustuvorlik |
 | --- | --- | --- | --- | --- | --- | --- |
-| Z.M.Bobur | 58 | 17 | −0,031 (koʻtarilish) | zaif | 1 793 | I |
-| Istiqlol | 55 | 12 | +0,047 | oʻrta: zich, lekin eski, ichki zovurlarning 74 % taʼmirsiz | 3 648 | I |
-| Mashʼal | 71 | 17 | +0,031 | yaxshi | 2 424 | II |
-| U.Qoraboyev | 19 | 1 | +0,053 | oʻrta | 2 715 | III |
-| T.Mirzayev | 28 | 1 | +0,051 | oʻrta | 1 639 | III |
-| Paxtakor | 21 | 4 | +0,041 | oʻrta | 1 461 | III |
-| M.Toʻjiboyev | 17 | 4 | +0,040 | zaif (siyrak) | 261 | III |
+| Z.M.Bobur | 48 | 17 | −0,022 (ishonchli emas) | zaif | 1 793 | I |
+| Istiqlol | 44 | 11 | +0,046 | oʻrta: zich, lekin eski, ichki zovurlarning 74 % taʼmirsiz | 3 648 | I |
+| Mashʼal | 66 | 18 | +0,037 | yaxshi | 2 424 | II |
+| U.Qoraboyev | 6 | 1 | +0,058 | oʻrta | 2 715 | III |
+| T.Mirzayev | 25 | 1 | +0,058 | oʻrta | 1 639 | III |
+| Paxtakor | 13 | 4 | +0,038 | oʻrta | 1 461 | III |
+| M.Toʻjiboyev | 16 | 4 | +0,033 | zaif (siyrak) | 261 | III |
 | Y.Oxunboboyev | 0 | — | — | zaif (kollektor yoʻq) | 0 | monitoring |
 
-Birinchi ustuvorlik guruhiga Z.M.Bobur va Istiqlol massivlari kiradi. Ularda meliorativ xavf yuqori, drenaj tarmogʻi holati esa zaif yoki oʻrta. Z.M.Bobur massivi alohida: bu tumandagi sath koʻtarilayotgan yagona massiv va unga ajratilgan taʼmir mablagʻlari tuman oʻrtachasidan past. Bu massivlarda birinchi navbatda kollektorlar va ichki zovurlarning texnik holatini tekshirish (T-10), sarfni oʻlchash (T-9) va zarur boʻlsa taʼmir oʻtkazish tavsiya etiladi. Ikkinchi guruhga Mashʼal massivi kiradi: xavf yuqori, lekin tarmoq tumandagi eng yaxshi holatda. Bu yerda tarmoqni kengaytirish emas, sugʻorish samaradorligini oshirish (T-15) va minerallashuv monitoringini tiklash (T-8) ustuvor. Uchinchi guruhdagi massivlarda sath chuqurlashmoqda va xavf past; ularda mavjud tizimni saqlash yetarli, U.Qoraboyev massivida esa yozgi koʻtarilish katta (0,85 m) boʻlgani uchun yozgi sathni alohida kuzatish kerak. Y.Oxunboboyev massivi boʻyicha maʼlumotlarning yarmi yaroqsiz, shuning uchun bu yerda avval kuzatuv quduqlarini chuqurlashtirish (T-5) kerak.
+Birinchi ustuvorlik guruhiga Z.M.Bobur va Istiqlol massivlari kiradi. Ularda meliorativ xavf yuqori, drenaj tarmogʻi holati esa zaif yoki oʻrta. Z.M.Bobur massivi alohida: bu tumandagi sath chuqurlashmagan yagona massiv (2019–2024-yillarda sath 1,3–1,8 m gacha koʻtarilgan) va unga ajratilgan taʼmir mablagʻlari tuman oʻrtachasidan past. Bu massivlarda birinchi navbatda kollektorlar va ichki zovurlarning texnik holatini tekshirish (T-10), sarfni oʻlchash (T-9) va zarur boʻlsa taʼmir oʻtkazish tavsiya etiladi. Ikkinchi guruhga Mashʼal massivi kiradi: xavf yuqori, lekin tarmoq tumandagi eng yaxshi holatda. Bu yerda tarmoqni kengaytirish emas, sugʻorish samaradorligini oshirish (T-15) va minerallashuv monitoringini tiklash (T-8) ustuvor. Uchinchi guruhdagi massivlarda sath chuqurlashmoqda va xavf past; ularda mavjud tizimni saqlash yetarli, U.Qoraboyev massivida esa yozgi koʻtarilish katta (0,80 m) boʻlgani uchun yozgi sathni alohida kuzatish kerak. Y.Oxunboboyev massivi boʻyicha maʼlumotlarning yarmi yaroqsiz, shuning uchun bu yerda avval kuzatuv quduqlarini chuqurlashtirish (T-5) kerak.
 
 **Tuman uchun tayyorlangan tavsiyanoma bilan muvofiqlik.** Dissertatsiya natijalaridan Marhamat tumani uchun tayyorlangan tavsiyanomada foydalanildi \[33\]. Tavsiyanomada massivlar meliorativ ekspeditsiya hisobotlari, tuproq va relyef koʻrsatkichlari boʻyicha ball bilan baholangan. Ikkala baho ham Mashʼal, Z.M.Bobur va Istiqlol massivlarini xavfli deb koʻrsatadi. Farq Paxtakor massivida: tavsiyanomada u 2024-yilda minerallashgan sizot suvli yerlar koʻpaygani uchun birinchi navbatga kiritilgan, quduqlardagi sath koʻrsatkichlari esa uni III guruhga qoʻyadi. Mashʼal massivi uchun tavsiyanomadagi zovurlarni tozalash va suvni meʼyorlash 4.3-jadvaldagi xulosaga zid emas: bu tarmoqni kengaytirish emas, mavjud tarmoqni saqlash. Istiqlol massivida 2026-yil noyabrida ZKD-6-2 zovurini tozalash boshlandi; uning samarasi №76, №67 va №32a kuzatuv quduqlarida 2027-yil vegetatsiya davridagi sathni 2024–2026-yillar bilan solishtirib baholanadi. Bu T-13 tavsiyasining amaldagi namunasi. Ikki hujjatning solishtiruvi 55-ilovada, tavsiyanoma jadvallari va rasmlari 57–74-ilovalarda.
 
-**Ustuvorlik va chora-tadbirlar xaritasi.** Ustuvorlik guruhlari va birinchi navbatdagi chora-tadbirlar joylashuvi 4.5-rasmda umumlashtirilgan. Chora-tadbirlar ham hududiy jihatdan ajraladi. Minerallashuvni oʻlchash kerak boʻlgan shoʻrlanish xavfli 56 ta quduq (T-8) asosan tumanning shimoliy va gʻarbiy qismida: Z.M.Bobur va Mashʼal massivlarida 17 tadan, Istiqlolda 12 ta. Tubigacha zaxirasi 0,5 m dan kam boʻlgan va chuqurlashtirilishi kerak 31 ta quduq (T-5) esa asosan janubi-sharqda: M.Toʻjiboyevda 8 ta, T.Mirzayevda 6 ta, U.Qoraboyevda 5 ta. Talabni qoplamaydigan 19 ta kollektor (xaritada 27,7 km) texnik holati va sarfi birinchi navbatda tekshirilishi kerak boʻlgan obyektlardir (T-9, T-10). Ichki zovurlar inventarizatsiyasi (T-14) taʼmirsiz zovurlar ulushi 70 foizdan yuqori boʻlgan beshta massivda ustuvor: Z.M.Bobur, Istiqlol, Paxtakor, U.Qoraboyev va Y.Oxunboboyev. Bunday xarita meliorativ ekspeditsiya va monitoring xizmatining yillik ish rejasi uchun asos boʻla oladi; u har yili yangi maʼlumotlar bilan qayta hisoblanadi.
+**Ustuvorlik va chora-tadbirlar xaritasi.** Ustuvorlik guruhlari va birinchi navbatdagi chora-tadbirlar joylashuvi 4.5-rasmda umumlashtirilgan. Chora-tadbirlar ham hududiy jihatdan ajraladi. Minerallashuvni oʻlchash kerak boʻlgan shoʻrlanish xavfli 56 ta quduq (T-8) asosan tumanning shimoliy va gʻarbiy qismida: Mashʼal massivida 18 ta, Z.M.Bobur massivida 17 ta, Istiqlolda 11 ta. Tubigacha zaxirasi 0,5 m dan kam boʻlgan va chuqurlashtirilishi kerak 26 ta quduqning (T-5) eng koʻpi janubi-sharqdagi M.Toʻjiboyev massivida (8 ta), T.Mirzayev, U.Qoraboyev, Paxtakor va Y.Oxunboboyev massivlarida 3 tadan. Talabni qoplamaydigan 19 ta kollektor (xaritada 27,7 km) texnik holati va sarfi birinchi navbatda tekshirilishi kerak boʻlgan obyektlardir (T-9, T-10). Ichki zovurlar inventarizatsiyasi (T-14) taʼmirsiz zovurlar ulushi 70 foizdan yuqori boʻlgan beshta massivda ustuvor: Z.M.Bobur, Istiqlol, Paxtakor, U.Qoraboyev va Y.Oxunboboyev. Bunday xarita meliorativ ekspeditsiya va monitoring xizmatining yillik ish rejasi uchun asos boʻla oladi; u har yili yangi maʼlumotlar bilan qayta hisoblanadi.
 
 
 ![](figures/map8_priority.png){width=15.5cm}
@@ -1370,7 +1370,7 @@ Birinchi ustuvorlik guruhiga Z.M.Bobur va Istiqlol massivlari kiradi. Ularda mel
 4.5-rasm. Massivlarning ustuvorlik guruhlari (a) va birinchi navbatdagi chora-tadbirlar joylashuvi (b); T-5, T-8, T-9, T-10, T-14 — 52-ilovadagi tavsiyalar
 :::
 
-**Taʼmir samarasini aniqlash uchun zarur quduqlar soni.** 4.3-§ dagi bahoning standart xatosi 0,105 m, taʼmirlangan kollektorlar yonida 36 ta quduq. Bunday tarmoqda ishonchli (80 foiz ehtimol bilan) aniqlanadigan eng kichik taʼsir standart xatoning 2,8 baravari, yaʼni 0,29 m. Sinov hisobi (2.5-§; 53-ilova) buni tasdiqlaydi: hozir 0,30 m lik taʼsir 82 foiz, 0,20 m lik taʼsir 47 foiz ehtimol bilan aniqlanadi. Oddiy formula zarur quduqlar sonini kam koʻrsatadi (0,20 m uchun 78 ta, bunda ehtimol 75 foiz); 80 foizga taxminan 95 ta quduq bilan erishiladi.
+**Taʼmir samarasini aniqlash uchun zarur quduqlar soni.** 4.3-§ dagi bahoning standart xatosi 0,100 m, taʼmirlangan kollektorlar yonida 36 ta quduq. Bunday tarmoqda ishonchli (80 foiz ehtimol bilan) aniqlanadigan eng kichik taʼsir standart xatoning 2,8 baravari, yaʼni 0,28 m. Sinov hisobi (2.5-§; 53-ilova) buni tasdiqlaydi: hozir 0,30 m lik taʼsir 82 foiz, 0,20 m lik taʼsir 47 foiz ehtimol bilan aniqlanadi. Oddiy formula zarur quduqlar sonini kam koʻrsatadi (0,20 m uchun 78 ta, bunda ehtimol 75 foiz); 80 foizga taxminan 95 ta quduq bilan erishiladi.
 
 Tumanda kollektorlardan 300 m gacha masofada 108 ta quduq bor, lekin ulardan faqat 36 tasi nomi va taʼmir yili aniqlangan kollektor yonida. 0,20 m lik taʼsirni aniqlash uchun yangi quduq qurish shart emas: barcha kollektorlar boʻyicha taʼmir daftarini yuritish (T-10) va xaritada kollektor nomlarini toʻliq koʻrsatish yetarli boʻlishi mumkin. 0,10 m lik taʼsirni aniqlash esa mavjud tarmoq bilan imkonsiz.
 
@@ -1382,7 +1382,7 @@ Bu hisob taxminiy: u quduqlar bir-biridan mustaqil va taʼsir mahalliy deb oladi
 
 Tavsiyalarning iqtisodiy maʼnosi sarflanayotgan mablagʻ bilan uning natijasini oʻlchash xarajati orasidagi nisbatda koʻrinadi. Tumanda birgina 2017–2020-yillarda 53 ta kollektorni taʼmirlashga 2026-yil narxlarida 48,2 mlrd soʻm (yiliga oʻrtacha 12,0 mlrd soʻm) sarflangan. Bu mablagʻning meliorativ natijasi oʻlchanmagan (4.3-§), uning massivlar boʻyicha taqsimoti esa meliorativ ehtiyojga mos kelmagan (4.4-§).
 
-**Tavsiyalarni joriy qilish xarajatlari.** 52-ilovadagi 15 ta tavsiyaning toʻqqiztasi (T-1, T-2, T-3, T-4, T-7, T-10, T-11, T-12, T-13) qoʻshimcha mablagʻ talab qilmaydi: ular hisobot yuritish, maʼlumotlarni qayta ishlash va taʼmirni rejalashtirish tartibini oʻzgartiradi. Tekshiruv tartibi dasturiy ravishda amalga oshirilgan va bir tuman maʼlumotini bir necha daqiqada tekshiradi; 3.6-§ da u viloyatning 14 ta tumani boʻyicha 854 676 ta oʻlchovga qoʻllanildi. Mablagʻ talab qiladigan tavsiyalar: kuzatuv quduqlarini chuqurlashtirish va maqsadli joylashtirish (T-5, T-6), minerallashuvni oʻlchash (T-8), kollektorlarda sarfni oʻlchash (T-9), ichki zovurlarni inventarizatsiya qilish (T-14) va sugʻorish samaradorligini oshirish (T-15). Ularning qiymati quduq qurish va chuqurlashtirish, laboratoriya tahlili, gidrometrik oʻlchov va inventarizatsiya ishlarining smetasi asosida aniqlanadi; bu smetalar ushbu ishda tuzilmagan.
+**Tavsiyalarni joriy qilish xarajatlari.** 52-ilovadagi 15 ta tavsiyaning toʻqqiztasi (T-1, T-2, T-3, T-4, T-7, T-10, T-11, T-12, T-13) qoʻshimcha mablagʻ talab qilmaydi: ular hisobot yuritish, maʼlumotlarni qayta ishlash va taʼmirni rejalashtirish tartibini oʻzgartiradi. Tekshiruv tartibi dasturiy ravishda amalga oshirilgan va bir tuman maʼlumotini bir necha daqiqada tekshiradi; 3.6-§ da u viloyatning 14 ta tumani boʻyicha 914 169 ta oʻlchovga qoʻllanildi. Mablagʻ talab qiladigan tavsiyalar: kuzatuv quduqlarini chuqurlashtirish va maqsadli joylashtirish (T-5, T-6), minerallashuvni oʻlchash (T-8), kollektorlarda sarfni oʻlchash (T-9), ichki zovurlarni inventarizatsiya qilish (T-14) va sugʻorish samaradorligini oshirish (T-15). Ularning qiymati quduq qurish va chuqurlashtirish, laboratoriya tahlili, gidrometrik oʻlchov va inventarizatsiya ishlarining smetasi asosida aniqlanadi; bu smetalar ushbu ishda tuzilmagan.
 
 **Taʼmir xarajatlarini kamaytirish imkoniyatlari.** Mavjud maʼlumotlar ikki yoʻnalishdagi tejash imkoniyatini miqdoriy baholashga imkon beradi.
 
@@ -1390,7 +1390,7 @@ Birinchisi hajm samarasi bilan bogʻliq (4.4-§). 2017–2020-yillarda 1 km dan 
 
 Ikkinchisi taʼmir turini oʻzan holatiga qarab tanlashdir (4.2, 4.4-§). Kapital taʼmir sifatida baholangan 45 ta kollektorda (127,8 km) oʻrtacha narx 368 mln soʻm/km, yengil tozalashda (8 ta kollektor, 35,5 km) 34 mln soʻm/km. 4.2-§ ga koʻra oʻzanning oʻsimlik bilan qoplanishi oʻtkazish qobiliyatini 29 foizga kamaytiradi va bu yoʻqotish tozalash bilan toʻliq tiklanadi; kapital taʼmir esa asosan loyqa qatlami qalin boʻlganda zarur. Bu hisob taxminiy: kapital taʼmirlangan kollektorlarning qanchasida oʻzan faqat oʻsimlik bilan qoplangani nomaʼlum, shuning uchun ulush shartli ravishda 25 va 50 foiz olindi. Agar texnik holat daftari (T-10) asosida kapital taʼmir uzunligining 25 foizi tozalash bilan almashtirilsa, 10,7 mlrd soʻm, 50 foizi almashtirilsa 21,3 mlrd soʻm tejaladi (2026-yil narxlarida); bu 2017–2020-yillardagi umumiy xarajatning 22–44 foiziga teng. Bu koʻrsatkichlar taxminiy: qaysi kollektorlarda tozalash yetarli ekanini faqat oʻzan holatini qayd etish orqali aniqlash mumkin. Ammo ular texnik holat daftarini yuritish xarajati tejaladigan mablagʻga nisbatan juda kichik ekanini koʻrsatadi.
 
-**Notoʻgʻri qarorlarning oldini olish.** Iqtisodiy samara notoʻgʻri maʼlumot asosidagi qarorlarning oldini olish hisobiga ham yuzaga keladi. Tekshirilmagan maʼlumot sathning oʻzgarish tezligini 1,4 baravar oshirib koʻrsatadi (3.2-§); kriging xaritasi sayoz sathli maydonni oʻn baravardan ortiq kam koʻrsatadi (3.3-§); bir yildagi joylarni solishtirish esa tarmogʻi zich hududlarni «yomon» deb koʻrsatadi (3.4-§). Bunday maʼlumotlar asosida mablagʻ taqsimlansa, u Z.M.Bobur massividagi kabi haqiqiy ehtiyoj boʻlgan joyga yetib bormaydi.
+**Notoʻgʻri qarorlarning oldini olish.** Iqtisodiy samara notoʻgʻri maʼlumot asosidagi qarorlarning oldini olish hisobiga ham yuzaga keladi. Tekshirilmagan maʼlumot sathning oʻzgarish tezligini 1,3 baravar oshirib koʻrsatadi (3.2-§); kriging xaritasi sayoz sathli maydonni oʻnlab baravar kam koʻrsatadi (3.3-§); bir yildagi joylarni solishtirish esa tarmogʻi zich hududlarni «yomon» deb koʻrsatadi (3.4-§). Bunday maʼlumotlar asosida mablagʻ taqsimlansa, u Z.M.Bobur massividagi kabi haqiqiy ehtiyoj boʻlgan joyga yetib bormaydi.
 
 Samarani soʻmda toʻliq ifodalash uchun taʼmir turlarining haqiqiy meliorativ natijasi maʼlum boʻlishi kerak; u esa aynan taklif etilgan monitoring joriy qilingandan keyin oʻlchanadi. Shuning uchun bu bosqichda faqat xarajatlarni kamaytirish imkoniyati baholandi.
 
@@ -1400,7 +1400,7 @@ Samarani soʻmda toʻliq ifodalash uchun taʼmir turlarining haqiqiy meliorativ 
 2. Tumandagi 90 ta kollektorning (265,8 km) yoshi medianasi 61 yil, uzunlikning 90 foizi 50 yildan eski; barcha kollektorlar 2010–2020-yillarda taʼmirlangan, uzunlikning 71 foizi 2016–2019-yillarda. Taʼmir yili kollektor yoshi, uzunligi va sarfiga bogʻliq emas: taʼmir holatga qarab emas, dasturlar boʻyicha oʻtkazilgan. Xoʻjalik ichki zovurlarining 64,7 foizida taʼmir qayd etilmagan.
 3. Ochiq tarmoqning solishtirma uzunligi massivlar boʻyicha 6,8 m/ga dan 48,6 m/ga gacha; eng zaif tarmoq Y.Oxunboboyev, M.Toʻjiboyev va Z.M.Bobur massivlarida, eng yaxshisi Mashʼal massivida.
 4. Suv balansi boʻyicha iyuldagi talab etiladigan drenaj moduli 0,16–0,66 l/(s·ga), oʻrta variantda 0,26–0,43 l/(s·ga); sugʻorish samaradorligi oshirilganda u 2,5 baravar kamayadi. 2025-yilda oʻlchangan tuman zovur oqimi iyulda 0,37 l/(s·ga) boʻlib, shu oraliqqa toʻgʻri keladi. Kadastrdagi sarf qiymatlari toʻgʻri deb qabul qilinganda 90 ta kollektordan 27–48 tasining (variantga qarab) sarfi talabdan past.
-5. Kollektor taʼmiridan keyin sath uzoqdagi quduqlarga nisbatan chuqurlashmagan (−0,12 m; 95 foizlik ishonch oraligʻi −0,33 … +0,09 m; boshqa tekshiruvlar ham shunday), lekin 0,2 m atrofidagi taʼsir istisno qilinmaydi: uni aniqlash uchun taʼmirlangan kollektorlar yonida taxminan 95 ta quduq kerak (hozir 36 ta). Bu taʼmir samarasizligini emas, mavjud monitoring bilan uni oʻlchab boʻlmasligini koʻrsatadi.
+5. Kollektor taʼmiridan keyin sath uzoqdagi quduqlarga nisbatan chuqurlashmagan (−0,14 m; 95 foizlik ishonch oraligʻi −0,34 … +0,06 m; boshqa tekshiruvlar ham shunday), lekin 0,2 m atrofidagi taʼsir istisno qilinmaydi: uni aniqlash uchun taʼmirlangan kollektorlar yonida taxminan 95 ta quduq kerak (hozir 36 ta). Bu taʼmir samarasizligini emas, mavjud monitoring bilan uni oʻlchab boʻlmasligini koʻrsatadi.
 6. Taʼmirning 2026-yil narxlaridagi haqiqiy narxi medianasi 348 mln soʻm/km; yengil tozalash va kapital taʼmir orasida taxminan oʻn baravar farq bor. 2017–2020-yillarda sarflangan 48,2 mlrd soʻmning massivlar boʻyicha taqsimoti meliorativ xavf bilan bogʻlanmagan: xavf eng yuqori Z.M.Bobur massiviga tuman oʻrtachasidan kam mablagʻ ajratilgan. Kapital taʼmirning bir qismini tozalash bilan almashtirib, 22–44 foiz tejash mumkin.
 7. Monitoring tizimini takomillashtirish boʻyicha 15 ta tavsiya ishlab chiqildi (toʻqqiztasi mablagʻ talab qilmaydi).
 
@@ -1417,15 +1417,15 @@ Samarani soʻmda toʻliq ifodalash uchun taʼmir turlarining haqiqiy meliorativ 
 
 1. Meliorativ tizimlarni baholashning mavjud usullari kirish maʼlumotlarini toʻgʻri deb oladi, drenaj tarmogʻining joylashuvini kam hisobga oladi va taʼmir samarasini bajarilgan ish hajmi bilan oʻlchaydi. Shuning uchun tadqiqotda asosiy qoida belgilandi: tizim ishonchliligini baholashdan oldin maʼlumotlarning ishonchliligini baholash kerak.
 2. Mavjud xaritalar va kuzatuv quduqlarining koordinatalari asosida drenaj tarmogʻining GAT bazasini tiklash usuli ishlab chiqildi. Marhamat tumani xaritasi 181 ta quduq orqali koordinataga bogʻlandi (oʻrtacha xato 1,9 m). 214,6 km kollektor va 170,9 km kanal raqamlandi, sakkizta massiv chegarasi tiklandi, 60 ta kollektorga kadastr maʼlumotlari biriktirildi. Baza kollektor koʻrsatkichlari va taʼmir xarajatlarini massivlar boʻyicha taqsimlash imkonini berdi.
-3. Monitoring maʼlumotlarini tekshirishning uchta qoidasi ishlab chiqildi: yil ichidagi oʻzgarmaslik, oʻlchov birligi va kuzatuv tarmogʻi tarkibi; quduq qurigan holatlar alohida belgilanadi. 2009–2024-yillardagi 73 868 ta sath oʻlchovining 87,7 foizi yaroqli, ularning 8,2 foizi quduq qurigan holatni koʻrsatadi. Nuqsonlar tasodifiy emas: sathi sayoz massivlarda yaroqli oʻlchovlar 97–98 foiz, sathi chuqur massivlarda 50–60 foiz. Bu qonuniyat Andijon viloyatining 14 ta tumanida ham (1 972 ta quduq, 854 676 ta oʻlchov) tasdiqlandi. Sababi — kuzatuv quduqlari sath chuqur joylarda yetarlicha chuqur emas. 2025-yil bahorida qiymati oʻzgarmagan quduqlar ulushi 32,4 foizga yetdi, yaʼni tekshiruv yangi maʼlumotlar uchun ham zarur.
-4. Doimiy kuzatilgan 84 ta quduq boʻyicha sizot suvi sathi 2009-yildagi 1,60 m dan 2024-yilda 1,99 m gacha chuqurlashgan, yiliga taxminan 3 sm. Oʻzgarish asosan 2016-yildan keyin bir martalik pogʻona koʻrinishida boʻlgan. Tekshiruvsiz hisob bu tezlikni 1,4 baravar oshirib koʻrsatadi. Sath viloyatning 14 ta tumanidan 12 tasida chuqurlashgan; Marhamatdagi tezlik viloyat oʻrtachasiga teng.
-5. Tuman oʻrtachasi massivlardagi qarama-qarshi oʻzgarishlarni yashiradi: oltita massivda sath yiliga 3,1–5,3 sm chuqurlashgan, Z.M.Bobur massivida esa yiliga 3,1 sm koʻtarilib, 2019-yildan keyin 1,27–1,71 m ga yetgan. Sath yozda, sugʻorish mavsumida eng sayoz boʻladi; yil davomidagi tebranish tuman boʻyicha 0,48 m, massivlarda 0,32–0,85 m. Shuning uchun drenaj tizimini yillik oʻrtacha sath bilan emas, yozgi eng sayoz sath bilan baholash kerak.
-6. Sizot suvi sathi qoʻshni quduqlar orasida ham keskin farq qiladi, shuning uchun oddiy sath xaritasining (kriging) xatosi katta — 0,82 m. Bu xarita sayoz sathli maydonni oʻn baravardan ortiq kam koʻrsatadi: yozda quduqlarning 23 foizida sath 1,5 m dan sayoz, xaritada esa maydonning atigi 1,1 foizida. Shuning uchun meliorativ holatni sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi bilan baholash taklif etildi. Quduqlar sonini 94 tadan oshirish xarita aniqligini oshirmaydi.
-7. Sizot suvi kollektorlarga yaqin va tarmoq zich joylarda sayozroq; bogʻlanish taxminan 850 m gacha kuzatiladi va massivlar ichida ham saqlanadi. Buning sababi, ehtimol, kollektorlar tabiatan sayoz sathli joylarga qurilgani. Shuning uchun bir yildagi turli joylarni solishtirib drenaj samarasini baholab boʻlmaydi. Kollektordan 800 m dan uzoqdagi quduqlarda sath kollektor yaqinidagiga qaraganda tezroq chuqurlashgan (yiliga 6,3 va 1,7 sm).
-8. Sizot suvlari minerallashuvi boʻyicha faqat 2004–2010-yillar maʼlumotlari ishonchli. Bu davrda massivlar orasidagi farq uch baravarga yetadi: Mashʼalda 2,47 g/l, T.Mirzayev va U.Qoraboyevda 0,80–0,84 g/l. Yozgi sath va minerallashuv birga olinganda 113 ta quduqdan 56 tasi shoʻrlanish xavfi ostida, ularning 82 foizi Mashʼal, Z.M.Bobur va Istiqlol massivlarida. Minerallashuv keyingi yillarda oʻzgargan boʻlishi mumkin, shuning uchun bu quduqlarda u qayta oʻlchanishi kerak.
+3. Monitoring maʼlumotlarini tekshirishning uchta qoidasi ishlab chiqildi: yil ichidagi oʻzgarmaslik, oʻlchov birligi va kuzatuv tarmogʻi tarkibi; quduq qurigan holatlar alohida belgilanadi. 2009–2025-yillardagi 80 636 ta sath oʻlchovining 85,2 foizi yaroqli, ularning 7,7 foizi quduq qurigan holatni koʻrsatadi. Nuqsonlar tasodifiy emas: sathi sayoz massivlarda yaroqli oʻlchovlar 96–97 foiz, sathi chuqur massivlarda 52–55 foiz. Bu qonuniyat Andijon viloyatining 14 ta tumanida ham (1 973 ta quduq, 914 169 ta oʻlchov) tasdiqlandi. Sababi — kuzatuv quduqlari sath chuqur joylarda yetarlicha chuqur emas. 2025-yilda ham 27 ta quduqda qiymat yil davomida amalda oʻzgarmagan, mart–aprel uchun ikki rasmiy manba esa oʻlchovlarning uchdan birida 0,3 m dan koʻp farq qiladi; demak, tekshiruv yangi maʼlumotlar uchun ham zarur.
+4. Doimiy kuzatilgan 79 ta quduq boʻyicha sizot suvi sathi 2009-yildagi 1,57 m dan 2025-yilda 2,05 m gacha chuqurlashgan, yiliga 3–4 sm. Oʻzgarishning asosiy qismi 2016-yildan keyingi pogʻona koʻrinishida boʻlgan, 2018-yildan keyin ham sath chuqurlashishda davom etmoqda. Tekshiruvsiz hisob bu tezlikni 1,3 baravar oshirib koʻrsatadi. Sath viloyatning 14 ta tumanidan 13 tasida ishonchli chuqurlashgan; Marhamatdagi tezlik viloyat oʻrtachasiga yaqin.
+5. Tuman oʻrtachasi massivlardagi turlicha oʻzgarishlarni yashiradi: oltita massivda sath yiliga 3,3–5,8 sm chuqurlashgan, Z.M.Bobur massivida esa chuqurlashmagan — 2019–2024-yillarda sath 1,29–1,75 m gacha koʻtarilgan, 2025-yilda 1,87 m boʻlgan. Sath yozda, sugʻorish mavsumida eng sayoz boʻladi; yil davomidagi tebranish tuman boʻyicha 0,48 m, massivlarda 0,35–0,80 m. Shuning uchun drenaj tizimini yillik oʻrtacha sath bilan emas, yozgi eng sayoz sath bilan baholash kerak.
+6. Sizot suvi sathi qoʻshni quduqlar orasida ham keskin farq qiladi, shuning uchun oddiy sath xaritasining (kriging) xatosi katta — 0,78 m. Bu xarita sayoz sathli maydonni oʻnlab baravar kam koʻrsatadi: yozda quduqlarning 24 foizida sath 1,5 m dan sayoz, xaritada esa maydonning atigi 0,4 foizida. Shuning uchun meliorativ holatni sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi bilan baholash taklif etildi. Quduqlar sonini 90 tadan oshirish xarita aniqligini oshirmaydi.
+7. Sizot suvi kollektorlarga yaqin va tarmoq zich joylarda sayozroq; bogʻlanish taxminan 0,8–1,0 km gacha kuzatiladi va massivlar ichida ham saqlanadi. Buning sababi, ehtimol, kollektorlar tabiatan sayoz sathli joylarga qurilgani. Shuning uchun bir yildagi turli joylarni solishtirib drenaj samarasini baholab boʻlmaydi. Kollektordan 800 m dan uzoqdagi quduqlarda sath kollektor yaqinidagiga qaraganda tezroq chuqurlashgan (yiliga 6,3 va 1,8 sm).
+8. Sizot suvlari minerallashuvi boʻyicha faqat 2004–2010-yillar maʼlumotlari ishonchli. Bu davrda massivlar orasidagi farq uch baravarga yetadi: Mashʼalda 2,47 g/l, T.Mirzayev va U.Qoraboyevda 0,80–0,84 g/l. Yozgi sath va minerallashuv birga olinganda 111 ta quduqdan 56 tasi shoʻrlanish xavfi ostida, ularning 82 foizi Mashʼal, Z.M.Bobur va Istiqlol massivlarida. Minerallashuv keyingi yillarda oʻzgargan boʻlishi mumkin, shuning uchun bu quduqlarda u qayta oʻlchanishi kerak.
 9. Tumandagi 90 ta kollektorning (265,8 km) uzunlik boʻyicha 90 foizi 50 yildan eski. Barcha kollektorlar 2010–2020-yillarda taʼmirlangan, lekin taʼmir yili kollektorning yoshi, uzunligi va sarfiga bogʻliq emas: taʼmir holatga qarab emas, dasturlar boʻyicha oʻtkazilgan. Eng zaif boʻgʻin xoʻjalik ichki zovurlari: ularning 64,7 foizida taʼmir qayd etilmagan. Kadastr maʼlumotlari ishonchlilikning odatdagi koʻrsatkichlarini hisoblashga yetarli emas.
 10. Suv balansi boʻyicha iyulda talab etiladigan drenaj moduli 0,16–0,66 l/(s·ga), oʻrta variantda 0,26–0,43 l/(s·ga); sugʻorish samaradorligi oshirilsa, u 2,5 baravar kamayadi. 2025-yilda oʻlchangan tuman zovur oqimi iyulda 0,37 l/(s·ga) boʻlib, shu oraliqqa toʻgʻri keladi. Kadastrdagi sarflar boʻyicha 90 ta kollektordan 27–48 tasining sarfi talabdan past. Oʻzandagi oʻsimlik va loyqa kollektorning oʻtkazish qobiliyatini 29–61 foizga kamaytiradi.
-11. Mavjud monitoring maʼlumotlarida kollektor taʼmiridan keyin sizot sathi chuqurlashgani aniqlanmadi: taʼmirlangan kollektorlar yonidagi quduqlarda sath taʼmirlanmaganlar yonidagiga nisbatan chuqurlashmagan (baho −0,12 m, ishonch oraligʻi −0,33 dan +0,09 m gacha). Boshqa tekshiruvlar ham shu natijani berdi. Bu taʼmir samarasiz degani emas: mavjud kuzatuv tarmogʻi uni oʻlchashga yetarli emas. 0,20 m lik taʼsirni ishonchli aniqlash uchun taʼmirlangan kollektorlar yonida taxminan 95 ta quduq kerak, hozir 36 ta.
+11. Mavjud monitoring maʼlumotlarida kollektor taʼmiridan keyin sizot sathi chuqurlashgani aniqlanmadi: taʼmirlangan kollektorlar yonidagi quduqlarda sath taʼmirlanmaganlar yonidagiga nisbatan chuqurlashmagan (baho −0,14 m, ishonch oraligʻi −0,34 dan +0,06 m gacha). Boshqa tekshiruvlar ham shu natijani berdi. Bu taʼmir samarasiz degani emas: mavjud kuzatuv tarmogʻi uni oʻlchashga yetarli emas. 0,20 m lik taʼsirni ishonchli aniqlash uchun taʼmirlangan kollektorlar yonida taxminan 95 ta quduq kerak, hozir 36 ta.
 12. 1 km kollektor taʼmirining 2026-yil narxlaridagi oʻrtacha narxi 348 mln soʻm; yengil tozalash va kapital taʼmir narxi taxminan oʻn baravar farq qiladi, uzun uchastkalarda 1 km arzonroq. 2017–2020-yillarda sarflangan 48,2 mlrd soʻm (2026-yil narxlarida) massivlar boʻyicha meliorativ xavfga qarab taqsimlanmagan: xavf eng yuqori Z.M.Bobur massiviga tuman oʻrtachasidan kam mablagʻ ajratilgan. Kapital taʼmirning bir qismini tozalash bilan almashtirib, xarajatlarni 22–44 foizga kamaytirish mumkin.
 13. Massivlar meliorativ xavf, drenaj tarmogʻi holati va xarajatlar boʻyicha uch guruhga ajratildi. Birinchi navbatda Z.M.Bobur va Istiqlol massivlarida drenaj tarmogʻining texnik holatini tekshirish va taʼmirlash, Mashʼal massivida esa sugʻorish samaradorligini oshirish va minerallashuvni oʻlchashni tiklash tavsiya etiladi. Bu xulosalar tumanga topshirilgan tavsiyanomadagi massiv tadbirlari bilan mos keladi.
 14. Monitoring tizimini takomillashtirish boʻyicha 15 ta tavsiya ishlab chiqildi: maʼlumotlarni majburiy tekshirish, quruq quduqlarni maxsus belgilash, sath chuqur joylarda quduqlarni chuqurlashtirish, yangi quduqlarni kerakli joylarga qurish, sayoz sath ehtimoli xaritalaridan foydalanish, kollektorlarda sarfni oʻlchash, taʼmir daftarini yuritish, taʼmir navbatini holat va xavf boʻyicha belgilash va boshqalar. Ulardan toʻqqiztasi qoʻshimcha mablagʻ talab qilmaydi. Ularni amalga oshirishga dissertatsiyada yaratilgan GAT bazasi va hisob dasturlari asos boʻladi.
@@ -1434,7 +1434,7 @@ Samarani soʻmda toʻliq ifodalash uchun taʼmir turlarining haqiqiy meliorativ 
 
 - 2016–2018-yillardagi pogʻonali chuqurlashishga sugʻorish suvi hajmi, iqlim yoki oʻlchash tartibi oʻzgarishidan qaysi biri sabab boʻlganini yillik suv olish va meteorologik maʼlumotlar bilan aniqlash;
 - taʼmirni bosqichma-bosqich oʻtkazib, juft quduqlar orqali uning mahalliy va hududiy taʼsirini oʻlchash;
-- Z.M.Bobur massividagi sath koʻtarilishining sababini kollektorlarda sarfni oʻlchash va sunʼiy yoʻldosh maʼlumotlari bilan aniqlash;
+- Z.M.Bobur massivida 2019–2024-yillardagi sath koʻtarilishining sababini kollektorlarda sarfni oʻlchash va sunʼiy yoʻldosh maʼlumotlari bilan aniqlash;
 - sayoz sath ehtimoli va shoʻrlanish xavfi xaritalarini Andijon viloyatining barcha tumanlari uchun tuzish;
 - kollektorlar kesimi va sarflarini oʻlchab, gidravlik hisobni aniqlashtirish;
 - xoʻjalik ichki zovurlarining raqamli xaritasini yaratish.
@@ -1941,7 +1941,7 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 | Kuzatuv quduqlari koordinatalari | Jadval (GAT eksporti) | 205 ta nuqtaning geografik koordinatalari | Quduq raqami, tuman |
 | Meliorativ ekspeditsiya xaritalari, 1:50 000 | PDF (2 varaq) | Quduqlar, kollektorlar, kanallar, massiv chegaralari tasviri | 2024-yil 1-aprel holatiga sath va minerallashuv yozuvlari, kollektor nomlari |
 | Meliorativ kadastr, 2021 | Jadvallar | Yoʻq | Kollektorlar, zovurlar, quduqlar pasporti |
-| Monitoring jadvallari, 2009–2024 | Jadvallar | Yoʻq | Oʻn kunlik sath va yillik minerallashuv |
+| Monitoring jadvallari, 2009–2025 | Jadvallar | Yoʻq | Oʻn kunlik sath va yillik minerallashuv |
 
 ## 12-ilova
 
@@ -2029,20 +2029,21 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 | Yil | Quduqlar | Oʻlchovlar | Oʻzgarmas qatordagi oʻlchovlar | Yaroqli oʻlchovlar, % | Kesilgan oʻlchovlar | 5 m dan chuqur oʻlchovlar, % |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2009 | 132 | 4 410 | 392 | 91,1 | 155 | 0,0 |
-| 2011 | 138 | 4 907 | 1 044 | 78,7 | 29 | 0,0 |
+| 2009 | 132 | 4 410 | 644 | 85,4 | 85 | 0,0 |
+| 2011 | 138 | 4 907 | 1 080 | 78,0 | 29 | 0,0 |
 | 2012 | 133 | 4 733 | 1 440 | 69,6 | 35 | 0,0 |
-| 2014 | 137 | 4 788 | 756 | 84,2 | 95 | 0,1 |
-| 2015 | 134 | 4 755 | 711 | 85,0 | 84 | 0,0 |
-| 2016 | 128 | 4 508 | 612 | 86,4 | 137 | 0,0 |
-| 2018 | 188 | 6 763 | 468 | 93,1 | 662 | 3,7 |
-| 2019 | 188 | 6 764 | 576 | 91,5 | 643 | 4,0 |
-| 2020 | 188 | 5 736 | 327 | 94,3 | 500 | 3,4 |
-| 2021 | 188 | 6 764 | 504 | 92,5 | 1 023 | 4,5 |
-| 2022 | 188 | 6 768 | 792 | 88,3 | 691 | 4,2 |
-| 2023 | 188 | 6 204 | 693 | 88,8 | 615 | 4,0 |
-| 2024 | 188 | 6 768 | 792 | 88,3 | 657 | 4,1 |
-| Jami | 188 | 73 868 | 9 107 | 87,7 | 5 326 | — |
+| 2014 | 137 | 4 788 | 900 | 81,2 | 89 | 0,1 |
+| 2015 | 134 | 4 755 | 819 | 82,8 | 84 | 0,0 |
+| 2016 | 128 | 4 508 | 936 | 79,2 | 137 | 0,0 |
+| 2018 | 188 | 6 763 | 648 | 90,4 | 524 | 3,7 |
+| 2019 | 188 | 6 764 | 792 | 88,3 | 469 | 4,0 |
+| 2020 | 188 | 5 736 | 341 | 94,1 | 487 | 3,4 |
+| 2021 | 188 | 6 764 | 720 | 89,4 | 848 | 4,5 |
+| 2022 | 188 | 6 768 | 936 | 86,2 | 553 | 4,2 |
+| 2023 | 188 | 6 204 | 759 | 87,8 | 582 | 4,0 |
+| 2024 | 188 | 6 768 | 972 | 85,6 | 585 | 4,1 |
+| 2025 | 188 | 6 768 | 972 | 85,6 | 800 | 5,3 |
+| Jami | 188 | 80 636 | 11 959 | 85,2 | 5 307 | — |
 
 ## 18-ilova
 
@@ -2053,12 +2054,12 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 | Yozilgan qiymat, m | Quduq-yillar soni |
 | --- | --- |
-| 3,0 | 65 |
-| 2,8 | 17 |
-| 3,2 | 12 |
+| 3,0 | 77 |
+| 2,8 | 21 |
+| 3,2 | 13 |
 | 2,6 | 12 |
-| 5,4 | 10 |
-| 2,5 | 9 |
+| 3,1 | 12 |
+| 2,5 | 11 |
 
 ## 19-ilova
 
@@ -2076,17 +2077,17 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 | Quduqlar pasporti | 188 | pasportda qayd etilgan | 2.2-§ |
 | Koordinatalar jadvali (GAT eksporti) | 205 | koordinatasi bor | 2.2-§ |
 | 2024-yilgi xarita | 202 | xaritada belgilangan | 2.2-§ |
-| Kuzatuv jadvallari, 2009–2024 | 188 | kamida bitta sath oʻlchovi (jami qatorlari chiqarilgan) | 3.1-§ |
+| Kuzatuv jadvallari, 2009–2025 | 188 | kamida bitta sath oʻlchovi (jami qatorlari chiqarilgan) | 3.1-§ |
 | Xaritani koordinataga bogʻlash | 190 → 181 | raqami koordinatalar jadvali bilan mos; xatosi kattalar chiqarilgan | 2.3-§ |
-| Pasport chuqurligi bilan solishtirish | 182 | pasport chuqurligi va 2019–2024-yillar sathi bor | 3.1-§ |
-| 2019–2024-yillar tozalangan sathi | 168 | tekshiruvdan oʻtgan oʻlchovlar, koordinata bor | 3.3–3.4-§ |
-| Yozgi (iyul–avgust) sath | 167 | 2019–2024-yillarda iyul–avgust oʻlchovi bor | 3.3–3.5-§ |
-| Quduqlar boʻyicha oʻzgarish | 122 | kamida 8 yil yaroqli maʼlumot | 3.2-§ |
-| Sath oʻzgarishi va tarmoq | 112 | 122 tadan koordinatasi va 2019–2024-yillar sathi borlari | 3.4-§ |
-| Doimiy kuzatilgan quduqlar (barqaror panel) | 84 | barcha 13 yilda yaroqli oʻlchov, hech qachon oʻzgarmas qiymat bermagan | 3.2-§ |
+| Pasport chuqurligi bilan solishtirish | 162 | pasport chuqurligi va 2019–2025-yillar sathi bor | 3.1-§ |
+| 2019–2025-yillar tozalangan sathi | 162 | tekshiruvdan oʻtgan oʻlchovlar, koordinata bor | 3.3–3.4-§ |
+| Yozgi (iyul–avgust) sath | 161 | 2019–2025-yillarda iyul–avgust oʻlchovi bor | 3.3–3.5-§ |
+| Quduqlar boʻyicha oʻzgarish | 163 | kamida 8 yil yaroqli maʼlumot | 3.2-§ |
+| Sath oʻzgarishi va tarmoq | 149 | 163 tadan koordinatasi va 2019–2025-yillar sathi borlari | 3.4-§ |
+| Doimiy kuzatilgan quduqlar (barqaror panel) | 79 | barcha 14 yilda yaroqli oʻlchov, hech qachon oʻzgarmas qiymat bermagan | 3.2-§ |
 | Minerallashuv, 2004–2010 | 122 | ishonchli davrda oʻlchov bor | 3.5-§ |
-| Shoʻrlanish xavfi | 113 | minerallashuv va yozgi sath bor | 3.5-§, 4.5-§ |
-| Taʼmir taʼsiri (taʼsir / nazorat) | 36 / 49 | kollektordan 300 m gacha / 600 m dan uzoq | 4.3-§ |
+| Shoʻrlanish xavfi | 111 | minerallashuv va yozgi sath bor | 3.5-§, 4.5-§ |
+| Taʼmir taʼsiri (taʼsir / nazorat) | 36 / 45 | kollektordan 300 m gacha / 600 m dan uzoq | 4.3-§ |
 
 ## 20-ilova
 
@@ -2095,28 +2096,28 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 **Monitoring maʼlumotlari ishonchliligining massivlar boʻyicha koʻrsatkichlari**
 :::
 
-| Massiv | Quduqlar | Oʻlchovlar | Yaroqli oʻlchovlar, % | Yaroqli oʻlchovlar ichida kesilganlar, % | Oʻrtacha sath, 2019–2024, m |
+| Massiv | Quduqlar | Oʻlchovlar | Yaroqli oʻlchovlar, % | Yaroqli oʻlchovlar ichida kesilganlar, % | Oʻrtacha sath, 2019–2025, m |
 | --- | --- | --- | --- | --- | --- |
-| Mashʼal | 27 | 11 075 | 97,9 | 2,9 | 1,91 |
-| Istiqlol | 25 | 9 539 | 97,2 | 5,8 | 2,08 |
-| Paxtakor | 19 | 7 806 | 93,9 | 5,6 | 2,39 |
-| Z.M.Bobur | 26 | 10 384 | 92,4 | 5,8 | 2,08 |
-| M.Toʻjiboyev | 28 | 10 154 | 87,8 | 10,5 | 2,36 |
-| U.Qoraboyev | 22 | 8 545 | 84,1 | 13,3 | 2,94 |
-| T.Mirzayev | 18 | 7 414 | 60,0 | 20,8 | 3,16 |
-| Y.Oxunboboyev | 7 | 2 844 | 50,3 | 29,2 | 3,36 |
+| Istiqlol | 25 | 10 439 | 96,8 | 6,5 | 2,12 |
+| Mashʼal | 27 | 12 047 | 96,3 | 2,1 | 1,90 |
+| Paxtakor | 19 | 8 490 | 92,3 | 5,9 | 2,41 |
+| Z.M.Bobur | 26 | 11 320 | 89,5 | 6,0 | 2,13 |
+| M.Toʻjiboyev | 28 | 11 162 | 83,8 | 10,4 | 2,37 |
+| U.Qoraboyev | 22 | 9 337 | 78,9 | 10,6 | 2,85 |
+| T.Mirzayev | 18 | 8 062 | 55,0 | 17,4 | 2,60 |
+| Y.Oxunboboyev | 7 | 3 096 | 52,0 | 34,8 | 3,50 |
 
 ## 21-ilova
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Doimiy kuzatilgan 84 ta quduq boʻyicha sizot suvining oʻrtacha sathi, m**
+**Doimiy kuzatilgan 79 ta quduq boʻyicha sizot suvining oʻrtacha sathi, m**
 :::
 
-| Yil | 2009 | 2011 | 2012 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Yillik oʻrtacha | 1,60 | 1,53 | 1,69 | 1,60 | 1,62 | 1,73 | 1,85 | 1,82 | 1,95 | 2,03 | 1,88 | 1,93 | 1,99 |
-| Iyul–avgust | 1,44 | 1,32 | 1,47 | 1,37 | 1,38 | 1,55 | 1,69 | 1,60 | 1,67 | 1,92 | 1,69 | 1,71 | 1,80 |
+| Yil | 2009 | 2011 | 2012 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Yillik oʻrtacha | 1,57 | 1,51 | 1,66 | 1,57 | 1,60 | 1,70 | 1,83 | 1,80 | 1,94 | 2,01 | 1,87 | 1,94 | 2,00 | 2,05 |
+| Iyul–avgust | 1,41 | 1,30 | 1,45 | 1,35 | 1,36 | 1,51 | 1,67 | 1,58 | 1,67 | 1,90 | 1,67 | 1,71 | 1,81 | 1,87 |
 
 ## 22-ilova
 
@@ -2127,32 +2128,32 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 | Massiv | Quduqlar soni | Sen qiyaligi medianasi, m/yil | Chuqurlashayotgan quduqlar ulushi, % | Ahamiyatli chuqurlashish (p < 0,05), quduq |
 | --- | --- | --- | --- | --- |
-| Istiqlol | 19 | +0,014 | 74 | 7 |
-| M.Toʻjiboyev | 13 | +0,041 | 77 | 6 |
-| Mashʼal | 21 | +0,034 | 86 | 13 |
-| Paxtakor | 14 | +0,022 | 79 | 7 |
-| T.Mirzayev | 7 | +0,037 | 86 | 5 |
-| U.Qoraboyev | 13 | +0,034 | 92 | 9 |
-| Y.Oxunboboyev | 2 | +0,068 | 100 | 1 |
-| Z.M.Bobur | 23 | −0,019 | 22 | 1 |
-| Jami | 122 | +0,023 | 70 | 54 |
+| Istiqlol | 24 | +0,014 | 67 | 9 |
+| M.Toʻjiboyev | 23 | +0,066 | 91 | 13 |
+| Mashʼal | 26 | +0,029 | 81 | 12 |
+| Paxtakor | 18 | +0,021 | 78 | 8 |
+| T.Mirzayev | 9 | +0,042 | 89 | 5 |
+| U.Qoraboyev | 19 | +0,026 | 74 | 6 |
+| Y.Oxunboboyev | 5 | +0,154 | 100 | 3 |
+| Z.M.Bobur | 25 | −0,013 | 36 | 1 |
+| Jami | 163 | +0,025 | 72 | 60 |
 
 ## 23-ilova
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Sizot suvi sathining massivlar boʻyicha mavsumiy koʻrsatkichlari (doimiy kuzatilgan quduqlar, 2009–2024-yillar oʻrtachasi)**
+**Sizot suvi sathining massivlar boʻyicha mavsumiy koʻrsatkichlari (doimiy kuzatilgan quduqlar, 2009–2025-yillar oʻrtachasi)**
 :::
 
 | Massiv | Eng sayoz sath, m | Eng sayoz davr | Eng chuqur sath, m | Eng chuqur davr | Amplituda, m |
 | --- | --- | --- | --- | --- | --- |
-| Istiqlol | 1,72 | iyul, 3-dekada | 2,29 | fevral, 2-dekada | 0,57 |
-| M.Toʻjiboyev | 1,55 | iyul, 3-dekada | 1,98 | fevral, 1-dekada | 0,43 |
-| Mashʼal | 1,48 | may, 2-dekada | 1,84 | yanvar, 3-dekada | 0,36 |
-| Paxtakor | 1,82 | iyun, 2-dekada | 2,47 | yanvar, 3-dekada | 0,65 |
-| T.Mirzayev | 1,53 | may, 1-dekada | 1,86 | dekabr, 3-dekada | 0,32 |
-| U.Qoraboyev | 1,45 | iyul, 3-dekada | 2,29 | fevral, 2-dekada | 0,85 |
-| Z.M.Bobur | 1,46 | may, 2-dekada | 1,97 | yanvar, 3-dekada | 0,51 |
+| Istiqlol | 1,73 | iyul, 3-dekada | 2,30 | yanvar, 3-dekada | 0,57 |
+| M.Toʻjiboyev | 1,56 | iyul, 3-dekada | 1,98 | fevral, 1-dekada | 0,42 |
+| Mashʼal | 1,43 | may, 2-dekada | 1,78 | fevral, 2-dekada | 0,35 |
+| Paxtakor | 1,81 | iyun, 2-dekada | 2,49 | yanvar, 3-dekada | 0,68 |
+| T.Mirzayev | 1,58 | avgust, 2-dekada | 1,95 | fevral, 1-dekada | 0,37 |
+| U.Qoraboyev | 1,49 | iyul, 3-dekada | 2,29 | fevral, 2-dekada | 0,80 |
+| Z.M.Bobur | 1,48 | iyul, 3-dekada | 1,97 | fevral, 2-dekada | 0,49 |
 
 ## 24-ilova
 
@@ -2172,14 +2173,14 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 | Koʻrsatkich | Quduqlar soni | Oʻrtacha, m | Mediana, m | Standart ogʻish, m | Asimmetriya | Asimmetriya (logarifm) | 1,5 m dan sayoz quduqlar soni | 2,0 m dan sayoz quduqlar ulushi, % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Oʻrtacha yillik sath, 2019–2024 | 168 | 2,39 | 2,25 | 0,99 | +1,31 | +0,36 | 28 | 40 |
-| Iyul–avgust sathi, 2019–2024 | 167 | 2,14 | 1,93 | 0,92 | +1,59 | +0,46 | 39 | 55 |
+| Oʻrtacha yillik sath, 2019–2025 | 162 | 2,35 | 2,25 | 0,89 | +1,31 | +0,36 | 24 | 41 |
+| Iyul–avgust sathi, 2019–2025 | 161 | 2,10 | 1,97 | 0,82 | +1,47 | +0,36 | 39 | 54 |
 
 ## 26-ilova
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Sizot suvi sathining (2019–2024-yillar oʻrtachasi) variogrammalari: a — oʻlchovlar boʻyicha variogramma va nazariy egri chiziqlar; b — toʻrt yoʻnalish boʻyicha variogrammalar**
+**Sizot suvi sathining (2019–2025-yillar oʻrtachasi) variogrammalari: a — oʻlchovlar boʻyicha variogramma va nazariy egri chiziqlar; b — toʻrt yoʻnalish boʻyicha variogrammalar**
 :::
 
 ![](figures/ch3_variogram.png){width=15.5cm}
@@ -2188,15 +2189,15 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Variogramma egri chiziqlarini solishtirish va xarita aniqligini tekshirish natijalari (oʻrtacha yillik sath, n = 168)**
+**Variogramma egri chiziqlarini solishtirish va xarita aniqligini tekshirish natijalari (oʻrtacha yillik sath, n = 162)**
 :::
 
 | Egri chiziq | Nagget, m² | Nagget / umumiy tarqoqlik | Taʼsir radiusi, km | Oʻrtacha xato (ME), m | Oʻrtacha kvadratik xato (RMSE), m | Standartlashtirilgan xato (RMSSE) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sferik | 0,512 | 0,53 | > 30 | −0,001 | 0,843 | 1,06 |
-| Eksponensial | 0,496 | 0,51 | > 30 | +0,002 | 0,819 | 0,93 |
-| Gauss | 0,601 | 0,62 | 7,5 | −0,001 | 0,860 | 1,04 |
-| Eksponensial (avtomatik moslashtirish) | 0,267 | 0,28 | > 19 | +0,005 | 0,813 | 1,19 |
+| Sferik | 0,430 | 0,54 | > 30 | −0,003 | 0,791 | 1,09 |
+| Eksponensial | 0,418 | 0,52 | > 30 | −0,002 | 0,778 | 0,98 |
+| Gauss | 0,498 | 0,62 | 7,8 | −0,002 | 0,808 | 1,07 |
+| Eksponensial (avtomatik moslashtirish) | 0,029 | 0,04 | ≈ 18 | +0,005 | 0,793 | 1,85 |
 
 ## 28-ilova
 
@@ -2207,11 +2208,11 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 | Usul | Oʻrtacha yillik sath: RMSE, m | RMSSE | Iyul–avgust sathi: RMSE, m | RMSSE |
 | --- | --- | --- | --- | --- |
-| Barcha quduqlar oʻrtachasi | 0,991 | — | 0,927 | — |
-| Eng yaqin quduq qiymati | 1,052 | — | 0,948 | — |
-| Oddiy kriging | 0,819 | 0,93 | 0,765 | 0,93 |
-| Universal kriging (chiziqli trend) | 0,828 | 0,96 | 0,782 | 0,97 |
-| Regressiya-kriging (tarmoq koʻrsatkichlari) | 0,817 | 0,95 | 0,780 | 0,97 |
+| Barcha quduqlar oʻrtachasi | 0,899 | — | 0,824 | — |
+| Eng yaqin quduq qiymati | 1,004 | — | 0,923 | — |
+| Oddiy kriging | 0,778 | 0,98 | 0,727 | 1,00 |
+| Universal kriging (chiziqli trend) | 0,787 | 1,01 | 0,735 | 1,02 |
+| Regressiya-kriging (tarmoq koʻrsatkichlari) | 0,768 | 0,99 | 0,718 | 1,00 |
 
 ## 29-ilova
 
@@ -2222,27 +2223,27 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 | Massiv | Xarita bilan qoplangan maydon, % | Baholangan oʻrtacha sath, m | Sathi 2,0 m dan sayoz maydon, % | Sayoz sath ehtimoli 0,3 dan katta maydon, % | Quduqlar: jami / 1,5 m dan sayoz | Standart xato, m |
 | --- | --- | --- | --- | --- | --- | --- |
-| Istiqlol | 74 | 1,96 | 61 | 55 | 25 / 10 | 0,82 |
-| M.Toʻjiboyev | 81 | 2,43 | 20 | 17 | 27 / 4 | 0,81 |
-| Mashʼal | 86 | 1,84 | 80 | 71 | 27 / 9 | 0,82 |
-| Paxtakor | 100 | 2,03 | 44 | 21 | 19 / 1 | 0,78 |
-| T.Mirzayev | 81 | 2,66 | 30 | 28 | 14 / 1 | 0,84 |
-| U.Qoraboyev | 96 | 2,43 | 45 | 19 | 22 / 2 | 0,80 |
-| Y.Oxunboboyev | 57 | 3,15 | 0 | 0 | 7 / 0 | 0,85 |
-| Z.M.Bobur | 85 | 2,00 | 61 | 58 | 26 / 12 | 0,82 |
-| Jami | 82 | — | 49 | 40 | 167 / 39 | — |
+| Istiqlol | 74 | 2,00 | 56 | 44 | 25 / 10 | 0,73 |
+| M.Toʻjiboyev | 71 | 2,34 | 22 | 16 | 25 / 4 | 0,72 |
+| Mashʼal | 86 | 1,84 | 81 | 66 | 27 / 9 | 0,73 |
+| Paxtakor | 100 | 2,02 | 43 | 13 | 19 / 1 | 0,70 |
+| T.Mirzayev | 79 | 2,38 | 29 | 24 | 11 / 1 | 0,75 |
+| U.Qoraboyev | 95 | 2,44 | 35 | 6 | 21 / 2 | 0,72 |
+| Y.Oxunboboyev | 57 | 3,18 | 0 | 0 | 7 / 0 | 0,76 |
+| Z.M.Bobur | 85 | 2,05 | 58 | 48 | 26 / 12 | 0,73 |
+| Jami | 80 | — | 47 | 34 | 161 / 39 | — |
 
-*Kritik chuqurlik va ehtimollik usuliga sezgirlik.* Ehtimoli 0,3 dan katta maydon, %; shoʻrlanish xavfli quduqlar — yozgi sath chegaradan sayoz va minerallashuv 1 g/l dan yuqori (113 ta quduqdan).
+*Kritik chuqurlik va ehtimollik usuliga sezgirlik.* Ehtimoli 0,3 dan katta maydon, %; shoʻrlanish xavfli quduqlar — yozgi sath chegaradan sayoz va minerallashuv 1 g/l dan yuqori (111 ta quduqdan).
 
 | Koʻrsatkich | 1,5 m | 2,0 m | 2,5 m | 1,5 m, log-kriging | 1,5 m, indikator kriging |
 | --- | --- | --- | --- | --- | --- |
-| Yozda sathi chegaradan sayoz quduqlar, % (soni) | 23 (39) | 55 (92) | 78 (130) | — | — |
-| Kriging bahosi chegaradan sayoz maydon, % | 1,1 | 48,6 | 74,4 | — | — |
-| Ehtimoli 0,3 dan katta maydon: tuman | 40 | 71 | 86 | 36 | 19 |
-| Mashʼal | 71 | 98 | 100 | 60 | 27 |
-| Z.M.Bobur | 58 | 82 | 96 | 59 | 42 |
-| Istiqlol | 55 | 89 | 100 | 55 | 31 |
-| Boshqa massivlar (oraliq) | 0–28 | 0–95 | 29–100 | 0–25 | 0–13 |
+| Yozda sathi chegaradan sayoz quduqlar, % (soni) | 24 (39) | 54 (87) | 80 (129) | — | — |
+| Kriging bahosi chegaradan sayoz maydon, % | 0,4 | 47,4 | 76,6 | — | — |
+| Ehtimoli 0,3 dan katta maydon: tuman | 34 | 71 | 91 | 31 | 18 |
+| Mashʼal | 66 | 98 | 100 | 58 | 24 |
+| Z.M.Bobur | 48 | 77 | 95 | 49 | 39 |
+| Istiqlol | 44 | 83 | 100 | 44 | 29 |
+| Boshqa massivlar (oraliq) | 0–24 | 0–97 | 28–100 | 0–19 | 0–14 |
 | Shoʻrlanish xavfli quduqlar | 29 | 56 | 73 | — | — |
 
 ## 30-ilova
@@ -2267,46 +2268,46 @@ Izoh: \* — kadastrda M.Toʻjiboyev massivi boʻyicha ichki zovurlar alohida ko
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Sizot suvi sathining koʻp omilli regressiya modellari (n = 168)**
+**Sizot suvi sathining koʻp omilli regressiya modellari (n = 162)**
 :::
 
 | Omil | 1-model: koeffitsiyent | p | 2-model: koeffitsiyent | p |
 | --- | --- | --- | --- | --- |
-| Kollektorgacha masofa, lg(m) | +0,73 | < 0,001 |  |  |
-| 1 km radiusdagi kollektor uzunligi, km |  |  | −0,18 | < 0,001 |
-| Kanalgacha masofa, lg(m) | −0,15 | 0,28 | −0,06 | 0,71 |
-| Mutlaq balandlik, m | +0,001 | 0,76 | +0,002 | 0,66 |
-| R² | 0,15 |  | 0,20 |  |
+| Kollektorgacha masofa, lg(m) | +0,78 | < 0,001 |  |  |
+| 1 km radiusdagi kollektor uzunligi, km |  |  | −0,17 | < 0,001 |
+| Kanalgacha masofa, lg(m) | −0,07 | 0,61 | +0,01 | 0,96 |
+| Mutlaq balandlik, m | +0,002 | 0,63 | +0,003 | 0,47 |
+| R² | 0,19 |  | 0,21 |  |
 
-Izoh: standart xatolar HC3 usulida. Qoldiqlar oʻngga qiyshiq (asimmetriya 1,1–1,3; Shapiro–Wilk p < 0,001), 2-modelda xatolar tarqoqligi notekis (Breusch–Pagan p = 0,009); VIF ≤ 1,12. Sath logarifmi boʻyicha modelda qoldiqlar normal taqsimotdan farq qilmaydi (p = 0,22) va kollektorgacha masofa koeffitsiyenti ahamiyatli qoladi (+0,29; 95 % ishonch oraligʻi 0,19–0,40). Kuk masofasi 4/n dan katta 6–10 ta quduq chiqarilganda koeffitsiyentlar 10–18 foizga kamayadi va ahamiyatli qoladi.
+Izoh: standart xatolar HC3 usulida. Qoldiqlar oʻngga qiyshiq (asimmetriya 1,1; Shapiro–Wilk p < 0,001), 2-modelda xatolar tarqoqligi notekis (Breusch–Pagan p = 0,018); VIF ≤ 1,11. Sath logarifmi boʻyicha modelda qoldiqlar normal taqsimotdan farq qilmaydi (p = 0,33) va kollektorgacha masofa koeffitsiyenti ahamiyatli qoladi (+0,30; 95 % ishonch oraligʻi 0,20–0,40). Kuk masofasi 4/n dan katta 7–9 ta quduq chiqarilganda koeffitsiyentlar 24–25 foizga kamayadi va ahamiyatli qoladi.
 
 ## 33-ilova
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Sath va tarmoq koʻrsatkichlari bogʻlanishining massiv omilini hisobga olgan holda bahosi (n = 168)**
+**Sath va tarmoq koʻrsatkichlari bogʻlanishining massiv omilini hisobga olgan holda bahosi (n = 162)**
 :::
 
 | Model | Koeffitsiyent | p | R² |
 | --- | --- | --- | --- |
-| Faqat massiv omili | — | — | 0,20 |
-| Kollektor uzunligi (1 km radiusda), km | −0,185 | < 0,001 | 0,20 |
-| Kollektor uzunligi, massiv ichida solishtirish | −0,169 | < 0,001 | 0,33 |
-| Kollektorgacha masofa, lg(m) | +0,78 | < 0,001 | 0,15 |
-| Kollektorgacha masofa, massiv ichida solishtirish | +0,71 | < 0,001 | 0,29 |
+| Faqat massiv omili | — | — | 0,18 |
+| Kollektor uzunligi (1 km radiusda), km | −0,173 | < 0,001 | 0,20 |
+| Kollektor uzunligi, massiv ichida solishtirish | −0,152 | < 0,001 | 0,31 |
+| Kollektorgacha masofa, lg(m) | +0,81 | < 0,001 | 0,19 |
+| Kollektorgacha masofa, massiv ichida solishtirish | +0,68 | < 0,001 | 0,28 |
 
 *Qoʻshni quduqlar oʻxshashligini hisobga olgan tekshiruv.* Moran I — eng yaqin 8 ta qoʻshni boʻyicha, ahamiyatlilik 999 ta tasodifiy almashtirish bilan; ishonch oraligʻi — 2×2 km kataklar boʻyicha blokli bootstrap (2 000 takror); klasterli p — kataklar boʻyicha klasterlangan standart xato bilan.
 
 | Bogʻlanish | n | Spearman ρ | ρ ning 95 % blokli ishonch oraligʻi | Qoldiqlarda Moran I (p) | Massiv omili bilan qoldiqlarda Moran I (p) | Qiyalik p: oddiy / klasterli |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sath — kollektorgacha masofa | 168 | +0,40 | +0,26 … +0,52 | 0,15 (0,002) | 0,10 (0,003) | < 0,001 / < 0,001 |
-| Sath — tarmoq zichligi | 168 | −0,47 | −0,58 … −0,33 | 0,15 (0,001) | 0,08 (0,017) | < 0,001 / < 0,001 |
-| Yozgi sath — kollektorgacha masofa | 167 | +0,37 | +0,23 … +0,49 | 0,14 (0,001) | 0,11 (0,005) | < 0,001 / < 0,001 |
-| Yozgi sath — tarmoq zichligi | 167 | −0,45 | −0,56 … −0,31 | 0,13 (0,003) | 0,08 (0,007) | < 0,001 / < 0,001 |
-| Sath oʻzgarishi — kollektorgacha masofa | 112 | +0,25 | +0,01 … +0,45 | 0,16 (0,002) | −0,01 (0,53) | 0,002 / 0,006 |
-| Sath oʻzgarishi — tarmoq zichligi | 112 | −0,34 | −0,51 … −0,13 | 0,14 (0,002) | −0,04 (0,74) | < 0,001 / < 0,001 |
+| Sath — kollektorgacha masofa | 162 | +0,42 | +0,28 … +0,54 | 0,08 (0,018) | +0,03 (0,104) | < 0,001 / < 0,001 |
+| Sath — tarmoq zichligi | 162 | −0,47 | −0,59 … −0,32 | 0,12 (0,005) | +0,03 (0,130) | < 0,001 / < 0,001 |
+| Yozgi sath — kollektorgacha masofa | 161 | +0,39 | +0,26 … +0,51 | 0,06 (0,050) | +0,03 (0,123) | < 0,001 / < 0,001 |
+| Yozgi sath — tarmoq zichligi | 161 | −0,45 | −0,56 … −0,33 | 0,08 (0,014) | +0,02 (0,164) | < 0,001 / < 0,001 |
+| Sath oʻzgarishi — kollektorgacha masofa | 149 | +0,29 | +0,08 … +0,47 | 0,16 (0,002) | +0,01 (0,240) | < 0,001 / 0,002 |
+| Sath oʻzgarishi — tarmoq zichligi | 149 | −0,45 | −0,58 … −0,27 | 0,12 (0,002) | −0,00 (0,525) | < 0,001 / < 0,001 |
 
-Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tuzatishidan keyin (q < 0,05) U.Qoraboyev (q = 0,021) va M.Toʻjiboyev (q = 0,025) massivlaridagi bogʻlanish ahamiyatli qoladi; Istiqlol va Z.M.Bobur massivlarida q = 0,083.
+Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tuzatishidan keyin (q < 0,05) U.Qoraboyev va M.Toʻjiboyev (q = 0,011) massivlaridagi bogʻlanish ahamiyatli qoladi; Z.M.Bobur va Istiqlol massivlarida q = 0,090–0,092.
 
 ## 34-ilova
 
@@ -2317,12 +2318,12 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 
 | Guruh | Quduqlar soni | Kollektorlar soni | Yillik oʻrtacha sath, m | Iyul–avgust sathi, m |
 | --- | --- | --- | --- | --- |
-| Kollektor yoshi 55 yildan kam | 12 | 8 | 2,05 | 1,86 |
-| Kollektor yoshi 55–65 yil | 16 | 7 | 1,94 | 1,80 |
-| Kollektor yoshi 65 yildan ortiq | 59 | 26 | 2,31 | 2,10 |
-| Drenaj moduli past (0,04–0,69 l/(s·ga)) | 30 | — | 1,94 | 1,69 |
-| Drenaj moduli oʻrta (0,71–1,43 l/(s·ga)) | 28 | — | 2,42 | 2,26 |
-| Drenaj moduli yuqori (1,48–10,2 l/(s·ga)) | 29 | — | 2,26 | 2,10 |
+| Kollektor yoshi 55 yildan kam | 12 | 8 | 2,06 | 1,84 |
+| Kollektor yoshi 55–65 yil | 16 | 7 | 1,95 | 1,81 |
+| Kollektor yoshi 65 yildan ortiq | 57 | 26 | 2,22 | 2,00 |
+| Drenaj moduli past (0,04–0,69 l/(s·ga)) | 30 | — | 1,95 | 1,70 |
+| Drenaj moduli oʻrta (0,71–1,48 l/(s·ga)) | 31 | — | 2,35 | 2,16 |
+| Drenaj moduli yuqori (1,54–10,2 l/(s·ga)) | 24 | — | 2,13 | 1,96 |
 
 ## 35-ilova
 
@@ -2368,58 +2369,58 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 
 | Massiv | Quduqlar soni | Minerallashuv medianasi, g/l | 3 g/l dan yuqori quduqlar, % | Aprel, g/l | Iyul, g/l | Oktabr, g/l | Xavfli quduqlar (yozgi sath < 2,0 m, minerallashuv ≥ 1 g/l) | Shundan yozgi sath < 1,5 m |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Mashʼal | 21 | 2,47 | 10 | 2,36 | 2,15 | 2,45 | 17 | 8 |
+| Mashʼal | 21 | 2,47 | 10 | 2,36 | 2,15 | 2,45 | 18 | 8 |
 | Z.M.Bobur | 23 | 1,41 | 9 | 1,51 | 1,45 | 1,48 | 17 | 10 |
 | Paxtakor | 15 | 1,40 | 0 | 1,24 | 1,33 | 1,42 | 4 | 1 |
-| Istiqlol | 19 | 1,22 | 0 | 1,15 | 1,22 | 1,25 | 12 | 8 |
-| M.Toʻjiboyev | 14 | 1,03 | 0 | 1,10 | 1,07 | 1,00 | 4 | 2 |
+| Istiqlol | 19 | 1,22 | 0 | 1,15 | 1,22 | 1,25 | 11 | 8 |
+| M.Toʻjiboyev | 13 | 1,03 | 0 | 1,10 | 1,07 | 1,00 | 4 | 2 |
 | U.Qoraboyev | 12 | 0,84 | 0 | 0,84 | 0,90 | 0,86 | 1 | 0 |
-| T.Mirzayev | 9 | 0,80 | 0 | 1,02 | 0,74 | 0,80 | 1 | 0 |
-| Jami | 113 | — | — | 1,27 | 1,25 | 1,32 | 56 | 29 |
+| T.Mirzayev | 8 | 0,80 | 0 | 1,02 | 0,74 | 0,80 | 1 | 0 |
+| Jami | 111 | — | — | 1,27 | 1,25 | 1,32 | 56 | 29 |
 
-Izoh: minerallashuv — 2004–2010-yillar, yozgi sath — 2019–2024-yillar (iyul–avgust) boʻyicha.
+Izoh: minerallashuv — 2004–2010-yillar, yozgi sath — 2019–2025-yillar (iyul–avgust) boʻyicha.
 
 ## 38-ilova
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Quduqlarning yozgi sath va minerallashuv boʻyicha taqsimoti (quduqlar soni, n = 113)**
+**Quduqlarning yozgi sath va minerallashuv boʻyicha taqsimoti (quduqlar soni, n = 111)**
 :::
 
 | Yozgi sath, m | 1 g/l dan kam | 1–3 g/l | 3 g/l va ortiq | Jami |
 | --- | --- | --- | --- | --- |
 | 1,5 dan sayoz | 6 | 28 | 1 | 35 |
-| 1,5–2,0 | 12 | 24 | 3 | 39 |
-| 2,0–3,0 | 8 | 22 | 0 | 30 |
-| 3,0 va chuqur | 1 | 8 | 0 | 9 |
-| Jami | 27 | 82 | 4 | 113 |
+| 1,5–2,0 | 10 | 24 | 3 | 37 |
+| 2,0–3,0 | 9 | 22 | 0 | 31 |
+| 3,0 va chuqur | 0 | 8 | 0 | 8 |
+| Jami | 25 | 82 | 4 | 111 |
 
 ## 39-ilova
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**Andijon viloyati tumanlarida monitoring maʼlumotlarining ishonchlilik koʻrsatkichlari, 2009–2023-yillar**
+**Andijon viloyati tumanlarida monitoring maʼlumotlarining ishonchlilik koʻrsatkichlari, 2009–2023 va 2025-yillar**
 :::
 
 | Tuman | Quduqlar soni | Mustaqil maʼlumoti yoʻq yillar | Oʻzgarmas qatorlar, quduq-yillarning %i | Yaroqli oʻlchovlar, % | Yaxlit qiymatlar, % |
 | --- | --- | --- | --- | --- | --- |
-| Oltinkoʻl | 130 | 2 | 0,0 | 100,0 | 18,1 |
-| Boʻston | 148 | 1 | 0,2 | 99,8 | 11,9 |
-| Ulugʻnor | 186 | 2 | 2,5 | 97,3 | 19,9 |
-| Shahrixon | 165 | 2 | 2,7 | 97,5 | 17,1 |
-| Baliqchi | 211 | 2 | 3,8 | 96,4 | 19,4 |
-| Buloqboshi | 154 | 2 | 4,3 | 96,5 | 21,0 |
-| Xoʻjaobod | 60 | 2 | 9,6 | 90,8 | 36,1 |
-| Izboskan | 150 | 2 | 11,5 | 89,5 | 26,6 |
-| Marhamat | 188 | 3 | 12,5 | 88,2 | 29,1 |
-| Andijon | 119 | 2 | 19,0 | 82,1 | 28,7 |
-| Jalaquduq | 134 | 3 | 22,7 | 79,1 | 25,9 |
-| Qoʻrgʻontepa | 108 | 2 | 26,3 | 74,4 | 42,7 |
-| Paxtaobod | 88 | 2 | 28,0 | 71,9 | 19,2 |
-| Asaka | 131 | 2 | 29,7 | 70,6 | 33,1 |
-| Mediana | — | 2 | 10,6 | 90,2 | — |
+| Oltinkoʻl | 130 | 2 | 0,0 | 100,0 | 18,3 |
+| Boʻston | 148 | 1 | 0,8 | 99,2 | 11,8 |
+| Shahrixon | 165 | 2 | 3,2 | 97,1 | 16,4 |
+| Ulugʻnor | 186 | 2 | 3,1 | 96,7 | 19,0 |
+| Baliqchi | 211 | 2 | 4,3 | 95,9 | 19,8 |
+| Buloqboshi | 154 | 2 | 6,8 | 94,1 | 20,3 |
+| Xoʻjaobod | 60 | 2 | 10,3 | 89,9 | 36,1 |
+| Izboskan | 151 | 2 | 15,0 | 86,1 | 24,4 |
+| Marhamat | 188 | 3 | 15,1 | 85,2 | 26,6 |
+| Andijon | 119 | 2 | 22,9 | 78,0 | 25,8 |
+| Jalaquduq | 134 | 3 | 25,7 | 75,7 | 24,3 |
+| Qoʻrgʻontepa | 108 | 2 | 31,0 | 69,6 | 39,6 |
+| Asaka | 131 | 2 | 32,1 | 68,4 | 31,4 |
+| Paxtaobod | 88 | 2 | 37,5 | 62,7 | 19,7 |
+| Mediana | — | 2 | 12,6 | 88,0 | — |
 
-Izoh: Boʻston va Paxtaobod tumanlari boʻyicha 14 yillik, Buloqboshi tumani boʻyicha 13 yillik jadvallar mavjud.
+Izoh: 2024-yil boʻyicha viloyat jadvali mavjud emas; Boʻston va Paxtaobod tumanlari boʻyicha 15 yillik, Buloqboshi tumani boʻyicha 14 yillik jadvallar mavjud. Oʻzgarmas qator — 6 tadan ortiq oʻlchovi boʻlgan va kamida 30/36 qismi bir xil quduq-yil (2.4-§).
 
 ## 40-ilova
 
@@ -2430,20 +2431,20 @@ Izoh: Boʻston va Paxtaobod tumanlari boʻyicha 14 yillik, Buloqboshi tumani bo�
 
 | Tuman | Doimiy kuzatilgan quduqlar | Sen qiyaligi, sm/yil | p | Iyul–avgust sathi medianasi, m | Yozda 1,5 m dan sayoz quduqlar, % | Yozda 2,0 m dan sayoz quduqlar, % | Yil ichidagi tebranish, m |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Oltinkoʻl | 128 | +1,2 | 0,10 | 1,68 | 11,5 | 93,8 | 0,11 |
-| Boʻston | 141 | +0,8 | 0,08 | 1,57 | 28,4 | 98,6 | 0,21 |
-| Ulugʻnor | 54 | +0,7 | 0,024 | 1,82 | 5,6 | 87,0 | 0,07 |
-| Shahrixon | 111 | +1,8 | 0,001 | 1,80 | 7,3 | 72,7 | 0,43 |
-| Baliqchi | 100 | +3,5 | < 0,001 | 1,73 | 13,0 | 79,7 | 0,18 |
-| Buloqboshi | 34 | +3,5 | 0,003 | 2,05 | 15,6 | 46,9 | 0,24 |
-| Xoʻjaobod | 25 | +4,5 | 0,009 | 2,10 | 11,1 | 42,6 | 0,60 |
-| Izboskan | 41 | +2,7 | 0,006 | 2,06 | 12,4 | 46,9 | 0,35 |
-| Marhamat | 87 | +3,3 | 0,001 | 1,92 | 22,9 | 54,7 | 0,48 |
-| Andijon | 39 | +3,3 | 0,012 | 1,86 | 15,5 | 62,9 | 0,10 |
-| Jalaquduq | 57 | +5,6 | < 0,001 | 2,06 | 9,6 | 48,2 | 0,37 |
-| Qoʻrgʻontepa | 24 | +3,2 | 0,012 | 2,14 | 13,3 | 40,0 | 0,21 |
-| Paxtaobod | 32 | +10,3 | < 0,001 | 2,65 | 4,5 | 18,2 | 0,44 |
-| Asaka | 31 | +6,4 | < 0,001 | 2,65 | 0,0 | 15,8 | 0,33 |
+| Oltinkoʻl | 128 | +1,1 | 0,06 | 1,68 | 10,8 | 94,6 | 0,10 |
+| Boʻston | 130 | +0,9 | 0,021 | 1,60 | 25,7 | 98,6 | 0,21 |
+| Shahrixon | 109 | +2,0 | < 0,001 | 1,85 | 6,1 | 69,7 | 0,42 |
+| Ulugʻnor | 52 | +0,8 | 0,012 | 1,83 | 5,6 | 85,2 | 0,07 |
+| Baliqchi | 97 | +3,3 | < 0,001 | 1,75 | 10,1 | 80,2 | 0,17 |
+| Buloqboshi | 32 | +2,5 | 0,005 | 2,03 | 14,1 | 46,9 | 0,25 |
+| Xoʻjaobod | 25 | +4,4 | 0,004 | 2,12 | 10,5 | 43,9 | 0,57 |
+| Izboskan | 35 | +2,3 | 0,003 | 2,02 | 9,7 | 48,3 | 0,33 |
+| Marhamat | 82 | +3,5 | < 0,001 | 1,92 | 24,7 | 54,6 | 0,48 |
+| Andijon | 33 | +2,9 | 0,016 | 1,83 | 12,5 | 63,5 | 0,11 |
+| Jalaquduq | 45 | +5,0 | < 0,001 | 2,02 | 11,3 | 49,6 | 0,35 |
+| Qoʻrgʻontepa | 17 | +3,8 | 0,002 | 2,17 | 9,9 | 40,7 | 0,22 |
+| Asaka | 27 | +6,3 | < 0,001 | 2,54 | 0,9 | 21,4 | 0,36 |
+| Paxtaobod | 25 | +8,3 | < 0,001 | 2,63 | 3,5 | 20,9 | 0,48 |
 
 ## 41-ilova
 
@@ -2601,13 +2602,13 @@ Izoh: qayta hisoblash isteʼmol narxlari indeksi boʻyicha (4.4-§); taʼmir yil
 
 | Massiv | Sugʻoriladigan maydon, ga | Taʼmirlangan kollektorlar\* | Xarajat, mln soʻm (2026-yil narxlarida) | Xarajat, ming soʻm/ga (2026-yil narxlarida) | Yozgi sayoz sath ehtimoli 0,3 dan katta maydon, % (3.3-§) | Shoʻrlanish xavfli quduqlar (3.5-§) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Istiqlol | 2 146 | 6 | 7 828 | 3 648 | 55 | 12 |
-| U.Qoraboyev | 2 420 | 9 | 6 570 | 2 715 | 19 | 1 |
-| Mashʼal | 3 790 | 13 | 9 187 | 2 424 | 71 | 17 |
-| Z.M.Bobur | 3 610 | 6 | 6 472 | 1 793 | 58 | 17 |
-| T.Mirzayev | 3 371 | 5 | 5 525 | 1 639 | 28 | 1 |
-| Paxtakor | 1 601 | 5 | 2 338 | 1 461 | 21 | 4 |
-| M.Toʻjiboyev | 2 532 | 3 | 662 | 261 | 17 | 4 |
+| Istiqlol | 2 146 | 6 | 7 828 | 3 648 | 44 | 11 |
+| U.Qoraboyev | 2 420 | 9 | 6 570 | 2 715 | 6 | 1 |
+| Mashʼal | 3 790 | 13 | 9 187 | 2 424 | 66 | 18 |
+| Z.M.Bobur | 3 610 | 6 | 6 472 | 1 793 | 48 | 17 |
+| T.Mirzayev | 3 371 | 5 | 5 525 | 1 639 | 25 | 1 |
+| Paxtakor | 1 601 | 5 | 2 338 | 1 461 | 13 | 4 |
+| M.Toʻjiboyev | 2 532 | 3 | 662 | 261 | 16 | 4 |
 | Y.Oxunboboyev | 1 191 | 0 | 0 | 0 | 0 | — |
 | Jami | 20 661 | 36 | 38 582 | 1 867 | — | 56 |
 
@@ -2623,21 +2624,21 @@ Izoh: \* — bir kollektor bir necha massivdan oʻtishi mumkin, shuning uchun ma
 | № | Tavsiya | Asos |
 | --- | --- | --- |
 |  | **Maʼlumotlar sifati** |  |
-| T-1 | Monitoring jadvallarini qabul qilishda dissertatsiyada ishlab chiqilgan tekshiruv tartibini majburiy qoʻllash: yil ichidagi oʻzgarmaslik, birlik xatosi, tarmoq tarkibi va kesilgan qiymatlar | Oʻlchovlarning 12,1 foizi yaroqsiz, yaroqlilarining 8,2 foizi kesilgan (3.1-§); viloyatning 14 ta tumanida nuqsonlar 0–29 foiz (3.6-§) |
-| T-2 | Quduq qurigan yoki oʻlchov oʻtkazilmagan hollarda qiymat oʻrniga maxsus belgi qoʻyish (masalan, «quruq, quduq chuqurligi 3,0 m») | 270 ta quduq-yilda yil boʻyi bitta qiymat; oʻzgarmas qatorlarning yarmidan koʻpi quduq chuqurligiga teng (3.1-§) |
-| T-3 | Kuzatuv tarmogʻidagi har bir oʻzgarishni (yangi quduq, chuqurlashtirish, koʻchirish) sanasi bilan qayd etish | 2018-yildagi oʻzgarish tekshirilmagan maʼlumotda oʻzgarish tezligini 1,4 baravar oshirgan (3.2-§) |
+| T-1 | Monitoring jadvallarini qabul qilishda dissertatsiyada ishlab chiqilgan tekshiruv tartibini majburiy qoʻllash: yil ichidagi oʻzgarmaslik, birlik xatosi, tarmoq tarkibi va kesilgan qiymatlar | Oʻlchovlarning 14,8 foizi yaroqsiz, yaroqlilarining 7,7 foizi kesilgan (3.1-§); viloyatning 14 ta tumanida nuqsonlar 0–38 foiz (3.6-§) |
+| T-2 | Quduq qurigan yoki oʻlchov oʻtkazilmagan hollarda qiymat oʻrniga maxsus belgi qoʻyish (masalan, «quruq, quduq chuqurligi 3,0 m») | 350 ta quduq-yilda yil boʻyi amalda bitta qiymat; oʻzgarmas qatorlarning yarmidan koʻpi quduq chuqurligiga teng (3.1-§) |
+| T-3 | Kuzatuv tarmogʻidagi har bir oʻzgarishni (yangi quduq, chuqurlashtirish, koʻchirish) sanasi bilan qayd etish | 2018-yildagi oʻzgarish tekshirilmagan maʼlumotda oʻzgarish tezligini 1,3 baravar oshirgan (3.2-§) |
 | T-4 | Tuman yoki viloyat boʻyicha oʻrtacha sathni faqat doimiy kuzatilgan quduqlar boʻyicha hisoblash va hisobotlarda yozgi eng sayoz sathni alohida koʻrsatish | Yillik oʻrtacha massivlardagi yozgi xavfli holatni yashiradi (3.2-§) |
 |  | **Kuzatuv tarmogʻi** |  |
-| T-5 | Sath chuqur hududlarda kuzatuv quduqlarini 5–6 m gacha chuqurlashtirish yoki qayta qurish | Ishonchlilik sath chuqurligi bilan bogʻliq: massivlarda 50–98 foiz, tumanlarda ρ = +0,85 (3.1, 3.6-§) |
-| T-6 | Tarmoqni bir tekis zichlashtirish oʻrniga yangi quduqlarni maqsadli joylashtirish: ustuvor massivlarga, taʼmirlanadigan kollektorlar yaqiniga va standart xato eng katta chekka hududlarga | 94 ta quduqdan keyin xarita aniqligi oshmaydi (3.3-§) |
-| T-7 | Meliorativ holatni sath xaritasi bilan emas, sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi bilan baholash | Kriging xaritasi sayoz maydonni oʻn baravardan ortiq kam koʻrsatadi (3.3-§) |
+| T-5 | Sath chuqur hududlarda kuzatuv quduqlarini 5–6 m gacha chuqurlashtirish yoki qayta qurish | Ishonchlilik sath chuqurligi bilan bogʻliq: massivlarda 52–97 foiz, tumanlarda ρ = +0,82 (3.1, 3.6-§) |
+| T-6 | Tarmoqni bir tekis zichlashtirish oʻrniga yangi quduqlarni maqsadli joylashtirish: ustuvor massivlarga, taʼmirlanadigan kollektorlar yaqiniga va standart xato eng katta chekka hududlarga | 90 ta quduqdan keyin xarita aniqligi oshmaydi (3.3-§) |
+| T-7 | Meliorativ holatni sath xaritasi bilan emas, sathning kritik chuqurlikdan sayoz boʻlish ehtimoli xaritasi bilan baholash | Kriging xaritasi sayoz maydonni oʻnlab baravar kam koʻrsatadi (3.3-§) |
 | T-8 | Minerallashuv oʻlchovlarini tiklash: yiliga bir marta, birinchi navbatda shoʻrlanish xavfi ostidagi 56 ta quduqda; dala elektr oʻtkazuvchanlik asboblaridan foydalanish | Ishonchli qator faqat 2004–2010-yillar uchun; mavsumiy farq ahamiyatsiz (3.5-§) |
 | T-9 | Asosiy kollektorlar oxirida suv sarfini muntazam oʻlchash | Kadastrdagi sarflar 0,03–50 l/(s·ga) oraligʻida, ishonchliligi nomaʼlum (4.2-§) |
 |  | **Tizimni boshqarish** |  |
 | T-10 | Kollektor va zovurlar boʻyicha taʼmir va nosozliklar daftarini yuritish: sana, piketlar, ish turi, hajmi, xarajati, oʻzan holati (oʻsimlik, loyqa qatlami) | Kadastrda faqat oxirgi taʼmir yili; ishonchlilik koʻrsatkichlarini hisoblab boʻlmaydi (4.1-§) |
 | T-11 | Taʼmir navbatini kollektor holati va massivning meliorativ xavfi boʻyicha aniqlash | Taʼmir yili yoshga, xarajatlar xavfga bogʻliq emas (4.1, 4.4-§) |
 | T-12 | Qoʻshni kichik kollektorlarni bitta shartnoma doirasida taʼmirlash; yengil tozalash va kapital taʼmirni oʻzan holatiga qarab tanlash | Uchastka uzunligi ikki baravar oshganda narx 25 foiz kamayadi; oʻsimlik va loyqa oʻtkazish qobiliyatini 29–61 foiz kamaytiradi (4.2, 4.4-§) |
-| T-13 | Taʼmir samarasini oʻlchash uchun taʼmir rejasini monitoring bilan muvofiqlashtirish: har bir taʼmirlanadigan kollektor yonida va undan uzoqda juft quduqlar | Taʼsir guruhida atigi 36 ta quduq; aniqlanadigan eng kichik taʼsir 0,29 m (4.3-§) |
+| T-13 | Taʼmir samarasini oʻlchash uchun taʼmir rejasini monitoring bilan muvofiqlashtirish: har bir taʼmirlanadigan kollektor yonida va undan uzoqda juft quduqlar | Taʼsir guruhida atigi 36 ta quduq; aniqlanadigan eng kichik taʼsir 0,28 m (4.3-§) |
 | T-14 | Xoʻjalik ichki zovurlarini inventarizatsiya qilish va taʼmir rejasiga kiritish | 64,7 foizida taʼmir qayd etilmagan (4.1-§) |
 | T-15 | Drenaj yuklamasini kamaytirish uchun sugʻorish samaradorligini oshirish tadbirlarini ustuvor massivlarda qoʻllash | Samaradorlik oshirilganda talab etiladigan drenaj moduli 2,5 baravar kamayadi (4.2-§) |
 
@@ -2670,17 +2671,17 @@ Izoh: jadvalda taʼsirni aniqlash ehtimoli (statistik quvvat) berilgan; Monte Ka
 
 | Kuzatish | Mumkin boʻlgan sabab | Ajratadigan belgi | Mavjud dalil (holat) | Keyingi tekshiruv |
 | --- | --- | --- | --- | --- |
-| Sathning 2016–2018-yillardagi pogʻonali chuqurlashishi (0,30 m) | A. Hududiy suv taʼminoti va sugʻorish rejimining oʻzgarishi | Pogʻona suv olishning kamayishi bilan bir vaqtda va koʻp tumanlarda | 14 ta tumanning 12 tasida chuqurlashish (mos) | 2009–2024-yillar suv olish hajmlari bilan yillik regressiya |
+| Sathning 2016–2018-yillardagi pogʻonali chuqurlashishi (0,33 m) | A. Hududiy suv taʼminoti va sugʻorish rejimining oʻzgarishi | Pogʻona suv olishning kamayishi bilan bir vaqtda va koʻp tumanlarda | 14 ta tumanning 13 tasida chuqurlashish (mos) | 2009–2025-yillar suv olish hajmlari bilan yillik regressiya |
 | | B. Kollektorlar taʼmiri | Kollektor yaqinida kuchliroq chuqurlashish | Uzoqdagi quduqlarda tezroq; taʼmirdan keyin chuqurlashish aniqlanmadi (qarshi, lekin quduqlar kam) | Bosqichma-bosqich taʼmir va juft quduqlar |
 | | C. 2018-yilda oʻlchash tartibining oʻzgarishi | Pogʻona barcha quduqlarda bir yilda, mavsumiy yoʻl shakli oʻzgaradi | Doimiy kuzatilgan quduqlarda ham pogʻona bor (A va C ni ajratmaydi) | Kuzatuvchi jurnallari, nazorat oʻlchovlari |
-| | D. Yogʻin va bugʻlanish anomaliyasi | Pogʻona iqlim anomaliyasi bilan bir vaqtda | Tekshirilmagan: faqat koʻp yillik normalar mavjud | 2009–2024-yillar meteorologik qatorlari |
+| | D. Yogʻin va bugʻlanish anomaliyasi | Pogʻona iqlim anomaliyasi bilan bir vaqtda | Tekshirilmagan: faqat koʻp yillik normalar mavjud | 2009–2025-yillar meteorologik qatorlari |
 | Kollektorga yaqin joyda sath sayozroq | A. Teskari bogʻliqlik: kollektorlar zax joylarga qurilgan | Bogʻlanish qurilishdan oldin ham boʻlgan; massiv ichida saqlanadi | Massiv ichida saqlanadi; relyef kuchsiz (mos) | Qurilishgacha boʻlgan xaritalar va arxiv oʻlchovlari |
 | | B. Loyqa bosgan kollektor sathni koʻtaradi | Taʼmirdan keyin kollektor yaqinida sath chuqurlashadi | Chuqurlashish aniqlanmadi (zaif qarshi dalil) | Taʼmir oldidan va keyin oʻzan holati va sarf oʻlchovi |
-| Z.M.Bobur massivida sathning koʻtarilishi | A. Drenaj quvvatining yetishmasligi | Koʻtarilish sugʻorish mavsumida kuchliroq | Qishda −0,16 m (−0,49 … +0,17), yozda −0,07 m (−0,29 … +0,15): noaniq | Massiv kollektorlarining oxiridagi sarf, oʻzan koʻrigi |
+| Z.M.Bobur massivida 2019–2024-yillarda sathning koʻtarilishi | A. Drenaj quvvatining yetishmasligi | Koʻtarilish sugʻorish mavsumida kuchliroq | Qishda −0,15 m (−0,43 … +0,14), yozda −0,04 m (−0,24 … +0,17): noaniq | Massiv kollektorlarining oxiridagi sarf, oʻzan koʻrigi |
 | | B. Sugʻoriladigan maydon yoki ekin tarkibining oʻzgarishi | Koʻtarilish yer foydalanish oʻzgarishi bilan bir vaqtda | Tekshirilmagan | Masofadan zondlash (oʻsimlik indekslari), kontur jadvallari |
-| | C. Kuzatuv tarmogʻi tarkibining oʻzgarishi | Bir xil quduqlarda koʻtarilish yoʻq | Doimiy kuzatilgan quduqlarda ham koʻtarilish (p = 0,024): qisman istisno qilingan | — |
-| Yil boʻyi oʻzgarmas qatorlar | A. Quruq quduqda shartli qiymat yozilishi | Oʻzgarmas qator quduq tubigacha zaxira kichik boʻlganda | Zaxira 0,5 m dan kam: 44 %, 1,5–2,0 m: 2 %; OR = 0,31 / m (mos) | Quduqlarni chuqurlashtirish va natijani kuzatish |
-| | B. Kuzatuvchining hisobot amaliyoti | Oʻzgarmas qatorlar zaxiradan qatʼi nazar toʻplanadi | Zaxira 2 m dan katta quduqlarda ham 9 % (qisman) | Kuzatuvchilar boʻyicha tahlil |
+| | C. Kuzatuv tarmogʻi tarkibining oʻzgarishi | Bir xil quduqlarda koʻtarilish yoʻq | Doimiy kuzatilgan quduqlarda ham 2019–2024-yillarda koʻtarilish bor; butun davr boʻyicha oʻzgarish ishonchli emas (p = 0,13): qisman istisno qilingan | — |
+| Yil boʻyi oʻzgarmas qatorlar | A. Quruq quduqda shartli qiymat yozilishi | Oʻzgarmas qator quduq tubigacha zaxira kichik boʻlganda | Zaxira 0,5 m dan kam: 49 %, 1,0–1,5 m: 5 %; OR = 0,37 / m (mos) | Quduqlarni chuqurlashtirish va natijani kuzatish |
+| | B. Kuzatuvchining hisobot amaliyoti | Oʻzgarmas qatorlar zaxiradan qatʼi nazar toʻplanadi | Zaxira 2 m dan katta quduqlarda ham 15 % (qisman) | Kuzatuvchilar boʻyicha tahlil |
 
 Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta sabab bir vaqtda taʼsir qilishi mumkin. Tekshiruvlar: 57-skript (results/hypothesis_checks.json).
 
@@ -2709,7 +2710,7 @@ Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta saba
 
 
 ::: {custom-style="Sarlavha-jadval"}
-**2025-yil bahori: kuzatuv maʼlumotlarini 2009–2024-yillarning shu oylari (mart–aprel) bilan solishtirish**
+**2025-yil bahori: ikki rasmiy manba (oylik hisobotlar va yillik jadval) maʼlumotlarini 2009–2024-yillarning shu oylari (mart–aprel) bilan solishtirish**
 :::
 
 | Yil | Quduqlar | Oltita oʻn kunlikda qiymati bir xil quduqlar, % | Yaroqli quduqlar (doimiy kuzatilganlar) | Oʻrtacha sath, m | Mediana, m |
@@ -2727,11 +2728,12 @@ Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta saba
 | 2022 | 188 | 12,8 | 99 | 1,99 | 1,88 |
 | 2023 | 188 | 14,9 | 98 | 2,04 | 1,98 |
 | 2024 | 188 | 13,8 | 97 | 2,09 | 2,00 |
-| 2025 | 188 | 32,4 | 79 | 2,03 | 1,89 |
+| 2025, oylik hisobotlar | 188 | 32,4 | 79 | 2,03 | 1,89 |
+| 2025, yillik jadval | 188 | 20,2 | 91 | 2,08 | 1,96 |
 
-Massivlar boʻyicha bahorgi sath medianasi, m (2023 / 2024 / 2025): Z.M.Bobur 1,30 / 1,62 / 2,00; Istiqlol 1,58 / 1,74 / 1,78; M.Toʻjiboyev 2,05 / 2,09 / 1,84; Mashʼal 1,97 / 1,86 / 1,88; Paxtakor 2,57 / 2,62 / 2,27; T.Mirzayev 1,89 / 1,95 / 1,88; U.Qoraboyev 2,82 / 2,92 / 2,24.
+Massivlar boʻyicha bahorgi sath medianasi, m (2023 / 2024 / 2025 oylik hisobotlar / 2025 yillik jadval): Z.M.Bobur 1,30 / 1,62 / 2,00 / 1,92; Istiqlol 1,58 / 1,74 / 1,78 / 1,57; M.Toʻjiboyev 2,05 / 2,09 / 1,84 / 1,93; Mashʼal 1,97 / 1,86 / 1,88 / 1,84; Paxtakor 2,57 / 2,62 / 2,27 / 2,62; T.Mirzayev 1,89 / 1,95 / 1,88 / 1,79; U.Qoraboyev 2,82 / 2,92 / 2,24 / 2,33.
 
-Izoh: 2010, 2013 va 2017-yillar boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emas. Doimiy kuzatilgan quduqlar — 14 yilning kamida 10 tasida yaroqli oʻlchovi bor 101 ta quduq. Manba: meliorativ ekspeditsiyaning 2025-yil mart va aprel holatidagi jadvallari; hisob: 61-skript (results/spring_2025.json).
+Izoh: 2010, 2013 va 2017-yillar boʻyicha mustaqil kuzatuv maʼlumotlari mavjud emas. Doimiy kuzatilgan quduqlar — 14 yilning kamida 10 tasida yaroqli oʻlchovi bor 101 ta quduq. Manba: meliorativ ekspeditsiyaning 2025-yil mart va aprel holatidagi oylik jadvallari va 2025-yil boʻyicha yillik jadvali; ikki manba quduqlar boʻyicha oʻlchovlarning uchdan birida 0,3 m dan koʻp farq qiladi (3.1-§), tahlilda yillik jadval ishlatildi. Hisob: 61-skript (results/spring_2025.json).
 
 ## 57-ilova
 

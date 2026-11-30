@@ -5,13 +5,13 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/map8_priority.pdf",
-      "size_bytes": 2175523
+      "size_bytes": 2176491
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/map8_priority.png",
-      "size_bytes": 3004693
+      "size_bytes": 3016570
     }
   ],
   "provenance": {
@@ -23,7 +23,7 @@
         "Paxtakor",
         "U.Qoraboyev"
       ],
-      "T5": 31,
+      "T5": 26,
       "T8": 56,
       "T9_10": 19
     },

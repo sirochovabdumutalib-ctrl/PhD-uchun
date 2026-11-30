@@ -5,23 +5,23 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/fig34_trend_map.pdf",
-      "size_bytes": 2140590
+      "size_bytes": 2142990
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/fig34_trend_map.png",
-      "size_bytes": 2848932
+      "size_bytes": 2880468
     }
   ],
   "provenance": {
     "check_vs_text_3.2": {
-      "deep": 86,
-      "n": 122,
-      "no_xy": 10,
-      "shallow": 36,
-      "sig_deep": 54,
-      "sig_shallow": 9
+      "deep": 118,
+      "n": 163,
+      "no_xy": 14,
+      "shallow": 45,
+      "sig_deep": 60,
+      "sig_shallow": 7
     },
     "raw_data": [
       "data/gw_levels_long.csv",

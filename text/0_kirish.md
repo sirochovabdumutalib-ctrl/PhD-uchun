@@ -30,7 +30,7 @@ meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullar
 
 mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash;
 
-monitoring ma’lumotlarini tekshirish tartibini ishlab chiqish, 2009–2024-yillar (2025-yil bahori bilan) kuzatuv ma’lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
+monitoring ma’lumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv ma’lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
 
 tekshirilgan ma’lumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar bo’yicha o’zgarishini massivlar va quduqlar kesimida aniqlash, sayoz sath va sho’rlanish xavfi yuqori hududlarni ajratish;
 
@@ -52,7 +52,7 @@ monitoring tizimini takomillashtirish, ta’mir samarasini o’lchash va mablag�
 
 ko’p yillik monitoring ma’lumotlarining ishonchliligini baholash usuli ishlab chiqilgan: yil ichidagi o’zgarmaslik, o’lchov birligi va kuzatuv tarmog’i tarkibi bo’yicha uchta tekshiruv qoidasi va quduq qurigan holatlarni aniqlash tartibi asoslangan; ma’lumotlardagi nuqsonlar tasodifiy emas, sath chuqurligiga bog’liq ekani Marhamat tumani massivlari va Andijon viloyatining 14 ta tumani misolida ko’rsatilgan;
 
-sizot suvi sathining ko’p yillik o’zgarishini faqat doimiy kuzatilgan quduqlar bo’yicha baholash tartibi asoslangan; tekshiruvsiz hisob o’zgarish tezligini 1,4 baravar oshirib ko’rsatishi va tuman o’rtachasi massivlardagi qarama-qarshi o’zgarishlarni yashirishi aniqlangan;
+sizot suvi sathining ko’p yillik o’zgarishini faqat doimiy kuzatilgan quduqlar bo’yicha baholash tartibi asoslangan; tekshiruvsiz hisob o’zgarish tezligini 1,3 baravar oshirib ko’rsatishi va tuman o’rtachasi massivlardagi turlicha o’zgarishlarni yashirishi aniqlangan;
 
 oddiy sath xaritasi (kriging) sayoz sathli maydonni o’n baravardan ortiq kam ko’rsatishi aniqlangan; uning o’rniga sathning kritik chuqurlikdan sayoz bo’lish ehtimoli xaritasi va xarita aniqligini oshirish uchun zarur quduqlar sonini aniqlash usuli taklif etilgan;
 
@@ -66,9 +66,9 @@ kollektor ta’mirining sizot sathiga ta’sirini monitoring ma’lumotlari bila
 
 Marhamat tumani meliorativ tizimining GAT bazasi yaratilgan: kuzatuv quduqlari, kollektorlar, kanallar va massiv chegaralari kadastr ma’lumotlari bilan birga;
 
-2009–2024-yillar monitoring ma’lumotlarining tekshirilgan bazasi va tekshiruv dasturi yaratilgan, dastur viloyat miqyosida (854 676 ta o’lchov) sinovdan o’tkazilgan;
+2009–2025-yillar monitoring ma’lumotlarining tekshirilgan bazasi va tekshiruv dasturi yaratilgan, dastur viloyat miqyosida (914 169 ta o’lchov) sinovdan o’tkazilgan;
 
-sizot suvi sathi, xarita xatosi va yozgi sayoz sath ehtimoli xaritalari tuzilgan; 2019–2024-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv bo’yicha sho’rlanish xavfi ostidagi 56 ta quduq aniqlangan va massivlar uchta ustuvorlik guruhiga ajratilgan (birinchi navbatda Z.M.Bobur va Istiqlol massivlari);
+sizot suvi sathi, xarita xatosi va yozgi sayoz sath ehtimoli xaritalari tuzilgan; 2019–2025-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv bo’yicha sho’rlanish xavfi ostidagi 56 ta quduq aniqlangan va massivlar uchta ustuvorlik guruhiga ajratilgan (birinchi navbatda Z.M.Bobur va Istiqlol massivlari);
 
 kollektor ta’mirining 2026-yil narxlaridagi haqiqiy narxi (1 km uchun o’rtacha 348 mln so’m) va ta’mir turlari orasidagi narx farqi aniqlangan; ta’mir turini o’zan holatiga qarab tanlash 2017–2020-yillar xarajatlarini 22–44 foizga kamaytirishi mumkinligi ko’rsatilgan;
 

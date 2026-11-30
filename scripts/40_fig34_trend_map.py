@@ -2,6 +2,7 @@
 a — quduqlar bo'yicha Sen qiyaligi (kamida 8 yil yaroqli ma'lumot, 17-skript bilan bir xil hisob), Mann–Kendall ahamiyatliligi;
 b — massivlar bo'yicha barqaror panel tendensiyasi (3.3-jadval), markazi 0 bo'lgan ikki tomonlama shkala.
 Chiqish: figures/fig34_trend_map.{png,pdf}"""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__))); from summary_rows import rule1_table, RULE1_SHARE
 import os, sys, json
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, 'scripts')
 from carto import *
@@ -12,7 +13,7 @@ from matplotlib.patches import Patch
 
 EX = {2010, 2013, 2017}
 L = pd.read_csv('data/gw_levels_long.csv'); L = L[~L.year.isin(EX)].copy(); L['well'] = L.well_no.map(nkey); L['level'] = np.where(L.level_m > 20, L.level_m / 100, L.level_m)
-g = L.groupby(['year', 'well'])['level'].agg(['nunique', 'count']).reset_index(); cst = g[(g['nunique'] == 1) & (g['count'] > 6)][['year', 'well']].assign(c=1)
+g = rule1_table(L, ['year', 'well']); cst = g[g['const']][['year', 'well']].assign(c=1)
 L = L.merge(cst, on=['year', 'well'], how='left'); L = L[L.c.isna()]
 Mt = pd.read_csv('data/wells_metrics.csv'); Mt['well'] = Mt.well_no.map(nkey)
 ann = L.groupby(['well', 'year'])['level'].mean().unstack(); rows = []

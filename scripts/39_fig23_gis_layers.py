@@ -64,7 +64,7 @@ ax.set_xlim(-.9, .9); ax.set_ylim(-.22, 5 * DY + .22); ax.set_aspect(1)
 
 # ---------- o'ng tomonda: qatlamlar tavsifi
 TXT = {
- 5: ('Kuzatuv quduqlari', 'nuqta · 202 ta', 'quduq raqami; sath va minerallashuv (2024-04-01);\npasport; kollektor/kanalgacha masofa; 1 km radiusdagi\nkollektorlar uzunligi; 2009–2024 tekshirilgan oʻrtacha sath'),
+ 5: ('Kuzatuv quduqlari', 'nuqta · 202 ta', 'quduq raqami; sath va minerallashuv (2024-04-01);\npasport; kollektor/kanalgacha masofa; 1 km radiusdagi\nkollektorlar uzunligi; 2009–2025 tekshirilgan oʻrtacha sath'),
  4: ('Kollektorlar', 'chiziq · 332 boʻlak · 214,6 km', 'boʻlak uzunligi; kadastrdagi nomi (130 boʻlak,\n60 kollektor); foydalanishga topshirilgan va\noxirgi taʼmir yili'),
  3: ('Sugʻorish kanallari', 'chiziq · 426 boʻlak · 170,9 km', 'boʻlak uzunligi'),
  2: ('Massivlar', 'poligon · 8 ta', 'nomi; umumiy va sugʻoriladigan maydon'),
@@ -77,7 +77,7 @@ for k, (t, g, a) in TXT.items():
     tx.text(0, yy_, t, fontsize=7.2, weight='bold', va='bottom')
     tx.text(0, yy_ - .012, g, fontsize=6, color='#7a1f1f', va='top')
     tx.text(0, yy_ - .065, a, fontsize=5.6, color='#333', va='top', linespacing=1.2)
-fig.text(.1 / FW, .12 / FH, 'Barcha vektor qatlamlar GeoJSON formatida, WGS 84 da saqlanadi; hisoblar WGS 84 / UTM 43N da bajariladi. Monitoring jadvallari (2009–2024) qatlamga quduq raqami, '
+fig.text(.1 / FW, .12 / FH, 'Barcha vektor qatlamlar GeoJSON formatida, WGS 84 da saqlanadi; hisoblar WGS 84 / UTM 43N da bajariladi. Monitoring jadvallari (2009–2025) qatlamga quduq raqami, '
          '\nmeliorativ kadastr (2021) kollektor nomi orqali bogʻlanadi (2.3-§). Qatlamlar haqiqiy geometriya boʻyicha, qiya proyeksiyada (masshtabsiz) koʻrsatilgan.', fontsize=5.2, color='#555', va='bottom')
 rep = export(fig, 'figures/fig23_gis_layers', provenance={
     'raw_data': ['gis/district.geojson', 'gis/massifs.geojson', 'gis/canals.geojson', 'gis/collectors_named.geojson', 'gis/wells_2024.geojson', 'gis/dem/marhamat_dem30_utm43.tif'],

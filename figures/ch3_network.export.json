@@ -5,20 +5,20 @@
       "format": "pdf",
       "kind": "vector-container",
       "path": "/home/user/PhD-uchun/figures/ch3_network.pdf",
-      "size_bytes": 23747
+      "size_bytes": 23581
     },
     {
       "format": "png",
       "kind": "raster",
       "path": "/home/user/PhD-uchun/figures/ch3_network.png",
-      "size_bytes": 389102
+      "size_bytes": 390713
     }
   ],
   "provenance": {
     "missing_data": "—",
     "raw_data": "data/wells_metrics.csv; results/ch3_net_ext.json (19-skript)",
     "transformations": [
-      "boʻlinma regressiya, uzilish 850 m",
+      "boʻlinma regressiya, uzilish 1000 m",
       "masofa sinflari 0–150–400–800 m"
     ],
     "uncertainty": "CI matnda va ilovada (blokli bootstrap)"

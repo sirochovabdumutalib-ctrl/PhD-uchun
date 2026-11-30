@@ -1,4 +1,4 @@
-"""2009-2024 yillik varaqlardan Marhamat tumani quduqlari bo'yicha o'n kunlik sizot sathi
+"""2009-2025 yillik varaqlardan Marhamat tumani quduqlari bo'yicha o'n kunlik sizot sathi
 va yillik minerallashuvni ajratadi. Ishlatish: python3 scripts/02_extract_timeseries.py <uploads_dir> <out_dir>
 Chiqish: gw_levels_long.csv (yil, quduq, dekada, sath) va gw_annual.csv (yil, quduq, koordinata, o'rtacha, minerallashuv)."""
 import sys, csv, glob, os, re, xlrd

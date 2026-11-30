@@ -7,6 +7,8 @@ from shapely.ops import transform, unary_union
 from pyproj import Transformer
 warnings.filterwarnings('ignore')
 NEAR, FAR = 300, 600
+# 1-qoida (summary_rows.RULE1_SHARE): eng ko'p qiymat yil o'lchovlarining kamida 30/36 qismi bo'lsa, quduq-yil yaroqsiz
+isc = lambda v: len(set(v)) == 1 or (len(v) > 6 and max(collections.Counter(v).values()) / len(v) >= 30 / 36 - 1e-9)
 COPIED = {2010, 2013, 2017}; SUSPECT = {'Машъал', 'Юқори Роввот (Қиргизская)'}
 tr = Transformer.from_crs(4326, 32643, always_xy=True).transform
 norm = lambda s: re.sub(r'[\s\.]+', '', str(s)).upper().replace('A', 'А').replace('B', 'Б').replace('ПЕЗ', 'ПЗ')
@@ -25,9 +27,9 @@ for f in json.load(open('gis/wells_2024.geojson', encoding='utf-8'))['features']
     if dmin <= NEAR and dmin <= d_all + 30: grp, ry, cn = 'treated', pr['repair_year'], pr['cad_name']
     elif d_all >= FAR: grp, ry, cn = 'control', None, None
     else: continue
-    ever_const = any(len(set(v)) == 1 for v in L[k].values())
+    ever_const = any(isc(v) for v in L[k].values())
     for y, v in L[k].items():
-        if len(set(v)) == 1: continue
+        if isc(v): continue
         rows.append(dict(well=k, year=y, level=st.mean(v), summer=st.mean(v[18:24]) if len(v) >= 24 else np.nan, grp=grp, repair_year=ry,
                          collector=cn, dist=round(dmin if grp == 'treated' else d_all), ever_const=ever_const,
                          post=int(ry is not None and y > ry), et=(y - ry) if ry else np.nan))
@@ -41,7 +43,7 @@ twfe(D, lab='1) asosiy model (yillik o\'rtacha sath)')
 twfe(D, 'summer', '2) yozgi sath (iyul-avgust)')
 twfe(D[~D.ever_const], lab='3) faqat hech qachon o\'zgarmas bo\'lmagan quduqlar')
 twfe(D[D.year <= 2016], lab='4) faqat 2009-2016 (tarmoq o\'zgarishidan oldin)')
-twfe(D[D.year >= 2018], lab='5) faqat 2018-2024')
+twfe(D[D.year >= 2018], lab='5) faqat 2018-2025')
 twfe(D[(D.grp == 'treated')], lab='6) faqat ta\'mirlangan kollektor yonidagilar')
 # hodisa vaqti bo'yicha: yil effektidan tozalangan o'rtacha
 ctrl = D[D.grp == 'control'].groupby('year')['level'].mean(); T = D[D.grp == 'treated'].copy()
