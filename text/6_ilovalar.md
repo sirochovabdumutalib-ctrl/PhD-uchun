@@ -523,6 +523,18 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 
 Izoh: minerallashuv — 2004–2010-yillar, yozgi sath — 2019–2025-yillar (iyul–avgust) bo'yicha.
 
+*Davr tanlashga sezgirlik.* Xavfli quduqlar — yozgi sath 2,0 m dan sayoz va minerallashuv medianasi 1 g/l dan yuqori.
+
+| Yozgi sath (iyul–avgust) | Minerallashuv | Xavfli quduqlar / jami | Mash'al | Z.M.Bobur | Istiqlol | Paxtakor | M.To'jiboyev | U.Qoraboyev | T.Mirzayev |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2019–2025 (asosiy) | 2004–2010 | 56 / 111 | 18 | 17 | 11 | 4 | 4 | 1 | 1 |
+| 2009–2025 | 2004–2010 | 63 / 113 | 19 | 15 | 15 | 7 | 5 | 1 | 1 |
+| 2009–2025 | 2009–2010 | 56 / 104 | 19 | 11 | 13 | 8 | 3 | 1 | 1 |
+| 2019–2025 | 2009–2010 | 49 / 102 | 18 | 13 | 9 | 4 | 3 | 1 | 1 |
+| 2009 | 2009–2010 | 47 / 92 | 19 | 3 | 13 | 6 | 3 | 2 | 1 |
+
+Izoh: 2009–2025-yillar ichida ishonchli minerallashuv o'lchovlari faqat 2009–2010-yillarda mavjud (35-ilova).
+
 ## 38-ilova
 
 *38-ilova. Quduqlarning yozgi sath va minerallashuv bo'yicha taqsimoti (quduqlar soni, n = 111)*
