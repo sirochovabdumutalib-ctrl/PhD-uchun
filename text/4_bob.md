@@ -4,7 +4,7 @@ Ushbu bobda kadastr bo'yicha tizim elementlarining ishonchliligi baholanadi, kol
 
 ## 4.1-§. Kollektor va zovurlarning yoshi, ta'mir tarixi va ishonchlilik ko'rsatkichlari
 
-Texnik obyektning ishonchliligi — uning o'z vazifasini belgilangan sharoitda va muddat davomida bajara olishi \[144\]. Gidromeliorativ inshootlar uchun u to'rt qismdan iborat: buzilmaslik, uzoq muddatlilik, ta'mirboplik va saqlanuvchanlik \[138; 139\]. Har biri o'z ko'rsatkichlari bilan baholanadi va ular uchun ma'lum ma'lumotlar kerak. Shuning uchun avval mavjud ma'lumotlar qaysi ko'rsatkichlarni hisoblashga yetishi aniqlandi (41-ilova).
+Texnik obyektning ishonchliligi — uning o'z vazifasini belgilangan sharoitda va muddat davomida bajara olishi \[144\]. Gidromeliorativ inshootlar uchun u to'rt qismdan iborat: buzilmaslik, chidamlilik, ta'mirlanuvchanlik va saqlanuvchanlik \[138; 139\]. Har biri o'z ko'rsatkichlari bilan baholanadi va ular uchun ma'lum ma'lumotlar kerak. Shuning uchun avval mavjud ma'lumotlar qaysi ko'rsatkichlarni hisoblashga yetishi aniqlandi (41-ilova).
 
 Kadastr ma'lumotlari ishonchlilikning odatdagi ko'rsatkichlarini (buzilmasdan ishlash ehtimoli, buzilishlar soni) hisoblashga yetmaydi. Shuning uchun ikki o'rinbosar ko'rsatkich olindi: elementning yoshi va oxirgi ta'mirdan beri o'tgan muddat. Tizim o'z vazifasini qanchalik bajarayotgani III bobda sizot suvi sathi bo'yicha baholangan. Barcha hisoblar 2021-yil 1-yanvar holatidagi meliorativ kadastr ma'lumotlari asosida bajarildi.
 

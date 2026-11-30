@@ -599,8 +599,8 @@ Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanl
 | Ishonchlilik xossasi | Ko'rsatkich | Talab etiladigan ma'lumot | Meliorativ kadastrda mavjudligi |
 | --- | --- | --- | --- |
 | Buzilmaslik | Buzilmasdan ishlash ehtimoli, nosozliklar oqimi parametri | Nosozliklar (loyqa bosish, qirg'oq o'pirilishi, inshoot buzilishi) sanasi va turi | Mavjud emas |
-| Uzoq muddatlilik | Xizmat muddati, chegaraviy holatgacha resurs | Foydalanishga topshirilgan yil, chegaraviy holat mezoni | Qisman: faqat foydalanishga topshirilgan yil |
-| Ta'mirboplik | Ta'mirlararo muddat, ta'mir narxi | Barcha ta'mirlar sanasi, hajmi va narxi | Qisman: faqat oxirgi ta'mir yili, 53 ta kollektor uchun narx |
+| Chidamlilik | Xizmat muddati, chegaraviy holatgacha resurs | Foydalanishga topshirilgan yil, chegaraviy holat mezoni | Qisman: faqat foydalanishga topshirilgan yil |
+| Ta'mirlanuvchanlik | Ta'mirlararo muddat, ta'mir narxi | Barcha ta'mirlar sanasi, hajmi va narxi | Qisman: faqat oxirgi ta'mir yili, 53 ta kollektor uchun narx |
 | Saqlanuvchanlik | — | — | Ochiq kollektorlar uchun qo'llanilmaydi |
 | Vazifaviy samaradorlik | Sizot suvi sathining me'yoriy chuqurlikda ushlanishi | Sath monitoringi | Mavjud (III bob) |
 

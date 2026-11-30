@@ -92,7 +92,7 @@ GATda ma’lumotlar ikki xil saqlanadi. Birinchisida (vektor) obyektlar nuqta (k
 
 Xarita ma’lumotlarining sifati alohida masala. U to’liqlik, izchillik, joylashuv aniqligi, vaqt bo’yicha sifat va qiymatlar aniqligi bilan tavsiflanadi. Bu tamoyillar S.C.Guptill va J.L.Morrison tahriridagi to’plamda ishlab chiqilgan va xalqaro standartda mustahkamlangan \[7, 45\]. J.Zhang va M.F.Goodchild xarita ma’lumotlaridagi xatolar manbasini va ularning natijaga ta’sirini batafsil ko’rib chiqqan \[113\]. Qog’oz xaritani raqamlashda joylashuv aniqligi xaritani koordinataga qanchalik to’g’ri bog’lashga bog’liq. Bog’lash koordinatasi ma’lum tayanch nuqtalar bilan bajariladi, aniqligi esa shu nuqtalardagi xato bilan baholanadi \[23, 66\].
 
-**Geostatistik modellashtirish.** Monitoring alohida nuqtalarda o’lchov beradi, qarorlar esa butun hudud uchun kerak. Nuqtalar orasidagi qiymatlarni topish geostatistika usullari bilan hal etiladi. Bu usullarning asoslari D.G.Krige va G.Matheron ishlarida yaratilgan \[63, 74\] va keyinchalik A.G.Journel va C.J.Huijbregts, E.H.Isaaks va R.M.Srivastava, N.Cressie, P.Goovaerts, J.-P.Chilès va P.Delfiner, R.Webster va M.A.Oliver tomonidan rivojlantirilgan \[26, 29, 44, 54, 58, 111\]. So’nggi yillarda kriging bilan birga mashinali o’rganish usullari ham qo’llanmoqda. Ularning afzalligi — baho bilan birga uning xatosini ham ko’rsatib, xavfni hisobga olib qaror qabul qilishga imkon beradi \[172\].
+**Geostatistik modellashtirish.** Monitoring alohida nuqtalarda o’lchov beradi, qarorlar esa butun hudud uchun kerak. Nuqtalar orasidagi qiymatlarni topish geostatistika usullari bilan hal etiladi. Bu usullarning asoslari D.G.Krige va G.Matheron ishlarida yaratilgan \[63, 74\] va keyinchalik A.G.Journel va C.J.Huijbregts, E.H.Isaaks va R.M.Srivastava, N.Cressie, P.Goovaerts, J.-P.Chilès va P.Delfiner, R.Webster va M.A.Oliver tomonidan rivojlantirilgan \[26, 29, 44, 54, 58, 111\]. So’nggi yillarda kriging bilan bir qatorda baho xatosini ham beradigan mashinali o’rganish usullari (Gauss jarayonlari) qo’llanmoqda; sizot suvi minerallashuvini xaritalashda ikkala usul ham xatoni ko’rsatib, xavfni hisobga olib qaror qabul qilishga imkon bergan \[172\].
 
 Geostatistikaning markaziy tushunchasi — variogramma. U bir-biridan h masofadagi nuqtalar qiymatlari qanchalik farq qilishini ko’rsatadi:
 
@@ -126,9 +126,9 @@ ko’rinishida hisoblanadi; S orqali o’zgarish tasodifiy emasligi tekshiriladi
 
 **Ko’p mezonli baholash.** GATda bir nechta ko’rsatkich bo’yicha baholash usullari, ayniqsa T.L.Saati usuli, keng qo’llaniladi; ularning GAT bilan birga ishlatilishi J.Malczewski ishlarida tizimlashtirilgan \[70–72, 92–95\]. Bu usullarda bir nechta ko’rsatkich mutaxassislar bergan vaznlar bilan bitta ballga birlashtiriladi. Usulning kuchli tomoni — tushunarliligi va mutaxassislar fikrini hisobga olishi. Cheklovi — natija vaznlarga bog’liq va sabab-oqibatni ko’rsatmaydi, shuning uchun vaznlar o’zgarganda natija qanday o’zgarishini tekshirish kerak \[79, 96\].
 
-**Markaziy Osiyodagi tadqiqotlar.** Mintaqada GAT va geostatistika asosan sizot suvlari rejimi va tuproq sho’rlanishini o’rganish uchun qo’llanilgan. Asosiy ishlar 2-ilovada umumlashtirilgan. So’nggi ishlarda ham xaritalar asosan oddiy usullar bilan tuziladi: Qoraqalpog’istonning Xo’jayli tumanida 142 ta kuzatuv qudug’i ma’lumotlari bo’yicha 2015–2023-yillardagi sath va minerallashuv xaritalari teskari masofa usulida tuzilgan \[166\]. Sirdaryo bo’yidagi sug’oriladigan hududda (Qozog’iston) tuproq sho’rlanishining fazoviy taqsimotini eng ko’p tushuntiruvchi omillar sug’orish kanallari va drenaj tarmog’igacha masofa bo’lgan \[167\]. Demak, tarmoqqa nisbatan joylashuv meliorativ holatga ta’sir qiladi.
+**Markaziy Osiyodagi tadqiqotlar.** Mintaqada GAT va geostatistika asosan sizot suvlari rejimi va tuproq sho’rlanishini o’rganish uchun qo’llanilgan. Asosiy ishlar 2-ilovada umumlashtirilgan. So’nggi ishlarda ham xaritalar asosan oddiy usullar bilan tuziladi: Qoraqalpog’istonning Xo’jayli tumanida 142 ta kuzatuv qudug’i ma’lumotlari bo’yicha 2015–2023-yillardagi sath va minerallashuv xaritalari teskari masofa usulida tuzilgan \[166\]. Sirdaryo bo’yidagi sug’oriladigan hududda (Qozog’iston) tuproq sho’rlanishining hududiy taqsimotini eng ko’p tushuntiruvchi omillar sug’orish kanallari va drenaj tarmog’igacha masofa bo’lgan \[167\]. Demak, tarmoqqa nisbatan joylashuv meliorativ holatga ta’sir qiladi.
 
-Jadvaldan ko’rinadiki, tadqiqotlarning aksariyati Quyi Amudaryo hududiga, ayniqsa Xorazm viloyatiga to’g’ri keladi. Farg’ona vodiysi, xususan Andijon viloyati bo’yicha kuzatuv quduqlari ma’lumotlarini hududlar va yillar bo’yicha tahlil qilgan ishlar kam.
+2-ilovadan ko’rinadiki, tadqiqotlarning aksariyati Quyi Amudaryo hududiga, ayniqsa Xorazm viloyatiga to’g’ri keladi. Farg’ona vodiysi, xususan Andijon viloyati bo’yicha kuzatuv quduqlari ma’lumotlarini hududlar va yillar bo’yicha tahlil qilgan ishlar kam.
 
 Xorijiy tadqiqotlarda ham sizot suvlari sathining sug’orish va drenaj tarmog’i bilan bog’liqligi GAT yordamida o’rganilgan. Masalan, J.Wang va hammualliflari Avstraliyaning sug’oriladigan hududida kuzatuv quduqlari ma’lumotlarini GAT ma’lumotlar bazasiga yig’ib, toshqin va yog’inning sizot suvlarini to’yintirishga ta’sirini va uning fazoviy ko’lamini miqdoriy baholagan \[148\].
 
@@ -173,25 +173,7 @@ Meliorativ monitoringda bu masala ayniqsa muhim, chunki kuzatuv quduqlari vaqt o
 | 3 | Sizot suvi sathining drenaj tarmog’iga bog’liqligi har bir quduq bo’yicha, tarmoq joylashuvi bilan birga o’rganilmagan | 1.3-§ | 3.3, 3.4-§ |
 | 4 | Kollektor ta’mirining samarasi monitoring ma’lumotlari bilan o’lchanmagan | 1.2-§ | 4.3, 4.5-§ |
 
-**Tadqiqotning maqsadi** GAT texnologiyalari asosida meliorativ monitoring ma’lumotlarining ishonchliligini baholash, sizot suvlari sathining hududlar va yillar bo’yicha o’zgarishini va uning drenaj tarmog’iga bog’liqligini aniqlash, kollektor-drenaj tizimining ishonchliligi va ta’mir samarasini baholash hamda shu asosda meliorativ tizimlar samaradorligi va ishonchliligini ta’minlash bo’yicha tavsiyalar ishlab chiqishdan iborat.
-
-**Tadqiqotning vazifalari:**
-
-meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullarini tahlil qilish va hal etilmagan masalalarni aniqlash;
-
-mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash;
-
-monitoring ma’lumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv ma’lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
-
-tekshirilgan ma’lumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar bo’yicha o’zgarishini massivlar va quduqlar kesimida aniqlash, sayoz sath va sho’rlanish xavfi yuqori hududlarni ajratish;
-
-sizot suvi sathining drenaj tarmog’i, sug’orish kanallari va relyefga bog’liqligini har bir quduq bo’yicha baholash;
-
-tizim elementlarining ishonchlilik ko’rsatkichlarini aniqlash, talab etiladigan drenaj modulini suv balansi bo’yicha hisoblash va kadastrdagi ko’rsatkichlar bilan solishtirish;
-
-kollektor ta’mirining sizot sathiga ta’sirini, ta’mirning haqiqiy narxini va xarajatlarning massivlar bo’yicha taqsimotini baholash;
-
-monitoring tizimini takomillashtirish, ta’mir samarasini o’lchash va mablag’larni birinchi navbatdagi massivlarga yo’naltirish bo’yicha tavsiyalar ishlab chiqish.
+**Tadqiqotning maqsadi va vazifalari.** 1.2-jadvaldagi to'rt masaladan kelib chiqib, tadqiqotning maqsadi va sakkizta vazifasi belgilandi (Kirish). Birinchi vazifa — mavjud usullarni tahlil qilish va hal etilmagan masalalarni aniqlash — ushbu bobda bajarildi; qolgan yettitasi 1.2-jadvalning oxirgi ustunida ko'rsatilgan paragraflarda hal etiladi.
 
 **Tadqiqot bosqichlari.** Vazifalar to’rt bosqichda bajariladi va har bir bosqich oldingisining natijasiga tayanadi.
 
