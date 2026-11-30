@@ -19,13 +19,13 @@ Talab ijtimoiy tarmoqdagi e'londan olingan. Topshirishdan oldin amaldagi rasmiy 
 | --- | --- | --- | --- | --- |
 | 1 | Karabayev A., Sirochov A. Meliorativ monitoring ma'lumotlarining ishonchliligini avtomatik nazorat qilish algoritmi // Mashinasozlik ilmiy-texnika jurnali. — 2026. — №2. — B. 105–111 | Maqola, OAK ro'yxatidagi jurnal (texnika fanlari) | Noyoblik ko'rsatkichi (U), besh bosqichli nazorat algoritmi | Chop etilgan |
 | 2 | Karabayev A., Sirochov A. Грунт сувлари оптимал сатҳини аниқлаш // «Ilm-fan va innovatsiya» ilmiy-amaliy konferensiyasi. — B. 4–7 | Konferensiya tezisi | Optimal sath, boshqariladigan drenaj (umumiy nazariy) | Chop etilgan |
-| 3 | Karabayev A., Sirochov A. Nomonoton ko'rsatkichlarni integral bahoga kiritish va sug'oriladigan yerlarni meliorativ holat bo'yicha rayonlashtirish | Konferensiya materiali («XXIII …») | Integral indeks, AHP, Marhamat massivlari | Holatini aniqlang |
-| 4 | Karabayev A., Sirochov A. Meliorativ tizimlar samaradorligi va ishonchliligini ta'minlashning mavjud yondashuvlari | Maqola yoki konferensiya («Barqaror qishloq xo'jaligi va oziq-ovqat xavfsizligi …») | To'rt ilmiy yondashuvning tanqidiy tahlili | Holatini aniqlang |
-| 5 | Sirochov A. Zamonaviy texnologiyalar (GIS) asosida kollektor–drenaj tizimlarining samaradorligini optimallashtirish | Konferensiya materiali (5-sho'ba) | GIS asosida zonalashtirish, selektiv boshqaruv | Holatini aniqlang |
+| 3 | Karabayev A., Sirochov A. Nomonoton ko'rsatkichlarni integral bahoga kiritish va sug'oriladigan yerlarni meliorativ holat bo'yicha rayonlashtirish | Konferensiya materiali («XXIII …») | Integral indeks, AHP, Marhamat massivlari | Chop etilgan |
+| 4 | Karabayev A., Sirochov A. Meliorativ tizimlar samaradorligi va ishonchliligini ta'minlashning mavjud yondashuvlari | Konferensiya materiali («Barqaror qishloq xo'jaligi va oziq-ovqat xavfsizligi …») | To'rt ilmiy yondashuvning tanqidiy tahlili | Chop etilgan |
+| 5 | Sirochov A. Zamonaviy texnologiyalar (GIS) asosida kollektor–drenaj tizimlarining samaradorligini optimallashtirish | Konferensiya materiali (5-sho'ba) | GIS asosida zonalashtirish, selektiv boshqaruv | Chop etilgan |
 
 **Hisob:** mavjud ishlar 5 ta, shundan maqola faqat bittasi (1-ish), qolganlari konferensiya materiallari. Talabga yetishi uchun yana kamida **2 ta maqola** kerak, shundan biri xorijiy jurnalda. Shunda jami 7 ta ish va 3 ta maqola bo'ladi.
 
-**Aniqlashtirish kerak:** 2–5-ishlardan qaysi ikkitasi **xalqaro** konferensiya to'plamida chop etilgan? Xalqaro maqomi to'plamning o'zida ko'rsatilgan bo'lishi kerak. Agar ikkitasi xalqaro bo'lmasa, quyidagi zaxira ishlardan birini xalqaro konferensiyaga yuborish kerak bo'ladi.
+**Xalqaro konferensiya talabi.** 2–5-ishlarning qaysi biri xalqaro to'plamda chiqqani aniq emas. Talab albatta bajarilishi uchun ikkita yangi xalqaro konferensiya materiali (8 va 9-ishlar) ham tayyorlandi. Ular chop etilsa, jami 9 ta ish bo'ladi: 3 ta maqola (1 tasi xorijiy) va kamida 2 ta xalqaro konferensiya materiali.
 
 # 3. Tayyorlanadigan ishlar
 
@@ -33,8 +33,10 @@ Talab ijtimoiy tarmoqdagi e'londan olingan. Topshirishdan oldin amaldagi rasmiy 
 | --- | --- | --- | --- | --- | --- |
 | 6 | Maqola, xorijiy jurnal | Ingliz | O'zgarmas qatorlar, quduq qurigan holatlar va tarmoq tarkibi o'zgarishi sath o'zgarishi bahosini qanday buzadi (3.1, 3.2, 3.6-§) | 1-ishdagi noyoblik ko'rsatkichidan boshqa nuqson turlari; 2009–2025-yillar, 14 tuman; 1-ishga havola qilingan | Qoralama tayyor |
 | 7 | Maqola, OAK ro'yxatidagi jurnal | O'zbek | Qog'oz xaritadan drenaj tarmog'ining GAT bazasini tiklash: kuzatuv quduqlari tayanch nuqta sifatida (2.3-§) | Mavjud ishlarda bu usul yo'q | Qoralama tayyor |
-| Zaxira A | Xalqaro konferensiya materiali | Ingliz | Kollektor ta'mirining sizot sathiga ta'siri va zarur quduqlar soni (4.3, 4.5-§) | Mavjud ishlarda yo'q | Kerak bo'lsa |
-| Zaxira B | Xalqaro konferensiya materiali | Ingliz | Sayoz sath ehtimoli xaritasi va kriging cheklovi (3.3-§) | Mavjud ishlarda yo'q | Kerak bo'lsa |
+| 8 | Xalqaro konferensiya materiali | Ingliz | Kollektor ta'mirining sizot sathiga ta'siri va zarur quduqlar soni (4.3, 4.5-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
+| 9 | Xalqaro konferensiya materiali | Ingliz | Kriging xaritasi sayoz sathni yashiradi: sayoz sath ehtimoli xaritasi (3.3-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
+
+Barcha yangi ishlarda faqat dissertatsiyadagi natijalar ishlatilgan. Chop etilgan 3 va 5-ishlardagi dissertatsiyaga mos kelmaydigan ma'lumotlar yangi ishlarda takrorlanmagan va ularga havola qilinmagan.
 
 # 4. Mavjud ishlar va dissertatsiya orasidagi nomuvofiqliklar
 
