@@ -43,7 +43,7 @@
 
 *3-ilova. Tadqiqot obyektining massivlar bo’yicha tavsifi*
 
-| Massiv | Kuzatuv quduqlari (pasport) | Quduqlarga biriktirilgan maydon, ga | Median balandlik, m | Ichki zovurlar, km | Bonitet balli |
+| Massiv | Kuzatuv quduqlari (pasport) | Quduqlarga biriktirilgan maydon, ga | Quduqlarning median balandligi (pasport), m | Ichki zovurlar, km | Bonitet balli |
 | --- | --- | --- | --- | --- | --- |
 | Z.M.Bobur | 27 | 2 376 | 565 | 35,2 | 67,9 |
 | Paxtakor | 19 | 1 588 | 587 | 41,9 | 64,1 |
@@ -55,7 +55,7 @@
 | Y.Oxunboboyev | 7 | 534 | 641 | 20,1 | 41,3 |
 | Jami | 188 | 15 985 | 597 |  | 59,7 |
 
-Izoh: \* — kadastrda M.To’jiboyev massivi bo’yicha ichki zovurlar alohida ko’rsatilmagan.
+Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilgan; massivlar hududining relyef modeli bo’yicha balandligi 2.1-§ da keltirilgan. Bonitet balli 2021-yilgi ekin joylashtirish jadvalidagi 1 607 ta kontur bo’yicha, maydon hisobga olingan o’rtacha sifatida hisoblandi; ichki zovurlar uzunligi kadastr bo’yicha. \* — kadastrda ichki zovurlarning bir qismi massivga emas, «Markaziy zovur tizimi»ga (52,8 km) biriktirilgan, shuning uchun M.To’jiboyev massivi bo’yicha ichki zovurlar alohida ko’rsatilmagan.
 
 ## 4-ilova
 

@@ -34,11 +34,9 @@ Iqlim ko’rsatkichlarining yillik yo’li 5-ilovada ko’rsatilgan.
 
 Turli manbalarda Andijon iqlimi ko’rsatkichlari hisoblash davri va usuliga qarab farq qiladi: yillik yog’in 232 mm dan 384 mm gacha, o’rtacha yillik harorat 13,6–14,9 °C oralig’ida keltiriladi \[154\]. Andijon meteostansiyasining 2015–2023-yillardagi o’rtacha yillik yog’ini 196 mm \[173\]. Yuqorida bitta manbaning bir davr uchun ma’lumotlari ishlatildi. Hargreaves–Samani usuli Penman–Monteith usuliga qaraganda taxminiy; aniq hisob uchun namlik, shamol va quyosh radiatsiyasi ma’lumotlari kerak \[15\].
 
-**Relyef.** Tuman hududi janubdan shimolga qiyalangan (2.1-rasm, c). Copernicus GLO-30 relyef modeli (30 m) bo’yicha tuman hududining balandligi 504 m dan 1 276 m gacha, o’rtacha (mediana) 607 m; maydonning 43,5 foizi 600 m dan past, 22 foizi 700 m dan baland joylashgan \[158\]. Eng baland qism janubdagi Y.Oxunboboyev massivi (median balandlik 810 m) bo’lib, u tog’ oldi tekisligiga tegishli; shimoldagi Z.M.Bobur massivining median balandligi 559 m. Paxtakor, U.Qoraboyev, Mash’al va Z.M.Bobur massivlari tekis: median balandlik 559–598 m, nishablik medianasi 1,3–1,6 foiz. Istiqlol massivining g’arbiy qismi qiya (nishablik medianasi 5,4 foiz), Y.Oxunboboyev massivida esa nishablik medianasi 15,6 foizga yetadi. Kuzatuv quduqlarining pasportdagi balandligi 528 m dan 839 m gacha, medianasi 597 m (3-ilova); ular relyef modeli bilan yaxshi mos keladi: 172 ta quduq bo’yicha farq medianasi −1,1 m.
+**Relyef.** Tuman hududi janubdan shimolga qiyalangan (2.1-rasm, c). Copernicus GLO-30 relyef modeli (30 m) bo’yicha tuman hududining balandligi 504 m dan 1 276 m gacha, o’rtacha (mediana) 607 m; maydonning 43,5 foizi 600 m dan past, 22 foizi 700 m dan baland joylashgan \[158\]. Eng baland qism janubdagi Y.Oxunboboyev massivi (median balandlik 810 m) bo’lib, u tog’ oldi tekisligiga tegishli; shimoldagi Z.M.Bobur massivining median balandligi 559 m. Paxtakor, U.Qoraboyev, Mash’al va Z.M.Bobur massivlari tekis: median balandlik 559–598 m, nishablik medianasi 1,3–1,6 foiz. Istiqlol massivining g’arbiy qismi qiya (nishablik medianasi 5,4 foiz), Y.Oxunboboyev massivida esa nishablik medianasi 15,6 foizga yetadi. Kuzatuv quduqlarining pasportdagi balandligi 528 m dan 839 m gacha, medianasi 597 m (massivlar bo’yicha 3-ilovada); ular relyef modeli bilan yaxshi mos keladi: 172 ta quduq bo’yicha farq medianasi −1,1 m.
 
 Relyef sizot suvlarining oqim yo’nalishini va kollektorlar qiyaligini belgilaydi: kollektorlar janubdan shimolga, past joylar tomon yo’nalgan. Biroq massivlar orasidagi balandlik farqi sizot suvi sathidagi farqni to’liq tushuntirmaydi (3.4-§).
-
-Massivlar median balandlik o’sishi tartibida joylashtirilgan. Bonitet balli 2021-yilgi ekin joylashtirish jadvalidagi 1 607 ta kontur bo’yicha, maydon hisobga olingan o’rtacha sifatida hisoblandi; ichki zovurlar uzunligi kadastr bo’yicha keltirilgan. Kadastrda ichki zovurlarning bir qismi massivga emas, «Markaziy zovur tizimi»ga (52,8 km) biriktirilgan, shuning uchun M.To’jiboyev massivi bo’yicha ichki zovurlar uzunligi alohida ko’rsatilmagan.
 
 **Gidrografiya va sug’orish manbalari.** Tuman hududidan Aravonsoy daryosi hamda Shahrixonsoy, Karkidon va Janubiy Farg’ona kanallari o’tadi \[153\]; tumanning sharqiy qismida Qoradaryo joylashgan. Meliorativ ekspeditsiya xaritasidan raqamlangan sug’orish kanallari uzunligi 170,9 km (2.3-§). Sug’orish asosan egatlab o’tkaziladi; bunda suvning bir qismi pastga sizib, sizot suvlariga qo’shiladi \[116, 124\].
 
@@ -96,11 +94,11 @@ Kollektorlarning yoshi va ta’mirlari 4.1-§ da, suv sarfi va xizmat maydoni 4.
 
 Suv o’lchash inshootlari atigi oltita, ya’ni kollektorlardagi oqim muntazam o’lchanmaydi. Kadastrdagi sarflar loyiha yoki bir martalik o’lchov qiymatlari bo’lishi mumkin. Shuning uchun tarmoq ishini amalda faqat sizot suvi sathi orqali baholash mumkin.
 
-**Kuzatuv quduqlari.** Kadastrda tuman bo’yicha 188 ta kuzatuv qudug’ining pasporti bor: massivi, qurilgan yili, chuqurligi, diametri, materiali, biriktirilgan maydoni va mutlaq balandligi. Barcha quduqlarning diametri 100 mm. Bitta quduqqa o’rtacha 85 ga maydon biriktirilgan (48 dan 133 ga gacha); jami biriktirilgan maydon 15 985 ga. 2019-yildan boshlab bu jadvallarda har bir massiv bloki oxirida «27 та» kabi jami qatori (blokdagi quduqlar soni va ularning o’rtacha qiymatlari), tuman bloki oxirida esa tuman bo’yicha jami qatori («188») turadi; ular quduq sifatida hisobga olinmadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi ko’rsatiladi.
+**Kuzatuv quduqlari.** Kadastrda tuman bo’yicha 188 ta kuzatuv qudug’ining pasporti bor: massivi, qurilgan yili, chuqurligi, diametri, materiali, biriktirilgan maydoni va mutlaq balandligi. Barcha quduqlarning diametri 100 mm. Bitta quduqqa o’rtacha 85 ga maydon biriktirilgan (48 dan 133 ga gacha); jami biriktirilgan maydon 15 985 ga. Monitoring jadvallarida esa 2019-yildan boshlab har bir massiv bloki oxirida «27 та» kabi jami qatori (blokdagi quduqlar soni va ularning o’rtacha qiymatlari), tuman bloki oxirida tuman bo’yicha jami qatori («188») turadi; ular quduq sifatida hisobga olinmadi.
 
 Quduqlar tarkibining ikki xususiyati keyingi tahlil uchun muhim.
 
-Kuzatuv quduqlari asosan yangi. 188 ta quduqdan 120 tasi (64 foiz) 2013–2016-yillarda polietilen quvurdan qurilgan; 65 tasi 1971–1990-yillarda, 3 tasi 1991–2012-yillarda metall quvurdan qurilgan quduqlardir (10-ilova). Bu 3.1-§ da aniqlangan quduqlar tarkibi o’zgarishini tushuntiradi.
+Kuzatuv quduqlari asosan yangi. 188 ta quduqdan 120 tasi (64 foiz) 2013–2016-yillarda polietilen quvurdan qurilgan; 65 tasi 1971–1990-yillarda, 3 tasi 1991–2012-yillarda metall quvurdan qurilgan quduqlardir (10-ilova). 2018-yilda kuzatuv tarmog’iga bir yo’la 60 ta quduq qo’shilgani (3.1-§) shu yangilanish bilan bog’liq bo’lishi mumkin.
 
 Quduqlar sayoz. Chuqurlik medianasi 3,2 m; 142 ta quduq (76 foiz) 2,5–3,5 m chuqurlikda, faqat 26 tasi (14 foiz) 4 m dan chuqur. Sizot suvi quduq tubidan pastga tushganda quduq quriydi va haqiqiy sathni o’lchab bo’lmaydi (1.4-§). 2024-yil 1-aprelda quduqlarning 28 foizida sath 3 m dan chuqur bo’lgan (6-ilova), ya’ni ularning bir qismi quriy boshlagan. Demak, sath chuqur joylarda monitoring sathni haqiqiydan sayozroq ko’rsatishi mumkin (3.1-§).
 
@@ -200,7 +198,7 @@ n_{it} > 6 \quad \text{va} \quad \frac{m_{it}}{n_{it}} \ge \frac{30}{36}
 
 Uchinchi qoida bo’yicha ikki ko’rsatkich kuzatiladi: har yili kuzatilgan quduqlar soni va chuqur qiymatlar ulushi (masalan, 5 m dan chuqur o’lchovlar). Ulardan birining keskin o’zgarishi yangi quduqlar qo’shilganini yoki o’lchash sharoiti o’zgarganini bildiradi. Bunday holda barcha quduqlar bo’yicha yillik o’rtachalarni solishtirish noto’g’ri.
 
-**Quduq qurigan holatlar (kesilgan qiymatlar).** Quruq quduq haqiqiy sathni emas, faqat «sath quduq tubidan chuqur» degan ma’lumotni beradi (1.4-§). Birinchi qoida bunday holatlarning bir qismini — yil bo’yi bir xil qiymat yozilganlarini — topadi. Qolganlarini topish uchun o’lchangan sath quduq chuqurligi bilan solishtiriladi: sath quduq tubiga 0,1 m dan yaqin bo’lsa, o’lchov «kesilgan» deb belgilanadi. Bu chegara 0,05 m dan 0,3 m gacha o’zgartirilganda kesilgan o’lchovlar ulushi 7,0–11,6 foiz, sathning o’zgarish tezligi esa yiliga 0,029–0,026 m bo’ladi, ya’ni xulosalar o’zgarmaydi. Bunday o’lchovlar ko’p yillik o’rtachada alohida ko’rib chiqiladi.
+**Quduq qurigan holatlar (kesilgan qiymatlar).** Quruq quduq haqiqiy sathni emas, faqat «sath quduq tubidan chuqur» degan ma’lumotni beradi (1.4-§). Birinchi qoida bunday holatlarning bir qismini — yil bo’yi bir xil qiymat yozilganlarini — topadi. Qolganlarini topish uchun o’lchangan sath quduq chuqurligi bilan solishtiriladi: sath quduq tubiga 0,1 m dan yaqin bo’lsa, o’lchov «kesilgan» deb belgilanadi. Bu chegara 0,05 m dan 0,3 m gacha o’zgartirilganda kesilgan o’lchovlar ulushi 6,6–11,4 foiz, kesilgan o’lchovlarsiz hisoblangan o’zgarish tezligi esa yiliga 0,031–0,028 m bo’ladi, ya’ni xulosalar o’zgarmaydi. Bunday o’lchovlar ko’p yillik o’rtachada alohida ko’rib chiqiladi.
 
 **Ishonchlilik ko’rsatkichi.** Ma’lumotlar ishonchliligining umumiy bahosi sifatida tekshiruvdan o’tgan o’lchovlar ulushi olinadi:
 
@@ -235,7 +233,7 @@ Tekshiruv dastur orqali bajariladi va bir tuman ma’lumotini bir necha daqiqada
 
 Tekshirilgan ma’lumotlar besh guruh usul bilan tahlil qilindi. Har bir usul qaysi masala uchun va qaysi paragrafda qo’llanilgani 16-ilovada ko’rsatilgan.
 
-**Ko’p yillik o’zgarish.** Sath yillar davomida bir tomonga o’zgarayotganini Mann–Kendall mezoni bilan tekshirildi \[59, 73\]. Mezon ko’rsatkichi S (1.3-§) o’zgarish bo’lmaganda nolga yaqin bo’ladi; uning tarqoqligi
+**Ko’p yillik o’zgarish.** Sath yillar davomida bir tomonga o’zgarayotgani Mann–Kendall mezoni bilan tekshirildi \[59, 73\]. Mezon ko’rsatkichi S (1.3-§) o’zgarish bo’lmaganda nolga yaqin bo’ladi; uning tarqoqligi
 
 ```latex
 \operatorname{Var}(S) = \frac{n(n-1)(2n+5)}{18}
@@ -255,7 +253,7 @@ orqali o’zgarish tasodifiy emasligi baholanadi; bu yerda n — yillar soni. Bu
 
 Sen qiyaligi chetki qiymatlarga chidamli \[97\]. Solishtirish uchun oddiy to’g’ri chiziq (chiziqli regressiya) qiyaligi ham hisoblandi.
 
-O’zgarish pog’onali emasligini tekshirish uchun yillar ikki davrga ajratildi va har bir davr ichidagi o’zgarish alohida baholandi. Agar davrlar ichida o’zgarish sezilmasa-yu, davrlar orasidagi farq katta bo’lsa, o’zgarish bir tekis emas, pog’onali hisoblanadi.
+O’zgarish bir tekis yoki pog’onali ekanini tekshirish uchun yillar ikki davrga ajratildi va har bir davr ichidagi o’zgarish alohida baholandi. Agar davrlar ichida o’zgarish sezilmasa-yu, davrlar orasidagi farq katta bo’lsa, o’zgarish pog’onali hisoblanadi. Sakrash yili Pettitt mezoni bilan aniqlandi \[150\]. Qo’shni yillar qiymatlari bir-biriga bog’liq bo’lgani uchun Mann–Kendall mezoni Hamed–Rao tuzatishi bilan ham hisoblandi \[46\]. Ko’p quduqni bir vaqtda tekshirganda tasodifan ishonchli chiqqan natijalarni chiqarish uchun Benjamini–Hochberg tuzatishi qo’llanildi \[163\].
 
 **Mavsumiy o’zgarish.** Doimiy kuzatilgan quduqlar bo’yicha har bir o’n kunlik uchun ko’p yillik o’rtacha sath hisoblandi. Yil ichidagi tebranish (amplituda) eng chuqur va eng sayoz o’n kunliklar farqi sifatida aniqlandi.
 
@@ -273,7 +271,7 @@ bu yerda σᵢ — krigingning i-nuqtadagi standart xatosi. O’rtacha xato (ME)
 h_i = b_0 + b_1 \lg(d_i + 10) + b_2 \lg(c_i + 10) + b_3 z_i + \varepsilon_i
 ```
 
-bu yerda hᵢ — i-quduqning ko’p yillik o’rtacha sathi, m; dᵢ — eng yaqin kollektorgacha masofa, m; cᵢ — eng yaqin kanalgacha masofa, m; zᵢ — mutlaq balandlik, m. Masofalar logarifmlandi, chunki ularning ta’siri yaqin masofada kuchli va uzoqlashgan sari susayadi. Ikkinchi variantda masofa o’rniga 1 km radiusdagi kollektorlar uzunligi olindi. Xatolar tarqoqlik notekis bo’lgan holga mos usulda hisoblandi.
+bu yerda hᵢ — i-quduqning ko’p yillik o’rtacha sathi, m; dᵢ — eng yaqin kollektorgacha masofa, m; cᵢ — eng yaqin kanalgacha masofa, m; zᵢ — mutlaq balandlik, m. Masofalar logarifmlandi, chunki ularning ta’siri yaqin masofada kuchli va uzoqlashgan sari susayadi. Ikkinchi variantda masofa o’rniga 1 km radiusdagi kollektorlar uzunligi olindi. Xatolar tarqoqlik notekis bo’lgan holga mos usulda hisoblandi. Qo’shni quduqlar sathi o’xshash bo’lgani uchun natija Moran indeksi va hududni 2×2 km kataklarga bo’lib qayta tanlash bilan tekshirildi \[164\]; massivlar orasidagi farq ta’sirini ajratish uchun bog’lanish bir massiv ichidagi quduqlar bo’yicha ham baholandi \[143\].
 
 **Ta’mir ta’sirini baholash.** Ta’mirlangan kollektor yonidagi quduqlarda (300 m gacha) ta’mirdan keyingi o’zgarish kollektorlardan uzoq quduqlardagi (600 m dan ortiq) o’zgarish bilan solishtirildi \[143\]. Hisobda har bir quduqning o’zgarmas xususiyatlari (relyef, tuproq, chuqurlik) va barcha quduqlarga bir xil ta’sir qilgan yillik omillar (ob-havo, suv ta’minoti) chiqarib tashlanadi. Bir quduqning turli yillardagi o’lchovlari bir-biriga bog’liq, shuning uchun xatolar quduqlar bo’yicha guruhlab hisoblandi. Formula 4.3-§ da keltirilgan.
 
@@ -287,7 +285,7 @@ n_{zarur} = n_0 \left( \frac{2{,}8 \, SE_0}{\Delta} \right)^2
 
 formula bilan taxminan topiladi, bu yerda n₀ va SE₀ — hozirgi quduqlar soni va standart xato. Formula soddalashtirilgan, shuning uchun natija haqiqiy quduq ma’lumotlaridan 1 000 marta tasodifiy tanlab o’tkazilgan sinov hisobi (Monte Karlo usuli) bilan aniqlashtirildi.
 
-**Dasturiy ta’minot.** Barcha hisoblar Python tilida bajarildi: jadvallar bilan ishlash uchun pandas, statistik modellar uchun statsmodels, tendensiya testlari uchun pymannkendall, kriging uchun pykrige, fazoviy amallar uchun shapely va pyproj, tasvirlarni qayta ishlash uchun scikit-image kutubxonalari ishlatildi. Interaktiv xarita GIS Cloud platformasida shakllantirildi \[155\]. Hisob dasturlari va tekshirilgan ma’lumotlar saqlangan; ular bo’yicha natijalarni mustaqil takrorlash mumkin.
+**Dasturiy ta’minot.** Barcha hisoblar Python tilida bajarildi: jadvallar bilan ishlash uchun pandas, statistik modellar uchun statsmodels, Mann–Kendall mezoni uchun pymannkendall, kriging uchun pykrige, geometrik amallar va koordinatalarni almashtirish uchun shapely va pyproj, tasvirlarni qayta ishlash uchun scikit-image kutubxonalari ishlatildi. Interaktiv xarita GIS Cloud platformasida shakllantirildi \[155\]. Hisob dasturlari va tekshirilgan ma’lumotlar saqlangan; ular bo’yicha natijalarni mustaqil takrorlash mumkin.
 
 ## II bob bo’yicha xulosalar
 
