@@ -1040,7 +1040,7 @@ Ikki manba bir-biri bilan ham solishtirildi. 2009-yilda ikki manba yaxshi mos ke
 
 **Minerallashuvning sath va tarmoq bilan bogʻliqligi.** Quduqlar boʻyicha minerallashuv sath bilan kuchsiz bogʻlangan (ρ = −0,12…−0,16; ishonchli emas): sath sayoz joyda minerallashuv biroz yuqori. Kollektorgacha masofa, tarmoq zichligi va kanalgacha masofa bilan bogʻlanish umuman yoʻq. Minerallashuvning hududiy taqsimotini massivlar miqyosidagi gidrogeologik sharoit (sizot oqimining yoʻnalishi, suvli qatlam tarkibi, sizot suvining hududda turib qolish vaqti) belgilaydi \[57, 70\]. Tumanning gʻarbiy qismida minerallashuv yuqoriligi 3.3-§ dagi sathning umumiy yoʻnalishi bilan mos: sizot suvi shimoli-gʻarbiy qismda sayozroq va u yerda bugʻlanish orqali tuz toʻplanishi kuchliroq.
 
-**Shoʻrlanish xavfi.** Sath va minerallashuv birgalikda baholash uchun quduqlar ikki belgi boʻyicha guruhlandi: yozgi sath (2019–2025-yillar, iyul–avgust) va minerallashuv medianasi (2004–2010-yillar). Natijalar 38-ilovada keltirilgan.
+**Shoʻrlanish xavfi.** Sath va minerallashuv birgalikda baholash uchun quduqlar ikki belgi boʻyicha guruhlandi: yozgi sath (2019–2025-yillar, iyul–avgust) va minerallashuv medianasi (2004–2010-yillar). Davrlar turlicha olingan: sath tumanning hozirgi holatini koʻrsatishi va barcha 188 ta quduq kuzatilgan davrga tegishli boʻlishi kerak, minerallashuv esa yagona ishonchli davr boʻyicha olindi, chunki 2009–2025-yillar ichida ishonchli oʻlchovlar faqat 2009–2010-yillarda bor (35-ilova). Natijalar 38-ilovada keltirilgan.
 
 Yozgi sath 2,0 m dan sayoz va minerallashuv 1 g/l dan yuqori boʻlgan quduqlar 56 ta (50 foiz); shundan 29 tasida (26 foiz) yozgi sath 1,5 m dan ham sayoz. Bu quduqlar shoʻrlanish xavfi eng yuqori nuqtalar hisoblanadi. Ular massivlar boʻyicha notekis taqsimlangan (37-ilova): Mashʼal massivida 18 ta, Z.M.Bobur massivida 17 ta, Istiqlol massivida 11 ta, qolgan toʻrtta massivda jami 10 ta; xavfli quduqlarning 82 foizi uchta massivga toʻgʻri keladi. Bu 3.3-§ dagi ehtimollik xaritasiga mos: oʻsha uchta massivda yozda sath kritik chuqurlikdan sayoz boʻlish ehtimoli eng yuqori. Sath va minerallashuv boʻyicha alohida baholar bir xil massivlarni ajratadi.
 
@@ -1334,7 +1334,7 @@ Kuzatuv tarmogʻi boʻyicha (T-5 – T-9): sath chuqur hududlarda quduqlarni 5�
 
 Tizimni boshqarish boʻyicha (T-10 – T-15): taʼmir va nosozliklar daftarini yuritish, taʼmir navbatini kollektor holati va meliorativ xavf boʻyicha aniqlash, qoʻshni kollektorlarni birgalikda taʼmirlash va taʼmir turini oʻzan holatiga qarab tanlash, taʼmir rejasini monitoring bilan muvofiqlashtirish, ichki zovurlarni inventarizatsiya qilish va sugʻorish samaradorligini oshirish.
 
-**Ustuvor massivlar.** III bob va 4.1–4.4-§ koʻrsatkichlari massivlar boʻyicha birlashtirildi (4.3-jadval): meliorativ xavf (yozgi sayoz sath ehtimoli, shoʻrlanish xavfi, sathning oʻzgarishi), tarmoq holati va 2017–2020-yillardagi xarajatlar (2026-yil narxlarida). Xavf yuqori deb olindi, agar ehtimoli 0,3 dan katta maydon 50 foizdan ortiq yoki shoʻrlanish xavfli quduqlar 10 tadan koʻp boʻlsa. I guruh: xavf yuqori, tarmoq zaif yoki oʻrta; II guruh: xavf yuqori, tarmoq yaxshi; III guruh: xavf past; maʼlumotlarining yarmidan koʻpi yaroqsiz massiv alohida (monitoring) guruhda. Chegaralar oʻzgartirilganda (ehtimollik 25–65 foiz, quduqlar soni 4–10) va krigingning boshqa turlarida (29-ilova) ham guruhlar tarkibi oʻzgarmaydi. Kritik chuqurlik 2,0 m olinganda Paxtakor, U.Qoraboyev va M.Toʻjiboyev massivlari ehtimollik boʻyicha yuqori xavf chegarasidan oʻtadi, lekin shoʻrlanish xavfli quduqlar soni (1–4 ta) boʻyicha past qoladi.
+**Ustuvor massivlar.** III bob va 4.1–4.4-§ koʻrsatkichlari massivlar boʻyicha birlashtirildi (4.3-jadval): meliorativ xavf (yozgi sayoz sath ehtimoli, shoʻrlanish xavfi, sathning oʻzgarishi), tarmoq holati va 2017–2020-yillardagi xarajatlar (2026-yil narxlarida). Xavf yuqori deb olindi, agar ehtimoli 0,3 dan katta maydon 50 foizdan ortiq yoki shoʻrlanish xavfli quduqlar 10 tadan koʻp boʻlsa. I guruh: xavf yuqori, tarmoq zaif yoki oʻrta; II guruh: xavf yuqori, tarmoq yaxshi; III guruh: xavf past; maʼlumotlarining yarmidan koʻpi yaroqsiz massiv alohida (monitoring) guruhda. Chegaralar oʻzgartirilganda (ehtimollik 25–65 foiz, quduqlar soni 4–10) va krigingning boshqa turlarida (29-ilova) ham guruhlar tarkibi oʻzgarmaydi. Kritik chuqurlik 2,0 m olinganda Paxtakor, U.Qoraboyev va M.Toʻjiboyev massivlari ehtimollik boʻyicha yuqori xavf chegarasidan oʻtadi, lekin shoʻrlanish xavfli quduqlar soni (1–4 ta) boʻyicha past qoladi. Yozgi sath 2009–2025-yillar boʻyicha yoki minerallashuv faqat 2009–2010-yillar boʻyicha olinganda ham xavfli quduqlar eng koʻp Mashʼal, Z.M.Bobur va Istiqlol massivlarida qoladi (37-ilova). Faqat minerallashuv 2009–2010-yillar, sath 2019–2025-yillar boʻyicha olingan variantda Istiqlol massivida xavfli quduqlar 9 taga kamayadi va u chegaradan pastga tushadi; shuning uchun Istiqlolning I guruhdagi oʻrni boshqa massivlarnikidan kamroq ishonchli. Ikkala koʻrsatkich bir xil eski davrdan (2009-yil) olinsa, Z.M.Bobur massivida xavfli quduqlar 3 taga tushadi: bu massivdagi xavf 2019–2024-yillardagi sath koʻtarilishi bilan bogʻliq, shuning uchun sath hozirgi davr boʻyicha olinishi kerak.
 
 
 ::: {custom-style="Jadval-raqam"}
@@ -2379,6 +2379,18 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 | Jami | 111 | — | — | 1,27 | 1,25 | 1,32 | 56 | 29 |
 
 Izoh: minerallashuv — 2004–2010-yillar, yozgi sath — 2019–2025-yillar (iyul–avgust) boʻyicha.
+
+*Davr tanlashga sezgirlik.* Xavfli quduqlar — yozgi sath 2,0 m dan sayoz va minerallashuv medianasi 1 g/l dan yuqori.
+
+| Yozgi sath (iyul–avgust) | Minerallashuv | Xavfli quduqlar / jami | Mashʼal | Z.M.Bobur | Istiqlol | Paxtakor | M.Toʻjiboyev | U.Qoraboyev | T.Mirzayev |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2019–2025 (asosiy) | 2004–2010 | 56 / 111 | 18 | 17 | 11 | 4 | 4 | 1 | 1 |
+| 2009–2025 | 2004–2010 | 63 / 113 | 19 | 15 | 15 | 7 | 5 | 1 | 1 |
+| 2009–2025 | 2009–2010 | 56 / 104 | 19 | 11 | 13 | 8 | 3 | 1 | 1 |
+| 2019–2025 | 2009–2010 | 49 / 102 | 18 | 13 | 9 | 4 | 3 | 1 | 1 |
+| 2009 | 2009–2010 | 47 / 92 | 19 | 3 | 13 | 6 | 3 | 2 | 1 |
+
+Izoh: 2009–2025-yillar ichida ishonchli minerallashuv oʻlchovlari faqat 2009–2010-yillarda mavjud (35-ilova).
 
 ## 38-ilova
 
