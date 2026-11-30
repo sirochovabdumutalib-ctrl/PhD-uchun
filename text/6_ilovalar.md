@@ -747,7 +747,7 @@ Izoh: \* — bir kollektor bir necha massivdan o'tishi mumkin, shuning uchun mas
 |  | **Tizimni boshqarish** |  |
 | T-10 | Kollektor va zovurlar bo'yicha ta'mir va nosozliklar daftarini yuritish: sana, piketlar, ish turi, hajmi, xarajati, o'zan holati (o'simlik, loyqa qatlami) | Kadastrda faqat oxirgi ta'mir yili; ishonchlilik ko'rsatkichlarini hisoblab bo'lmaydi (4.1-§) |
 | T-11 | Ta'mir navbatini kollektor holati va massivning meliorativ xavfi bo'yicha aniqlash | Ta'mir yili yoshga, xarajatlar xavfga bog'liq emas (4.1, 4.4-§) |
-| T-12 | Qo'shni kichik kollektorlarni bitta shartnoma doirasida ta'mirlash; yengil tozalash va kapital ta'mirni o'zan holatiga qarab tanlash | Uchastka uzunligi ikki baravar oshganda narx 25 foiz kamayadi; o'simlik va loyqa o'tkazish qobiliyatini 29–61 foiz kamaytiradi (4.2, 4.4-§) |
+| T-12 | Qo'shni kichik kollektorlarni bitta shartnoma doirasida ta'mirlash; yengil tozalash va kapital ta'mirni o'zan holatiga qarab tanlash | Uchastka uzunligi ikki baravar oshganda narx taxminan 28 foiz kamayadi; o'simlik va loyqa o'tkazish qobiliyatini 29–61 foiz kamaytiradi (4.2, 4.4-§) |
 | T-13 | Ta'mir samarasini o'lchash uchun ta'mir rejasini monitoring bilan muvofiqlashtirish: har bir ta'mirlanadigan kollektor yonida va undan uzoqda juft quduqlar | Ta'sir guruhida atigi 36 ta quduq; aniqlanadigan eng kichik ta'sir 0,28 m (4.3-§) |
 | T-14 | Xo'jalik ichki zovurlarini inventarizatsiya qilish va ta'mir rejasiga kiritish | 64,7 foizida ta'mir qayd etilmagan (4.1-§) |
 | T-15 | Drenaj yuklamasini kamaytirish uchun sug'orish samaradorligini oshirish tadbirlarini ustuvor massivlarda qo'llash | Samaradorlik oshirilganda talab etiladigan drenaj moduli 2,5 baravar kamayadi (4.2-§) |
