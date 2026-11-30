@@ -60,7 +60,7 @@ R['near_far_trend'] = dict(n_near=len(near), n_far=len(far), med_near_cm=round(n
                            mwu_p=round(u.pvalue, 4), rank_biserial=round(1 - 2 * u.statistic / (len(near) * len(far)) * -1 - 1 + 0, 2) if False else round(2 * u.statistic / (len(near) * len(far)) - 1, 2))
 D = W.dropna(subset=['level_2019_2025_m']); R['level_rho'] = {k: dict(rho=round(stats.spearmanr(D[k], D.level_2019_2025_m)[0], 2), ci=fz(stats.spearmanr(D[k], D.level_2019_2025_m)[0], len(D)), n=len(D))
                                                             for k in ('dist_collector_m', 'collector_len_1km_m', 'dist_canal_m')}
-# --- D. 30-ilova regressiyalari: diagnostika
+# --- D. 31-ilova regressiyalari: diagnostika
 A = pd.read_csv('data/gw_annual.csv'); A['well'] = A.well_no.map(norm); W['z'] = W.well.map(A[A.z_m.notna()].groupby('well').z_m.last())
 Dm = W.dropna(subset=['level_2019_2025_m', 'z']).copy(); Dm['ldist'] = np.log10(Dm.dist_collector_m + 10); Dm['dens'] = Dm.collector_len_1km_m / 1000; Dm['lcan'] = np.log10(Dm.dist_canal_m + 10)
 R['regression'] = {}

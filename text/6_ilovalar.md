@@ -224,6 +224,13 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | Sath xaritasi | Variogramma, oddiy kriging, xarita aniqligini tekshirish (kross-validatsiya) | 3.3 |
 | Tarmoq bilan bog’liqlik | Spearman korrelyatsiyasi, ko’p omilli regressiya | 3.4 |
 | Ta’mir ta’siri | Ta’mirlangan va ta’mirlanmagan kollektorlar yonidagi quduqlarni ta’mirdan oldin va keyin solishtirish («farqlar farqi») | 4.3 |
+| Sakrash yili va qo’shni yillar bog’liqligi | Pettitt mezoni, Hamed–Rao tuzatishi | 3.2 |
+| Ko’p quduqni bir vaqtda tekshirish | Benjamini–Hochberg tuzatishi | 3.2 |
+| Sayoz sath ehtimoli | Kriging bahosi va xatosi bo’yicha kritik chuqurlikdan sayoz bo’lish ehtimoli | 3.3 |
+| Qo’shni quduqlar o’xshashligi | Moran indeksi, kataklar bo’yicha qayta tanlash, massiv ichida solishtirish | 3.4 |
+| Talab etiladigan drenaj moduli | FAO-56 usulida suv balansi | 4.2 |
+| Kollektorning o’tkazish qobiliyati | Manning formulasi | 4.2 |
+| Ta’mir yillari turlicha bo’lgan hol | Callaway–Sant’Anna usuli, ta’mirsiz kutiladigan sath bilan solishtirish | 4.3 |
 | Zarur quduqlar soni | Ta’sirni aniqlash ehtimoli hisobi (Monte Karlo) | 4.5 |
 
 ## 17-ilova
@@ -303,16 +310,42 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 
 ## 21-ilova
 
-*21-ilova. Doimiy kuzatilgan 79 ta quduq bo'yicha sizot suvining o'rtacha sathi, m*
+*21-ilova. 2025-yil bahori: ikki rasmiy manba (oylik hisobotlar va yillik jadval) ma'lumotlarini 2009–2024-yillarning shu oylari (mart–aprel) bilan solishtirish*
+
+| Yil | Quduqlar | Oltita o'n kunlikda qiymati bir xil quduqlar, % | Yaroqli quduqlar (doimiy kuzatilganlar) | O'rtacha sath, m | Mediana, m |
+| --- | --- | --- | --- | --- | --- |
+| 2009 | 121 | 22,3 | 90 | 1,63 | 1,53 |
+| 2011 | 137 | 23,4 | 97 | 1,57 | 1,45 |
+| 2012 | 133 | 31,6 | 89 | 1,75 | 1,62 |
+| 2014 | 135 | 27,4 | 92 | 1,69 | 1,57 |
+| 2015 | 134 | 19,4 | 98 | 1,75 | 1,72 |
+| 2016 | 125 | 19,2 | 91 | 1,75 | 1,66 |
+| 2018 | 188 | 16,5 | 95 | 1,96 | 1,95 |
+| 2019 | 188 | 16,5 | 98 | 1,87 | 1,84 |
+| 2020 | 141 | 0,0 | 92 | 2,04 | 1,90 |
+| 2021 | 188 | 12,8 | 100 | 2,20 | 2,06 |
+| 2022 | 188 | 12,8 | 99 | 1,99 | 1,88 |
+| 2023 | 188 | 14,9 | 98 | 2,04 | 1,98 |
+| 2024 | 188 | 13,8 | 97 | 2,09 | 2,00 |
+| 2025, oylik hisobotlar | 188 | 32,4 | 79 | 2,03 | 1,89 |
+| 2025, yillik jadval | 188 | 20,2 | 91 | 2,08 | 1,96 |
+
+Massivlar bo'yicha bahorgi sath medianasi, m (2023 / 2024 / 2025 oylik hisobotlar / 2025 yillik jadval): Z.M.Bobur 1,30 / 1,62 / 2,00 / 1,92; Istiqlol 1,58 / 1,74 / 1,78 / 1,57; M.To'jiboyev 2,05 / 2,09 / 1,84 / 1,93; Mash'al 1,97 / 1,86 / 1,88 / 1,84; Paxtakor 2,57 / 2,62 / 2,27 / 2,62; T.Mirzayev 1,89 / 1,95 / 1,88 / 1,79; U.Qoraboyev 2,82 / 2,92 / 2,24 / 2,33.
+
+Izoh: 2010, 2013 va 2017-yillar bo'yicha mustaqil kuzatuv ma'lumotlari mavjud emas. Doimiy kuzatilgan quduqlar — 14 yilning kamida 10 tasida yaroqli o'lchovi bor 101 ta quduq. Manba: meliorativ ekspeditsiyaning 2025-yil mart va aprel holatidagi oylik jadvallari va 2025-yil bo'yicha yillik jadvali; ikki manba quduqlar bo'yicha o'lchovlarning uchdan birida 0,3 m dan ko'p farq qiladi (3.1-§), tahlilda yillik jadval ishlatildi. Hisob: 61-skript (results/spring_2025.json).
+
+## 22-ilova
+
+*22-ilova. Doimiy kuzatilgan 79 ta quduq bo'yicha sizot suvining o'rtacha sathi, m*
 
 | Yil | 2009 | 2011 | 2012 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Yillik o'rtacha | 1,57 | 1,51 | 1,66 | 1,57 | 1,60 | 1,70 | 1,83 | 1,80 | 1,94 | 2,01 | 1,87 | 1,94 | 2,00 | 2,05 |
 | Iyul–avgust | 1,41 | 1,30 | 1,45 | 1,35 | 1,36 | 1,51 | 1,67 | 1,58 | 1,67 | 1,90 | 1,67 | 1,71 | 1,81 | 1,87 |
 
-## 22-ilova
+## 23-ilova
 
-*22-ilova. Quduqlar bo'yicha sizot suvi sathi o'zgarishining massivlardagi taqsimoti (kamida 8 yil ma'lumotli quduqlar)*
+*23-ilova. Quduqlar bo'yicha sizot suvi sathi o'zgarishining massivlardagi taqsimoti (kamida 8 yil ma'lumotli quduqlar)*
 
 | Massiv | Quduqlar soni | Sen qiyaligi medianasi, m/yil | Chuqurlashayotgan quduqlar ulushi, % | Ahamiyatli chuqurlashish (p < 0,05), quduq |
 | --- | --- | --- | --- | --- |
@@ -326,9 +359,9 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | Z.M.Bobur | 25 | −0,013 | 36 | 1 |
 | Jami | 163 | +0,025 | 72 | 60 |
 
-## 23-ilova
+## 24-ilova
 
-*23-ilova. Sizot suvi sathining massivlar bo'yicha mavsumiy ko'rsatkichlari (doimiy kuzatilgan quduqlar, 2009–2025-yillar o'rtachasi)*
+*24-ilova. Sizot suvi sathining massivlar bo'yicha mavsumiy ko'rsatkichlari (doimiy kuzatilgan quduqlar, 2009–2025-yillar o'rtachasi)*
 
 | Massiv | Eng sayoz sath, m | Eng sayoz davr | Eng chuqur sath, m | Eng chuqur davr | Amplituda, m |
 | --- | --- | --- | --- | --- | --- |
@@ -340,30 +373,30 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | U.Qoraboyev | 1,49 | iyul, 3-dekada | 2,29 | fevral, 2-dekada | 0,80 |
 | Z.M.Bobur | 1,48 | iyul, 3-dekada | 1,97 | fevral, 2-dekada | 0,49 |
 
-## 24-ilova
+## 25-ilova
 
-*24-ilova. Sizot suvi sathining massivlar bo'yicha yil ichidagi o'rtacha yo'li (doimiy kuzatilgan quduqlar, 36 dekada)*
+*25-ilova. Sizot suvi sathining massivlar bo'yicha yil ichidagi o'rtacha yo'li (doimiy kuzatilgan quduqlar, 36 dekada)*
 
 &#91;image: Sizot suvi sathining massivlar bo'yicha mavsumiy yo'li\]
 
-## 25-ilova
+## 26-ilova
 
-*25-ilova. Kriging uchun boshlang'ich ma'lumotlarning statistik tavsifi*
+*26-ilova. Kriging uchun boshlang'ich ma'lumotlarning statistik tavsifi*
 
 | Ko'rsatkich | Quduqlar soni | O'rtacha, m | Mediana, m | Standart og'ish, m | Asimmetriya | Asimmetriya (logarifm) | 1,5 m dan sayoz quduqlar soni | 2,0 m dan sayoz quduqlar ulushi, % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | O'rtacha yillik sath, 2019–2025 | 162 | 2,35 | 2,25 | 0,89 | +1,31 | +0,36 | 24 | 41 |
 | Iyul–avgust sathi, 2019–2025 | 161 | 2,10 | 1,97 | 0,82 | +1,47 | +0,36 | 39 | 54 |
 
-## 26-ilova
+## 27-ilova
 
-*26-ilova. Sizot suvi sathining (2019–2025-yillar o'rtachasi) variogrammalari: a — o'lchovlar bo'yicha variogramma va nazariy egri chiziqlar; b — to'rt yo'nalish bo'yicha variogrammalar*
+*27-ilova. Sizot suvi sathining (2019–2025-yillar o'rtachasi) variogrammalari: a — o'lchovlar bo'yicha variogramma va nazariy egri chiziqlar; b — to'rt yo'nalish bo'yicha variogrammalar*
 
 &#91;image: Sizot suvi sathining eksperimental va nazariy variogrammalari\]
 
-## 27-ilova
+## 28-ilova
 
-*27-ilova. Variogramma egri chiziqlarini solishtirish va xarita aniqligini tekshirish natijalari (o'rtacha yillik sath, n = 162)*
+*28-ilova. Variogramma egri chiziqlarini solishtirish va xarita aniqligini tekshirish natijalari (o'rtacha yillik sath, n = 162)*
 
 | Egri chiziq | Nagget, m² | Nagget / umumiy tarqoqlik | Ta'sir radiusi, km | O'rtacha xato (ME), m | O'rtacha kvadratik xato (RMSE), m | Standartlashtirilgan xato (RMSSE) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -372,9 +405,9 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | Gauss | 0,498 | 0,62 | 7,8 | −0,002 | 0,808 | 1,07 |
 | Eksponensial (avtomatik moslashtirish) | 0,029 | 0,04 | ≈ 18 | +0,005 | 0,793 | 1,85 |
 
-## 28-ilova
+## 29-ilova
 
-*28-ilova. Xaritalash usullarining aniqligini tekshirish natijalari*
+*29-ilova. Xaritalash usullarining aniqligini tekshirish natijalari*
 
 | Usul | O'rtacha yillik sath: RMSE, m | RMSSE | Iyul–avgust sathi: RMSE, m | RMSSE |
 | --- | --- | --- | --- | --- |
@@ -384,9 +417,9 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | Universal kriging (chiziqli trend) | 0,787 | 1,01 | 0,735 | 1,02 |
 | Regressiya-kriging (tarmoq ko'rsatkichlari) | 0,768 | 0,99 | 0,718 | 1,00 |
 
-## 29-ilova
+## 30-ilova
 
-*29-ilova. Yozgi sizot suvi sathining massivlar bo'yicha xarita ko'rsatkichlari*
+*30-ilova. Yozgi sizot suvi sathining massivlar bo'yicha xarita ko'rsatkichlari*
 
 | Massiv | Xarita bilan qoplangan maydon, % | Baholangan o'rtacha sath, m | Sathi 2,0 m dan sayoz maydon, % | Sayoz sath ehtimoli 0,3 dan katta maydon, % | Quduqlar: jami / 1,5 m dan sayoz | Standart xato, m |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,21 +446,21 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | Boshqa massivlar (oraliq) | 0–24 | 0–97 | 28–100 | 0–19 | 0–14 |
 | Sho'rlanish xavfli quduqlar | 29 | 56 | 73 | — | — |
 
-## 30-ilova
+## 31-ilova
 
-*30-ilova. Modelga kiritilgan quduqlar soni va nazorat quduqlaridagi baholash xatosi (40 ta takrorlash o'rtachasi va standart og'ishi). Raqamlar — qo'shni quduqlar orasidagi masofaning medianasi*
+*31-ilova. Modelga kiritilgan quduqlar soni va nazorat quduqlaridagi baholash xatosi (40 ta takrorlash o'rtachasi va standart og'ishi). Raqamlar — qo'shni quduqlar orasidagi masofaning medianasi*
 
 &#91;image: Kuzatuv tarmog'i zichligining kriging aniqligiga ta'siri\]
 
-## 31-ilova
+## 32-ilova
 
-*31-ilova. Sizot suvi sathining kollektorgacha masofaga bog'liqligi: a — o'rtacha sath va bo'linma regressiya chizig'i; b — qishki va yozgi sath (A — mavsumiy ko'tarilish); c — quduqlar bo'yicha Sen qiyaligining medianasi*
+*32-ilova. Sizot suvi sathining kollektorgacha masofaga bog'liqligi: a — o'rtacha sath va bo'linma regressiya chizig'i; b — qishki va yozgi sath (A — mavsumiy ko'tarilish); c — quduqlar bo'yicha Sen qiyaligining medianasi*
 
 &#91;image: Sizot suvi sathining kollektorgacha masofaga bog'liqligi\]
 
-## 32-ilova
+## 33-ilova
 
-*32-ilova. Sizot suvi sathining ko'p omilli regressiya modellari (n = 162)*
+*33-ilova. Sizot suvi sathining ko'p omilli regressiya modellari (n = 162)*
 
 | Omil | 1-model: koeffitsiyent | p | 2-model: koeffitsiyent | p |
 | --- | --- | --- | --- | --- |
@@ -437,11 +470,11 @@ Izoh: massivlar quduqlarning median balandligi o’sishi tartibida joylashtirilg
 | Mutlaq balandlik, m | +0,002 | 0,63 | +0,003 | 0,47 |
 | R² | 0,19 |  | 0,21 |  |
 
-Izoh: standart xatolar HC3 usulida. Qoldiqlar o'ngga qiyshiq (asimmetriya 1,1; Shapiro–Wilk p < 0,001), 2-modelda xatolar tarqoqligi notekis (Breusch–Pagan p = 0,018); VIF ≤ 1,11. Sath logarifmi bo'yicha modelda qoldiqlar normal taqsimotdan farq qilmaydi (p = 0,33) va kollektorgacha masofa koeffitsiyenti ahamiyatli qoladi (+0,30; 95 % ishonch oralig'i 0,20–0,40). Kuk masofasi 4/n dan katta 7–9 ta quduq chiqarilganda koeffitsiyentlar 24–25 foizga kamayadi va ahamiyatli qoladi.
+Izoh: standart xatolar HC3 usulida. Model xatolari o'ngga qiyshiq (asimmetriya 1,1; Shapiro–Wilk p < 0,001), 2-modelda xatolar tarqoqligi notekis (Breusch–Pagan p = 0,018); VIF ≤ 1,11. Sath logarifmi bo'yicha modelda xatolar normal taqsimotdan farq qilmaydi (p = 0,33) va kollektorgacha masofa koeffitsiyenti ahamiyatli qoladi (+0,30; 95 % ishonch oralig'i 0,20–0,40). Kuk masofasi 4/n dan katta 7–9 ta quduq chiqarilganda koeffitsiyentlar 24–25 foizga kamayadi va ahamiyatli qoladi.
 
-## 33-ilova
+## 34-ilova
 
-*33-ilova. Sath va tarmoq ko'rsatkichlari bog'lanishining massiv omilini hisobga olgan holda bahosi (n = 162)*
+*34-ilova. Sath va tarmoq ko'rsatkichlari bog'lanishining massiv omilini hisobga olgan holda bahosi (n = 162)*
 
 | Model | Koeffitsiyent | p | R² |
 | --- | --- | --- | --- |
@@ -453,7 +486,7 @@ Izoh: standart xatolar HC3 usulida. Qoldiqlar o'ngga qiyshiq (asimmetriya 1,1; S
 
 *Qo'shni quduqlar o'xshashligini hisobga olgan tekshiruv.* Moran I — eng yaqin 8 ta qo'shni bo'yicha, ahamiyatlilik 999 ta tasodifiy almashtirish bilan; ishonch oralig'i — 2×2 km kataklar bo'yicha blokli bootstrap (2 000 takror); klasterli p — kataklar bo'yicha klasterlangan standart xato bilan.
 
-| Bog'lanish | n | Spearman ρ | ρ ning 95 % blokli ishonch oralig'i | Qoldiqlarda Moran I (p) | Massiv omili bilan qoldiqlarda Moran I (p) | Qiyalik p: oddiy / klasterli |
+| Bog'lanish | n | Spearman ρ | ρ ning 95 % blokli ishonch oralig'i | Model xatolarida Moran I (p) | Massiv omili bilan model xatolarida Moran I (p) | Qiyalik p: oddiy / klasterli |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sath — kollektorgacha masofa | 162 | +0,42 | +0,28 … +0,54 | 0,08 (0,018) | +0,03 (0,104) | < 0,001 / < 0,001 |
 | Sath — tarmoq zichligi | 162 | −0,47 | −0,59 … −0,32 | 0,12 (0,005) | +0,03 (0,130) | < 0,001 / < 0,001 |
@@ -464,9 +497,9 @@ Izoh: standart xatolar HC3 usulida. Qoldiqlar o'ngga qiyshiq (asimmetriya 1,1; S
 
 Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tuzatishidan keyin (q < 0,05) U.Qoraboyev va M.To'jiboyev (q = 0,011) massivlaridagi bog'lanish ahamiyatli qoladi; Z.M.Bobur va Istiqlol massivlarida q = 0,090–0,092.
 
-## 34-ilova
+## 35-ilova
 
-*34-ilova. Kollektordan 500 m gacha masofadagi quduqlarda sizot suvi sathi kollektorning kadastr ko'rsatkichlari bo'yicha*
+*35-ilova. Kollektordan 500 m gacha masofadagi quduqlarda sizot suvi sathi kollektorning kadastr ko'rsatkichlari bo'yicha*
 
 | Guruh | Quduqlar soni | Kollektorlar soni | Yillik o'rtacha sath, m | Iyul–avgust sathi, m |
 | --- | --- | --- | --- | --- |
@@ -477,9 +510,9 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 | Drenaj moduli o'rta (0,71–1,48 l/(s·ga)) | 31 | — | 2,35 | 2,16 |
 | Drenaj moduli yuqori (1,54–10,2 l/(s·ga)) | 24 | — | 2,13 | 1,96 |
 
-## 35-ilova
+## 36-ilova
 
-*35-ilova. Minerallashuv qatorlarining tekshiruvi*
+*36-ilova. Minerallashuv qatorlarining tekshiruvi*
 
 | Davr | Holat | Baho |
 | --- | --- | --- |
@@ -491,9 +524,9 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 | 2023 | Barcha 188 ta quduqda bitta qiymat: 0,20 g/l | Yaroqsiz |
 | 2024 | Qiymatlar kam xilma-xil, mediana 0,20 g/l | Shubhali |
 
-## 36-ilova
+## 37-ilova
 
-*36-ilova. Sizot suvlari minerallashuvi sinflarining yillar bo'yicha ulushi, %*
+*37-ilova. Sizot suvlari minerallashuvi sinflarining yillar bo'yicha ulushi, %*
 
 | Yil | 1 g/l dan kam | 1–3 g/l | 3–5 g/l | 5 g/l va ortiq | Mediana, g/l |
 | --- | --- | --- | --- | --- | --- |
@@ -506,9 +539,9 @@ Massivlar ichidagi korrelyatsiyalar (yettita test) uchun Benjamini–Hochberg tu
 | 2010 | 26,3 | 64,0 | 9,8 | 0,0 | 1,35 |
 | 2004–2010 | 30,7 | 60,4 | 8,8 | 0,2 | — |
 
-## 37-ilova
+## 38-ilova
 
-*37-ilova. Sizot suvlari minerallashuvi va sho'rlanish xavfining massivlar bo'yicha ko'rsatkichlari*
+*38-ilova. Sizot suvlari minerallashuvi va sho'rlanish xavfining massivlar bo'yicha ko'rsatkichlari*
 
 | Massiv | Quduqlar soni | Minerallashuv medianasi, g/l | 3 g/l dan yuqori quduqlar, % | Aprel, g/l | Iyul, g/l | Oktabr, g/l | Xavfli quduqlar (yozgi sath < 2,0 m, minerallashuv ≥ 1 g/l) | Shundan yozgi sath < 1,5 m |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,11 +566,11 @@ Izoh: minerallashuv — 2004–2010-yillar, yozgi sath — 2019–2025-yillar (i
 | 2019–2025 | 2009–2010 | 49 / 102 | 18 | 13 | 9 | 4 | 3 | 1 | 1 |
 | 2009 | 2009–2010 | 47 / 92 | 19 | 3 | 13 | 6 | 3 | 2 | 1 |
 
-Izoh: 2009–2025-yillar ichida ishonchli minerallashuv o'lchovlari faqat 2009–2010-yillarda mavjud (35-ilova).
+Izoh: 2009–2025-yillar ichida ishonchli minerallashuv o'lchovlari faqat 2009–2010-yillarda mavjud (36-ilova).
 
-## 38-ilova
+## 39-ilova
 
-*38-ilova. Quduqlarning yozgi sath va minerallashuv bo'yicha taqsimoti (quduqlar soni, n = 111)*
+*39-ilova. Quduqlarning yozgi sath va minerallashuv bo'yicha taqsimoti (quduqlar soni, n = 111)*
 
 | Yozgi sath, m | 1 g/l dan kam | 1–3 g/l | 3 g/l va ortiq | Jami |
 | --- | --- | --- | --- | --- |
@@ -547,9 +580,45 @@ Izoh: 2009–2025-yillar ichida ishonchli minerallashuv o'lchovlari faqat 2009�
 | 3,0 va chuqur | 0 | 8 | 0 | 8 |
 | Jami | 25 | 82 | 4 | 111 |
 
-## 39-ilova
+## 40-ilova
 
-*39-ilova. Andijon viloyati tumanlarida monitoring ma'lumotlarining ishonchlilik ko'rsatkichlari, 2009–2023 va 2025-yillar*
+*40-ilova. Marhamat tumani xo'jaliklararo kollektorlaridan chiqqan suv va uning minerallashuvi (2025-yil) hamda suv-tuz balansi (2024–2025-yillar)*
+
+a) Tuman bo'yicha oylar kesimida
+
+| Oy | Yan | Fev | Mar | Apr | May | Iyn | Iyl | Avg | Sen | Okt | Noy | Dek | Yil |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sarf, m³/s | 4,58 | 4,87 | 5,88 | 7,01 | 5,63 | 7,05 | 6,62 | 7,54 | 6,79 | 7,96 | 8,73 | 7,45 | 6,67 |
+| Chiqqan suv, mln m³ | 12,26 | 11,79 | 15,74 | 18,17 | 15,62 | 18,27 | 17,74 | 20,19 | 17,49 | 21,31 | 22,63 | 19,95 | 211,16 |
+| Minerallashuv, g/l | 0,82 | 0,66 | 0,75 | 0,81 | 1,34 | 0,86 | 1,41 | 1,27 | 1,18 | 0,95 | 0,91 | 0,91 | 0,99 |
+
+b) Kollektorlar bo'yicha
+
+| Kollektor | Massiv | O'rtacha sarf, m³/s | Chiqqan suv, mln m³ | Minerallashuv, g/l (yillik) | Eng yuqori minerallashuv, g/l (oy) |
+| --- | --- | --- | --- | --- | --- |
+| Polvontosh | Mash'al | 0,70 | 22,22 | 1,40 | 2,70 (Iyl) |
+| G'arbiy | Paxtakor | 1,47 | 46,41 | 1,36 | 2,70 (Iyl) |
+| O'qchi | Z.M.Bobur | 1,22 | 38,28 | 0,75 | 0,91 (Iyn) |
+| Aravon | Z.M.Bobur | 0,67 | 21,06 | 0,72 | 0,89 (May) |
+| Beshtentak | Z.M.Bobur | 0,86 | 27,22 | 0,76 | 1,00 (Dek) |
+| Istiqlol GKK | Istiqlol | 3,89 | 122,90 | 0,95 | 1,13 (Dek) |
+
+v) Suv-tuz balansi (quruq qoldiq bo'yicha)
+
+| Yil | Olingan suv, mln m³ | Sug'orish suvi minerallashuvi, g/l | Kirgan tuz, ming t | Zovur oqimi, mln m³ | Zovur suvi minerallashuvi, g/l | Chiqqan tuz, ming t | Balans, ming t | Xlor balansi, ming t |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2024 | 143,33 | 0,40 | 57,33 | 98,18 | 0,75 | 73,64 | −16,30 | −1,68 |
+| 2025 | 147,31 | 0,52 | 76,60 | 118,50 | 0,99 | 87,37 | −10,77 | −1,95 |
+
+&#91;image: Zovur oqimi va minerallashuvi 2025\]
+
+g) a — tuman bo'yicha zovur oqimi, sug'oriladigan maydonga (17 965 ga) bo'lingan, va iyulda talab etiladigan drenaj moduli (o'rta samaradorlik, 4.1-jadval); b — kollektorlar suvining oylik minerallashuvi.
+
+Izoh: kollektorlar bo'yicha chiqqan suv yig'indisi (278,1 mln m³) tuman jamidan (211,2 mln m³) katta; hisobotda bu farq izohlanmagan. Suv-tuz balansida 2025-yil zovur oqimi 118,5 mln m³ deb olingan. Manba: Marhamat tuman meliorativ uchastkasi, «2025-yilda xo'jaliklararo kollektorlardan chiqqan suv miqdori va tarkibi bo'yicha ma'lumot» (17a-jadval) va «2024–2025-yillardagi suv-tuz muvozanati to'g'risida ma'lumot»; hisob: 64-skript (results/drainage_2025.json).
+
+## 41-ilova
+
+*41-ilova. Andijon viloyati tumanlarida monitoring ma'lumotlarining ishonchlilik ko'rsatkichlari, 2009–2023 va 2025-yillar*
 
 | Tuman | Quduqlar soni | Mustaqil ma'lumoti yo'q yillar | O'zgarmas qatorlar, quduq-yillarning %i | Yaroqli o'lchovlar, % | Yaxlit qiymatlar, % |
 | --- | --- | --- | --- | --- | --- |
@@ -571,9 +640,9 @@ Izoh: 2009–2025-yillar ichida ishonchli minerallashuv o'lchovlari faqat 2009�
 
 Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanlari bo'yicha 15 yillik, Buloqboshi tumani bo'yicha 14 yillik jadvallar mavjud. O'zgarmas qator — 6 tadan ortiq o'lchovi bo'lgan va kamida 30/36 qismi bir xil quduq-yil (2.4-§).
 
-## 40-ilova
+## 42-ilova
 
-*40-ilova. Andijon viloyati tumanlarida sizot suvi sathining asosiy ko'rsatkichlari*
+*42-ilova. Andijon viloyati tumanlarida sizot suvi sathining asosiy ko'rsatkichlari*
 
 | Tuman | Doimiy kuzatilgan quduqlar | Sen qiyaligi, sm/yil | p | Iyul–avgust sathi medianasi, m | Yozda 1,5 m dan sayoz quduqlar, % | Yozda 2,0 m dan sayoz quduqlar, % | Yil ichidagi tebranish, m |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,9 +661,9 @@ Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanl
 | Asaka | 27 | +6,3 | < 0,001 | 2,54 | 0,9 | 21,4 | 0,36 |
 | Paxtaobod | 25 | +8,3 | < 0,001 | 2,63 | 3,5 | 20,9 | 0,48 |
 
-## 41-ilova
+## 43-ilova
 
-*41-ilova. Drenaj tarmog'i ishonchliligi ko'rsatkichlari va ularni hisoblash uchun ma'lumotlarning mavjudligi*
+*43-ilova. Drenaj tarmog'i ishonchliligi ko'rsatkichlari va ularni hisoblash uchun ma'lumotlarning mavjudligi*
 
 | Ishonchlilik xossasi | Ko'rsatkich | Talab etiladigan ma'lumot | Meliorativ kadastrda mavjudligi |
 | --- | --- | --- | --- |
@@ -604,9 +673,9 @@ Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanl
 | Saqlanuvchanlik | — | — | Ochiq kollektorlar uchun qo'llanilmaydi |
 | Vazifaviy samaradorlik | Sizot suvi sathining me'yoriy chuqurlikda ushlanishi | Sath monitoringi | Mavjud (III bob) |
 
-## 42-ilova
+## 44-ilova
 
-*42-ilova. Kollektorlarning foydalanishga topshirilgan davri bo'yicha taqsimoti*
+*44-ilova. Kollektorlarning foydalanishga topshirilgan davri bo'yicha taqsimoti*
 
 | Davr | Kollektorlar soni | Uzunligi, km |
 | --- | --- | --- |
@@ -617,15 +686,15 @@ Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanl
 | 1970-yillar | 15 | 22,5 |
 | 1980-yillar | 3 | 6,0 |
 
-## 43-ilova
+## 45-ilova
 
-*43-ilova. Kollektorlar uzunligining taqsimoti: a — foydalanishga topshirilgan o'n yillik bo'yicha; b — oxirgi ta'mir yili bo'yicha; c — 1 km ta'mir narxining 2026-yil narxlaridagi taqsimoti (uzuq chiziq — mediana)*
+*45-ilova. Kollektorlar uzunligining taqsimoti: a — foydalanishga topshirilgan o'n yillik bo'yicha; b — oxirgi ta'mir yili bo'yicha; c — 1 km ta'mir narxining 2026-yil narxlaridagi taqsimoti (uzuq chiziq — mediana)*
 
 &#91;image: Kollektorlarning yoshi, ta'mir yillari va ta'mir narxi\]
 
-## 44-ilova
+## 46-ilova
 
-*44-ilova. Ichki zovurlarning tizimlar bo'yicha holati*
+*46-ilova. Ichki zovurlarning tizimlar bo'yicha holati*
 
 | Tizim | Zovurlar soni | Uzunligi, km | Ta'mir qayd etilmagan uzunlik ulushi |
 | --- | --- | --- | --- |
@@ -639,9 +708,9 @@ Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanl
 | Y.Oxunboboyev massivi | 12 | 20,1 | 100 % |
 | Xo'jaliklararo bo'rdoqichilik bazasi | 7 | 6,1 | 100 % |
 
-## 45-ilova
+## 47-ilova
 
-*45-ilova. Massivlar bo'yicha drenaj tarmog'ining ishonchlilik ko'rsatkichlari*
+*47-ilova. Massivlar bo'yicha drenaj tarmog'ining ishonchlilik ko'rsatkichlari*
 
 | Massiv | Sug'oriladigan maydon, ga | Kollektorlar, km | Kollektorlar, m/ga | Kollektorlarning o'rtacha yoshi, yil\* | Oxirgi ta'mirdan beri, yil\* | Ichki zovurlar, km | Ichki zovurlar, m/ga | Ta'mirsiz ichki zovurlar, % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,15 +725,15 @@ Izoh: 2024-yil bo'yicha viloyat jadvali mavjud emas; Bo'ston va Paxtaobod tumanl
 
 Izoh: \* — kadastrda nomi aniqlangan kollektor bo'laklari bo'yicha uzunlik bilan vaznlangan o'rtacha (massivdagi kollektorlar uzunligining 35–90 foizi). Markaziy zovur tizimi (52,8 km) va bo'rdoqichilik bazasi zovurlari (6,1 km) kadastrda massivlarga bog'lanmagan.
 
-## 46-ilova
+## 48-ilova
 
-*46-ilova. Massivlar bo'yicha: a — kollektorlar va ichki zovurlarning solishtirma uzunligi; b — ta'mir qayd etilmagan ichki zovurlar ulushi (to'q sariq, xoch bilan — 70 foizdan ortiq)*
+*48-ilova. Massivlar bo'yicha: a — kollektorlar va ichki zovurlarning solishtirma uzunligi; b — ta'mir qayd etilmagan ichki zovurlar ulushi (to'q sariq, xoch bilan — 70 foizdan ortiq)*
 
 &#91;image: Massivlar bo'yicha drenaj tarmog'ining solishtirma uzunligi va ichki zovurlar holati\]
 
-## 47-ilova
+## 49-ilova
 
-*47-ilova. Marhamat tumani bo'yicha oylik suv balansi tarkibiy qismlari, mm*
+*49-ilova. Marhamat tumani bo'yicha oylik suv balansi tarkibiy qismlari, mm*
 
 | Oy | Etalon bug'lanuvchanlik ET₀ | O'rtacha ekin koeffitsiyenti | Ekinlar bug'lanishi ETc | Yog'in | Samarali yog'in | Sof sug'orish talabi |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -678,15 +747,15 @@ Izoh: \* — kadastrda nomi aniqlangan kollektor bo'laklari bo'yicha uzunlik bil
 | Oktabr | 70 | 0,54 | 38 | 32 | 30 | 7 |
 | Yil bo'yicha | 1 185 | — | 719 | 323 | 306 | 524 |
 
-## 48-ilova
+## 50-ilova
 
-*48-ilova. a — oylik ekinlar bug'lanishi, samarali yog'in va sof sug'orish talabi; b — kollektorlarning kadastr bo'yicha solishtirma sarfi va iyuldagi talab etiladigan drenaj moduli (takroriy ekinlarsiz variant)*
+*50-ilova. a — oylik ekinlar bug'lanishi, samarali yog'in va sof sug'orish talabi; b — kollektorlarning kadastr bo'yicha solishtirma sarfi va iyuldagi talab etiladigan drenaj moduli (takroriy ekinlarsiz variant)*
 
 &#91;image: Suv balansi va talab etiladigan drenaj moduli\]
 
-## 49-ilova
+## 51-ilova
 
-*49-ilova. Namunaviy kollektor kesimining o'zan holatiga qarab o'tkazish qobiliyati*
+*51-ilova. Namunaviy kollektor kesimining o'zan holatiga qarab o'tkazish qobiliyati*
 
 | O'zan holati | g'adir-budurlik n | Loyqa qatlami, m | Q (i = 0,0005), m³/s | Q (i = 0,001), m³/s | Toza o'zanga nisbatan, % |
 | --- | --- | --- | --- | --- | --- |
@@ -695,9 +764,9 @@ Izoh: \* — kadastrda nomi aniqlangan kollektor bo'laklari bo'yicha uzunlik bil
 | O'simlik va loyqa | 0,035 | 0,3 | 1,28 | 1,81 | 58 |
 | Kuchli o'simlik va loyqa | 0,040 | 0,5 | 0,87 | 1,23 | 39 |
 
-## 50-ilova
+## 52-ilova
 
-*50-ilova. Kollektorlarni ta'mirlash xarajatlari yillar bo'yicha (kadastrdagi narxlarda va 2026-yil oktabr narxlarida)*
+*52-ilova. Kollektorlarni ta'mirlash xarajatlari yillar bo'yicha (kadastrdagi narxlarda va 2026-yil oktabr narxlarida)*
 
 | Yil | Kollektorlar soni | Ta'mirlangan uzunlik, km | Xarajat, mln so'm (kadastr) | O'rtacha narx, mln so'm/km (kadastr) | Qayta hisoblash koeffitsiyenti | Xarajat, mln so'm (2026-yil narxlarida) | O'rtacha narx, mln so'm/km (2026-yil narxlarida) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,9 +778,9 @@ Izoh: \* — kadastrda nomi aniqlangan kollektor bo'laklari bo'yicha uzunlik bil
 
 Izoh: qayta hisoblash iste'mol narxlari indeksi bo'yicha (4.4-§); ta'mir yili xarajati shu yilning o'rtacha narxlarida deb olingan.
 
-## 51-ilova
+## 53-ilova
 
-*51-ilova. Kollektorlar ta'mir xarajatlarining massivlar bo'yicha taqsimoti (2017–2020-yillar) va meliorativ xavf ko'rsatkichlari*
+*53-ilova. Kollektorlar ta'mir xarajatlarining massivlar bo'yicha taqsimoti (2017–2020-yillar) va meliorativ xavf ko'rsatkichlari*
 
 | Massiv | Sug'oriladigan maydon, ga | Ta'mirlangan kollektorlar\* | Xarajat, mln so'm (2026-yil narxlarida) | Xarajat, ming so'm/ga (2026-yil narxlarida) | Yozgi sayoz sath ehtimoli 0,3 dan katta maydon, % (3.3-§) | Sho'rlanish xavfli quduqlar (3.5-§) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -727,9 +796,9 @@ Izoh: qayta hisoblash iste'mol narxlari indeksi bo'yicha (4.4-§); ta'mir yili x
 
 Izoh: \* — bir kollektor bir necha massivdan o'tishi mumkin, shuning uchun massivlar bo'yicha sonlar yig'indisi jami sondan katta.
 
-## 52-ilova
+## 54-ilova
 
-*52-ilova. Amaliy tavsiyalar va ularning asosi*
+*54-ilova. Amaliy tavsiyalar va ularning asosi*
 
 | № | Tavsiya | Asos |
 | --- | --- | --- |
@@ -752,44 +821,6 @@ Izoh: \* — bir kollektor bir necha massivdan o'tishi mumkin, shuning uchun mas
 | T-14 | Xo'jalik ichki zovurlarini inventarizatsiya qilish va ta'mir rejasiga kiritish | 64,7 foizida ta'mir qayd etilmagan (4.1-§) |
 | T-15 | Drenaj yuklamasini kamaytirish uchun sug'orish samaradorligini oshirish tadbirlarini ustuvor massivlarda qo'llash | Samaradorlik oshirilganda talab etiladigan drenaj moduli 2,5 baravar kamayadi (4.2-§) |
 
-## 53-ilova
-
-*53-ilova. Ta'mir ta'sirini aniqlash ehtimoli (Monte Karlo sinov hisobi, har bir variant 1 000 takror, ikki tomonlama α = 0,05)*
-
-| Ta'sir / nazorat quduqlari | Standart xato, m | Δ = 0,10 m | Δ = 0,15 m | Δ = 0,20 m | Δ = 0,30 m |
-| --- | --- | --- | --- | --- | --- |
-| 36 / 49 (hozirgi) | 0,104 | 0,16 | 0,31 | 0,47 | 0,82 |
-| 60 / 49 | 0,085 | 0,22 | 0,42 | 0,66 | 0,94 |
-| 78 / 49 | 0,076 | 0,25 | 0,52 | 0,75 | 0,97 |
-| 78 / 78 | 0,073 | 0,26 | 0,52 | 0,78 | 0,98 |
-| 100 / 49 | 0,068 | 0,33 | 0,59 | 0,82 | 0,99 |
-| 100 / 100 | 0,065 | 0,33 | 0,67 | 0,87 | 0,99 |
-| 120 / 60 | 0,062 | 0,35 | 0,68 | 0,89 | 0,99 |
-| 150 / 100 | 0,055 | 0,43 | 0,78 | 0,96 | 1,00 |
-
-Izoh: jadvalda ta'sirni aniqlash ehtimoli (statistik quvvat) berilgan; Monte Karlo xatosi ±0,03 dan oshmaydi. Δ = 0 da (36 / 49) birinchi tur xato 0,050 (95 % oraliq 0,041–0,060). Simulyatsiya haqiqiy quduq qatorlarini qayta tanlashga asoslangan, shuning uchun ta'sir mahalliy va quduqlar mustaqil degan faraz saqlanadi.
-
-## 54-ilova
-
-*54-ilova. Asosiy kuzatishlarning boshqa mumkin bo'lgan sabablari, ularni ajratadigan belgilar va dalillar holati*
-
-| Kuzatish | Mumkin bo'lgan sabab | Ajratadigan belgi | Mavjud dalil (holat) | Keyingi tekshiruv |
-| --- | --- | --- | --- | --- |
-| Sathning 2016–2018-yillardagi pog'onali chuqurlashishi (0,33 m) | A. Hududiy suv ta'minoti va sug'orish rejimining o'zgarishi | Pog'ona suv olishning kamayishi bilan bir vaqtda va ko'p tumanlarda | 14 ta tumanning 13 tasida chuqurlashish (mos) | 2009–2025-yillar suv olish hajmlari bilan yillik regressiya |
-| | B. Kollektorlar ta'miri | Kollektor yaqinida kuchliroq chuqurlashish | Uzoqdagi quduqlarda tezroq; ta'mirdan keyin chuqurlashish aniqlanmadi (qarshi, lekin quduqlar kam) | Bosqichma-bosqich ta'mir va juft quduqlar |
-| | C. 2018-yilda o'lchash tartibining o'zgarishi | Pog'ona barcha quduqlarda bir yilda, mavsumiy yo'l shakli o'zgaradi | Doimiy kuzatilgan quduqlarda ham pog'ona bor (A va C ni ajratmaydi) | Kuzatuvchi jurnallari, nazorat o'lchovlari |
-| | D. Yog'in va bug'lanish anomaliyasi | Pog'ona iqlim anomaliyasi bilan bir vaqtda | Tekshirilmagan: faqat ko'p yillik normalar mavjud | 2009–2025-yillar meteorologik qatorlari |
-| Kollektorga yaqin joyda sath sayozroq | A. Teskari bog'liqlik: kollektorlar zax joylarga qurilgan | Bog'lanish qurilishdan oldin ham bo'lgan; massiv ichida saqlanadi | Massiv ichida saqlanadi; relyef kuchsiz (mos) | Qurilishgacha bo'lgan xaritalar va arxiv o'lchovlari |
-| | B. Loyqa bosgan kollektor sathni ko'taradi | Ta'mirdan keyin kollektor yaqinida sath chuqurlashadi | Chuqurlashish aniqlanmadi (zaif qarshi dalil) | Ta'mir oldidan va keyin o'zan holati va sarf o'lchovi |
-| Z.M.Bobur massivida 2019–2024-yillarda sathning ko'tarilishi | A. Drenaj quvvatining yetishmasligi | Ko'tarilish sug'orish mavsumida kuchliroq | Qishda −0,15 m (−0,43 … +0,14), yozda −0,04 m (−0,24 … +0,17): noaniq | Massiv kollektorlarining oxiridagi sarf, o'zan ko'rigi |
-| | B. Sug'oriladigan maydon yoki ekin tarkibining o'zgarishi | Ko'tarilish yer foydalanish o'zgarishi bilan bir vaqtda | Tekshirilmagan | Masofadan zondlash (o'simlik indekslari), kontur jadvallari |
-| | C. Kuzatuv tarmog'i tarkibining o'zgarishi | Bir xil quduqlarda ko'tarilish yo'q | Doimiy kuzatilgan quduqlarda ham 2019–2024-yillarda ko'tarilish bor; butun davr bo'yicha o'zgarish ishonchli emas (p = 0,13): qisman istisno qilingan | — |
-| Yil bo'yi o'zgarmas qatorlar | A. Quruq quduqda shartli qiymat yozilishi | O'zgarmas qator quduq tubigacha zaxira kichik bo'lganda | Zaxira 0,5 m dan kam: 49 %, 1,0–1,5 m: 5 %; OR = 0,37 / m (mos) | Quduqlarni chuqurlashtirish va natijani kuzatish |
-| | B. Kuzatuvchining hisobot amaliyoti | O'zgarmas qatorlar zaxiradan qat'i nazar to'planadi | Zaxira 2 m dan katta quduqlarda ham 15 % (qisman) | Kuzatuvchilar bo'yicha tahlil |
-
-Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta sabab bir vaqtda ta'sir qilishi mumkin. Tekshiruvlar: 57-skript (results/hypothesis_checks.json).
-
-
 ## 55-ilova
 
 *55-ilova. Dissertatsiya natijalari va tumanga topshirilgan tavsiyanoma \[173\] muvofiqligi*
@@ -809,33 +840,7 @@ Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta saba
 
 ## 56-ilova
 
-*56-ilova. 2025-yil bahori: ikki rasmiy manba (oylik hisobotlar va yillik jadval) ma'lumotlarini 2009–2024-yillarning shu oylari (mart–aprel) bilan solishtirish*
-
-| Yil | Quduqlar | Oltita o'n kunlikda qiymati bir xil quduqlar, % | Yaroqli quduqlar (doimiy kuzatilganlar) | O'rtacha sath, m | Mediana, m |
-| --- | --- | --- | --- | --- | --- |
-| 2009 | 121 | 22,3 | 90 | 1,63 | 1,53 |
-| 2011 | 137 | 23,4 | 97 | 1,57 | 1,45 |
-| 2012 | 133 | 31,6 | 89 | 1,75 | 1,62 |
-| 2014 | 135 | 27,4 | 92 | 1,69 | 1,57 |
-| 2015 | 134 | 19,4 | 98 | 1,75 | 1,72 |
-| 2016 | 125 | 19,2 | 91 | 1,75 | 1,66 |
-| 2018 | 188 | 16,5 | 95 | 1,96 | 1,95 |
-| 2019 | 188 | 16,5 | 98 | 1,87 | 1,84 |
-| 2020 | 141 | 0,0 | 92 | 2,04 | 1,90 |
-| 2021 | 188 | 12,8 | 100 | 2,20 | 2,06 |
-| 2022 | 188 | 12,8 | 99 | 1,99 | 1,88 |
-| 2023 | 188 | 14,9 | 98 | 2,04 | 1,98 |
-| 2024 | 188 | 13,8 | 97 | 2,09 | 2,00 |
-| 2025, oylik hisobotlar | 188 | 32,4 | 79 | 2,03 | 1,89 |
-| 2025, yillik jadval | 188 | 20,2 | 91 | 2,08 | 1,96 |
-
-Massivlar bo'yicha bahorgi sath medianasi, m (2023 / 2024 / 2025 oylik hisobotlar / 2025 yillik jadval): Z.M.Bobur 1,30 / 1,62 / 2,00 / 1,92; Istiqlol 1,58 / 1,74 / 1,78 / 1,57; M.To'jiboyev 2,05 / 2,09 / 1,84 / 1,93; Mash'al 1,97 / 1,86 / 1,88 / 1,84; Paxtakor 2,57 / 2,62 / 2,27 / 2,62; T.Mirzayev 1,89 / 1,95 / 1,88 / 1,79; U.Qoraboyev 2,82 / 2,92 / 2,24 / 2,33.
-
-Izoh: 2010, 2013 va 2017-yillar bo'yicha mustaqil kuzatuv ma'lumotlari mavjud emas. Doimiy kuzatilgan quduqlar — 14 yilning kamida 10 tasida yaroqli o'lchovi bor 101 ta quduq. Manba: meliorativ ekspeditsiyaning 2025-yil mart va aprel holatidagi oylik jadvallari va 2025-yil bo'yicha yillik jadvali; ikki manba quduqlar bo'yicha o'lchovlarning uchdan birida 0,3 m dan ko'p farq qiladi (3.1-§), tahlilda yillik jadval ishlatildi. Hisob: 61-skript (results/spring_2025.json).
-
-## 57-ilova
-
-*57-ilova. Tavsiyanoma \[173\]: qisqartmalar va massivlarning asosiy tavsifi*
+*56-ilova. Tavsiyanoma \[173\]: qisqartmalar va massivlarning asosiy tavsifi*
 
 a) Qisqartmalar
 
@@ -876,33 +881,33 @@ b) Massivlarning asosiy tavsifi (tavsiyanoma, 1.1-jadval)
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 58-ilova
+## 57-ilova
 
-*58-ilova. Marhamat tumani qishloq xo'jaligining sxematik xaritasi (massivlar chegaralari)*
+*57-ilova. Marhamat tumani qishloq xo'jaligining sxematik xaritasi (massivlar chegaralari)*
 
 &#91;image: Marhamat tumani qishloq xo'jaligining sxematik xaritasi\]
 
 Manba: Marhamat tumani qishloq xo'jaligi sxematik xaritasi (meliorativ ekspeditsiya); xaritadagi yozuvlar asl holida (kirill yozuvida) berilgan.
 
-## 59-ilova
+## 58-ilova
 
-*59-ilova. Tavsiyanoma \[173\]: Marhamat tumani relyefi, irrigatsiya va drenaj tarmog'i*
+*58-ilova. Tavsiyanoma \[173\]: Marhamat tumani relyefi, irrigatsiya va drenaj tarmog'i*
 
 &#91;image: Tavsiyanoma: relyef, irrigatsiya va drenaj tarmog'i\]
 
 Manba: tavsiyanoma \[173\], 1-rasm; yozuvlar asl holida (kirill yozuvida) berilgan.
 
-## 60-ilova
+## 59-ilova
 
-*60-ilova. Tavsiyanoma \[173\]: tuproqlarning sho'rlanishi (a), eroziyasi va toshloqligi (b)*
+*59-ilova. Tavsiyanoma \[173\]: tuproqlarning sho'rlanishi (a), eroziyasi va toshloqligi (b)*
 
 &#91;image: Tavsiyanoma: tuproqlarning sho'rlanishi, eroziyasi va toshloqligi\]
 
 Manba: tavsiyanoma \[173\], 2-rasm (tuproq-bonitet xaritasi asosida); yozuvlar asl holida (kirill yozuvida) berilgan.
 
-## 61-ilova
+## 60-ilova
 
-*61-ilova. Tavsiyanoma \[173\]: sug'oriladigan yerlarning meliorativ holati, 2014–2025-yillar*
+*60-ilova. Tavsiyanoma \[173\]: sug'oriladigan yerlarning meliorativ holati, 2014–2025-yillar*
 
 &#91;image: Tavsiyanoma: meliorativ holat toifalari va minerallashgan sizot suvli yerlar\]
 
@@ -923,17 +928,17 @@ v) Massivlar kesimida meliorativ holat, 2023 → 2024 (tavsiyanoma, 3.1-jadval)
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 62-ilova
+## 61-ilova
 
-*62-ilova. Tavsiyanoma \[173\]: sizot suvi sathi 2 m dan sayoz (a) va minerallashuvi 3 g/l dan yuqori (b) yerlar ulushi, vegetatsiya davri, 2024-yil*
+*61-ilova. Tavsiyanoma \[173\]: sizot suvi sathi 2 m dan sayoz (a) va minerallashuvi 3 g/l dan yuqori (b) yerlar ulushi, vegetatsiya davri, 2024-yil*
 
 &#91;image: Tavsiyanoma: sayoz va minerallashgan sizot suvli yerlar ulushi\]
 
 Manba: tavsiyanoma \[173\], 4-rasm; yozuvlar asl holida (kirill yozuvida) berilgan.
 
-## 63-ilova
+## 62-ilova
 
-*63-ilova. Tavsiyanoma \[173\]: agroiqlim ko'rsatkichlari (NASA POWER, 2001–2023-yillar o'rtachasi)*
+*62-ilova. Tavsiyanoma \[173\]: agroiqlim ko'rsatkichlari (NASA POWER, 2001–2023-yillar o'rtachasi)*
 
 | Ko'rsatkich | Qiymati | Bahosi |
 | --- | --- | --- |
@@ -949,9 +954,9 @@ Manba: tavsiyanoma \[173\], 4-rasm; yozuvlar asl holida (kirill yozuvida) berilg
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 64-ilova
+## 63-ilova
 
-*64-ilova. Tavsiyanoma \[173\]: massivlarni baholash ko'rsatkichlari va integral bahosi (2024)*
+*63-ilova. Tavsiyanoma \[173\]: massivlarni baholash ko'rsatkichlari va integral bahosi (2024)*
 
 a) Ko'rsatkichlar va ularning chegaralari (tavsiyanoma, 2.1-jadval)
 
@@ -983,17 +988,17 @@ Jami ball bo'yicha sinflar: 14–16 — yaxshi, 8–13 — qoniqarli, 0–7 — 
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 65-ilova
+## 64-ilova
 
-*65-ilova. Tavsiyanoma \[173\]: massivlarning integral bahosi (a) va maqbul meliorativ rejimi (b)*
+*64-ilova. Tavsiyanoma \[173\]: massivlarning integral bahosi (a) va maqbul meliorativ rejimi (b)*
 
 &#91;image: Tavsiyanoma: integral baho va maqbul meliorativ rejim\]
 
 Manba: tavsiyanoma \[173\], 5-rasm; yozuvlar asl holida (kirill yozuvida) berilgan.
 
-## 66-ilova
+## 65-ilova
 
-*66-ilova. Tavsiyanoma \[173\]: Marhamat tumaniga olingan sug'orish suvi*
+*65-ilova. Tavsiyanoma \[173\]: Marhamat tumaniga olingan sug'orish suvi*
 
 a) Yillar bo'yicha olingan suv (tavsiyanoma, 5.1-jadval)
 
@@ -1031,17 +1036,17 @@ v) Gektariga berilgan suv va ekinlarning sug'orish me'yorlari, m³/ga (tavsiyano
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 67-ilova
+## 66-ilova
 
-*67-ilova. Marhamat tumaniga olingan sug'orish suvi (a) va gektariga olingan suv (b), 2014–2025-yillar*
+*66-ilova. Marhamat tumaniga olingan sug'orish suvi (a) va gektariga olingan suv (b), 2014–2025-yillar*
 
 &#91;image: Tumanga olingan sug'orish suvi\]
 
-Manba: tavsiyanoma \[173\], 6-rasm; 66-ilovadagi sonlar bo'yicha lotin yozuvida qayta chizilgan.
+Manba: tavsiyanoma \[173\], 6-rasm; 65-ilovadagi sonlar bo'yicha lotin yozuvida qayta chizilgan.
 
-## 68-ilova
+## 67-ilova
 
-*68-ilova. Tavsiyanoma \[173\]: kollektor-drenaj oqimi, suv minerallashuvi va suv-tuz balansi*
+*67-ilova. Tavsiyanoma \[173\]: kollektor-drenaj oqimi, suv minerallashuvi va suv-tuz balansi*
 
 a) Kollektor-drenaj oqimi va suv minerallashuvi (tavsiyanoma, 5.4-jadval)
 
@@ -1073,17 +1078,17 @@ b) Suv-tuz balansi, quruq qoldiq bo'yicha (tavsiyanoma, 5.5-jadval)
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 69-ilova
+## 68-ilova
 
-*69-ilova. Zovur oqimining olingan suvga nisbati (a), sug'orish va zovur suvining minerallashuvi hamda tuz balansi (b)*
+*68-ilova. Zovur oqimining olingan suvga nisbati (a), sug'orish va zovur suvining minerallashuvi hamda tuz balansi (b)*
 
 &#91;image: Zovur oqimi va tuz balansi\]
 
-Manba: tavsiyanoma \[173\], 7-rasm; 68-ilovadagi sonlar bo'yicha lotin yozuvida qayta chizilgan.
+Manba: tavsiyanoma \[173\], 7-rasm; 67-ilovadagi sonlar bo'yicha lotin yozuvida qayta chizilgan.
 
-## 70-ilova
+## 69-ilova
 
-*70-ilova. Tavsiyanoma \[173\]: maqbul meliorativ rejim va sug'orish me'yorlari*
+*69-ilova. Tavsiyanoma \[173\]: maqbul meliorativ rejim va sug'orish me'yorlari*
 
 a) Vegetatsiya davrida sizot suvi sathining maqbul va kritik chuqurligi, o'rta qumoqli tuproqlar (tavsiyanoma, 6.1-jadval)
 
@@ -1120,9 +1125,9 @@ v) Massivlar bo'yicha maqbul meliorativ rejim (tavsiyanoma, 6.3-jadval)
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 71-ilova
+## 70-ilova
 
-*71-ilova. Tavsiyanoma \[173\]: massivlar bo'yicha tadbirlar rejasi*
+*70-ilova. Tavsiyanoma \[173\]: massivlar bo'yicha tadbirlar rejasi*
 
 | Navbat | Massiv | Tadbir | Kutiladigan natija | Muddat |
 | --- | --- | --- | --- | --- |
@@ -1141,17 +1146,17 @@ Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, so
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 72-ilova
+## 71-ilova
 
-*72-ilova. Istiqlol massividagi ZKD-6-2 zovurini tozalash (a) va yopiq-yotiq zovur qudug'idagi beton ishlari (b), 11.11.2026*
+*71-ilova. Istiqlol massividagi ZKD-6-2 zovurini tozalash (a) va yopiq-yotiq zovur qudug'idagi beton ishlari (b), 11.11.2026*
 
 &#91;image: Istiqlol massividagi ZKD-6-2 zovurini tozalash\]
 
 Manba: tavsiyanoma \[173\], 9-rasm (dala kuzatuvi). Tozalash samarasi №76, №67 va №32a kuzatuv quduqlarida 2027-yil vegetatsiya davridagi sathni 2024–2026-yillar bilan solishtirib baholanadi (4.5-§).
 
-## 73-ilova
+## 72-ilova
 
-*73-ilova. Tavsiyanoma \[173\]: Andijon viloyatining asosiy meliorativ ko'rsatkichlari va suv yetkazib berish*
+*72-ilova. Tavsiyanoma \[173\]: Andijon viloyatining asosiy meliorativ ko'rsatkichlari va suv yetkazib berish*
 
 a) Asosiy meliorativ ko'rsatkichlar, 2025-yil (tavsiyanoma, 8.1-jadval)
 
@@ -1177,46 +1182,47 @@ b) Sug'orishga olingan va iste'molchiga yetkazilgan suv, mln m³ (tavsiyanoma, 8
 
 Manba: tavsiyanoma \[173\]; matni kirill yozuvidan lotin yozuviga o'girilgan, sonlar o'zgartirilmagan.
 
-## 74-ilova
+## 73-ilova
 
-*74-ilova. Andijon viloyati tumanlarida berilgan sug'orish suvining me'yorga nisbati*
+*73-ilova. Andijon viloyati tumanlarida berilgan sug'orish suvining me'yorga nisbati*
 
 &#91;image: Viloyat tumanlarida suvning me'yorga nisbati\]
 
 Manba: tavsiyanoma \[173\], 8-rasm; lotin yozuvida qayta chizilgan.
 
+## 74-ilova
+
+*74-ilova. Ta'mir ta'sirini aniqlash ehtimoli (Monte Karlo sinov hisobi, har bir variant 1 000 takror, ikki tomonlama α = 0,05)*
+
+| Ta'sir / nazorat quduqlari | Standart xato, m | Δ = 0,10 m | Δ = 0,15 m | Δ = 0,20 m | Δ = 0,30 m |
+| --- | --- | --- | --- | --- | --- |
+| 36 / 49 (hozirgi) | 0,104 | 0,16 | 0,31 | 0,47 | 0,82 |
+| 60 / 49 | 0,085 | 0,22 | 0,42 | 0,66 | 0,94 |
+| 78 / 49 | 0,076 | 0,25 | 0,52 | 0,75 | 0,97 |
+| 78 / 78 | 0,073 | 0,26 | 0,52 | 0,78 | 0,98 |
+| 100 / 49 | 0,068 | 0,33 | 0,59 | 0,82 | 0,99 |
+| 100 / 100 | 0,065 | 0,33 | 0,67 | 0,87 | 0,99 |
+| 120 / 60 | 0,062 | 0,35 | 0,68 | 0,89 | 0,99 |
+| 150 / 100 | 0,055 | 0,43 | 0,78 | 0,96 | 1,00 |
+
+Izoh: jadvalda ta'sirni aniqlash ehtimoli (statistik quvvat) berilgan; Monte Karlo xatosi ±0,03 dan oshmaydi. Δ = 0 da (36 / 49) birinchi tur xato 0,050 (95 % oraliq 0,041–0,060). Simulyatsiya haqiqiy quduq qatorlarini qayta tanlashga asoslangan, shuning uchun ta'sir mahalliy va quduqlar mustaqil degan faraz saqlanadi.
+
 ## 75-ilova
 
-*75-ilova. Marhamat tumani xo'jaliklararo kollektorlaridan chiqqan suv va uning minerallashuvi (2025-yil) hamda suv-tuz balansi (2024–2025-yillar)*
+*75-ilova. Asosiy kuzatishlarning boshqa mumkin bo'lgan sabablari, ularni ajratadigan belgilar va dalillar holati*
 
-a) Tuman bo'yicha oylar kesimida
+| Kuzatish | Mumkin bo'lgan sabab | Ajratadigan belgi | Mavjud dalil (holat) | Keyingi tekshiruv |
+| --- | --- | --- | --- | --- |
+| Sathning 2016–2018-yillardagi pog'onali chuqurlashishi (0,33 m) | A. Hududiy suv ta'minoti va sug'orish rejimining o'zgarishi | Pog'ona suv olishning kamayishi bilan bir vaqtda va ko'p tumanlarda | 14 ta tumanning 13 tasida chuqurlashish (mos) | 2009–2025-yillar suv olish hajmlari bilan yillik regressiya |
+| | B. Kollektorlar ta'miri | Kollektor yaqinida kuchliroq chuqurlashish | Uzoqdagi quduqlarda tezroq; ta'mirdan keyin chuqurlashish aniqlanmadi (qarshi, lekin quduqlar kam) | Bosqichma-bosqich ta'mir va juft quduqlar |
+| | C. 2018-yilda o'lchash tartibining o'zgarishi | Pog'ona barcha quduqlarda bir yilda, mavsumiy yo'l shakli o'zgaradi | Doimiy kuzatilgan quduqlarda ham pog'ona bor (A va C ni ajratmaydi) | Kuzatuvchi jurnallari, nazorat o'lchovlari |
+| | D. Yog'in va bug'lanish anomaliyasi | Pog'ona iqlim anomaliyasi bilan bir vaqtda | Tekshirilmagan: faqat ko'p yillik normalar mavjud | 2009–2025-yillar meteorologik qatorlari |
+| Kollektorga yaqin joyda sath sayozroq | A. Teskari bog'liqlik: kollektorlar zax joylarga qurilgan | Bog'lanish qurilishdan oldin ham bo'lgan; massiv ichida saqlanadi | Massiv ichida saqlanadi; relyef kuchsiz (mos) | Qurilishgacha bo'lgan xaritalar va arxiv o'lchovlari |
+| | B. Loyqa bosgan kollektor sathni ko'taradi | Ta'mirdan keyin kollektor yaqinida sath chuqurlashadi | Chuqurlashish aniqlanmadi (zaif qarshi dalil) | Ta'mir oldidan va keyin o'zan holati va sarf o'lchovi |
+| Z.M.Bobur massivida 2019–2024-yillarda sathning ko'tarilishi | A. Drenaj quvvatining yetishmasligi | Ko'tarilish sug'orish mavsumida kuchliroq | Qishda −0,15 m (−0,43 … +0,14), yozda −0,04 m (−0,24 … +0,17): noaniq | Massiv kollektorlarining oxiridagi sarf, o'zan ko'rigi |
+| | B. Sug'oriladigan maydon yoki ekin tarkibining o'zgarishi | Ko'tarilish yer foydalanish o'zgarishi bilan bir vaqtda | Tekshirilmagan | Masofadan zondlash (o'simlik indekslari), kontur jadvallari |
+| | C. Kuzatuv tarmog'i tarkibining o'zgarishi | Bir xil quduqlarda ko'tarilish yo'q | Doimiy kuzatilgan quduqlarda ham 2019–2024-yillarda ko'tarilish bor; butun davr bo'yicha o'zgarish ishonchli emas (p = 0,13): qisman istisno qilingan | — |
+| Yil bo'yi o'zgarmas qatorlar | A. Quruq quduqda shartli qiymat yozilishi | O'zgarmas qator quduq tubigacha zaxira kichik bo'lganda | Zaxira 0,5 m dan kam: 49 %, 1,0–1,5 m: 5 %; OR = 0,37 / m (mos) | Quduqlarni chuqurlashtirish va natijani kuzatish |
+| | B. Kuzatuvchining hisobot amaliyoti | O'zgarmas qatorlar zaxiradan qat'i nazar to'planadi | Zaxira 2 m dan katta quduqlarda ham 15 % (qisman) | Kuzatuvchilar bo'yicha tahlil |
 
-| Oy | Yan | Fev | Mar | Apr | May | Iyn | Iyl | Avg | Sen | Okt | Noy | Dek | Yil |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sarf, m³/s | 4,58 | 4,87 | 5,88 | 7,01 | 5,63 | 7,05 | 6,62 | 7,54 | 6,79 | 7,96 | 8,73 | 7,45 | 6,67 |
-| Chiqqan suv, mln m³ | 12,26 | 11,79 | 15,74 | 18,17 | 15,62 | 18,27 | 17,74 | 20,19 | 17,49 | 21,31 | 22,63 | 19,95 | 211,16 |
-| Minerallashuv, g/l | 0,82 | 0,66 | 0,75 | 0,81 | 1,34 | 0,86 | 1,41 | 1,27 | 1,18 | 0,95 | 0,91 | 0,91 | 0,99 |
-
-b) Kollektorlar bo'yicha
-
-| Kollektor | Massiv | O'rtacha sarf, m³/s | Chiqqan suv, mln m³ | Minerallashuv, g/l (yillik) | Eng yuqori minerallashuv, g/l (oy) |
-| --- | --- | --- | --- | --- | --- |
-| Polvontosh | Mash'al | 0,70 | 22,22 | 1,40 | 2,70 (Iyl) |
-| G'arbiy | Paxtakor | 1,47 | 46,41 | 1,36 | 2,70 (Iyl) |
-| O'qchi | Z.M.Bobur | 1,22 | 38,28 | 0,75 | 0,91 (Iyn) |
-| Aravon | Z.M.Bobur | 0,67 | 21,06 | 0,72 | 0,89 (May) |
-| Beshtentak | Z.M.Bobur | 0,86 | 27,22 | 0,76 | 1,00 (Dek) |
-| Istiqlol GKK | Istiqlol | 3,89 | 122,90 | 0,95 | 1,13 (Dek) |
-
-v) Suv-tuz balansi (quruq qoldiq bo'yicha)
-
-| Yil | Olingan suv, mln m³ | Sug'orish suvi minerallashuvi, g/l | Kirgan tuz, ming t | Zovur oqimi, mln m³ | Zovur suvi minerallashuvi, g/l | Chiqqan tuz, ming t | Balans, ming t | Xlor balansi, ming t |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2024 | 143,33 | 0,40 | 57,33 | 98,18 | 0,75 | 73,64 | −16,30 | −1,68 |
-| 2025 | 147,31 | 0,52 | 76,60 | 118,50 | 0,99 | 87,37 | −10,77 | −1,95 |
-
-&#91;image: Zovur oqimi va minerallashuvi 2025\]
-
-g) a — tuman bo'yicha zovur oqimi, sug'oriladigan maydonga (17 965 ga) bo'lingan, va iyulda talab etiladigan drenaj moduli (o'rta samaradorlik, 4.1-jadval); b — kollektorlar suvining oylik minerallashuvi.
-
-Izoh: kollektorlar bo'yicha chiqqan suv yig'indisi (278,1 mln m³) tuman jamidan (211,2 mln m³) katta; hisobotda bu farq izohlanmagan. Suv-tuz balansida 2025-yil zovur oqimi 118,5 mln m³ deb olingan. Manba: Marhamat tuman meliorativ uchastkasi, «2025-yilda xo'jaliklararo kollektorlardan chiqqan suv miqdori va tarkibi bo'yicha ma'lumot» (17a-jadval) va «2024–2025-yillardagi suv-tuz muvozanati to'g'risida ma'lumot»; hisob: 64-skript (results/drainage_2025.json).
+Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta sabab bir vaqtda ta'sir qilishi mumkin. Tekshiruvlar: 57-skript (results/hypothesis_checks.json).

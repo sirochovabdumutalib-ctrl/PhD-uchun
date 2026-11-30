@@ -73,7 +73,7 @@ h2 = [Line2D([], [], marker='^', ls='', mfc='#d7301f', mec='#1a1a1a', mew=.45, m
       Line2D([], [], color='#1b4f8a', lw=1.5, path_effects=[pe.Stroke(linewidth=2.4, foreground='white'), pe.Normal()],
              label=f'T-9, T-10: holati va sarfini tekshirish —\nq < {T2:.2f} l/(s·ga) kollektorlar ({low.nm.nunique()})'.replace('0.', '0,')),
       Patch(fc='white', ec='#7a5195', hatch='////', lw=.4, label='T-14: ichki zovurlarni inventarizatsiya —\ntaʼmirsiz ulush ≥ 70 % massivlar')]
-legend_box(lg2, h2, title='Birinchi navbatdagi chora-tadbirlar (52-ilova)', loc='upper left', bbox_to_anchor=(0, 1), fs=5.3, borderaxespad=0)
+legend_box(lg2, h2, title='Birinchi navbatdagi chora-tadbirlar (54-ilova)', loc='upper left', bbox_to_anchor=(0, 1), fs=5.3, borderaxespad=0)
 fig.text(.35 / FW, .1 / FH, 'Proyeksiya: WGS 84 / UTM 43N. Manbalar: 4.3-jadval; shoʻrlanish xavfi — 3.5-§ (yozgi sath < 2,0 m va ≥ 1 g/l); zaxira — 3.1-§; kollektorlar sarfi — 4.2-§ '
          '\n(tranzit kollektorlarsiz, kadastr nomi aniqlanganlari); ichki zovurlar — 4.1-§. Asos: Copernicus GLO-30 relyef soyasi.', fontsize=5.0, color='#555', ha='left', va='bottom')
 rep = export(fig, 'figures/map8_priority', provenance={

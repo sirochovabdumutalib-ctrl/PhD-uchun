@@ -67,7 +67,7 @@ body = [finish(t) for t in texts]
 has_app = files[-1].endswith('6_ilovalar.md')
 for t in (body[:-1] if has_app else body): parts += [PB, t]
 parts += [PB, refs_md]
-if has_app: parts += [PB, body[-1]]
+if has_app: parts += [PB, re.sub(r'\n(?=## (?!1-ilova\n)\d+-ilova\n)', lambda m: '\n' + PB + '\n', body[-1])]  # har bir ilova yangi betdan (1-ilova ILOVALAR sarlavhasi bilan bir betda)
 parts[0] = FL.typo(parts[0])
 open('out/dissertatsiya.md', 'w', encoding='utf-8').write(eqnum('\n\n'.join(parts)))
 # --- andoza (reference.docx)
