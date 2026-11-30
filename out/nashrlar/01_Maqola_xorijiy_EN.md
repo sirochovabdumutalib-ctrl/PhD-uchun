@@ -3,7 +3,7 @@ title: "Hidden defects in groundwater-level monitoring data bias trend estimates
 subtitle: "Draft manuscript — for the author's revision before submission"
 ---
 
-**Authors:** Abdumutalib Sirochov^1^, \[co-authors to be agreed\]
+**Authors:** Abdumutalib Sirochov^1^, \[co-authors to be agreed, e.g. Anvarjon Karabayev^1^\]
 
 ^1^ Andijan Institute of Agriculture and Agrotechnologies, Andijan, Uzbekistan. Corresponding author: \[e-mail\]
 
@@ -21,7 +21,7 @@ Studies in the region have used these data to map groundwater depth and salinity
 
 Two features of shallow-well networks make checking essential. First, when the water table falls below the well bottom, the true level cannot be measured; the record is censored and, if entered as a number, biases the mean towards shallower levels (Helsel, 2005). Second, wells are added, deepened or abandoned over time, so the network mean changes even when the water table does not.
 
-This study asks three questions: (1) how much of a typical district monitoring record passes simple physical checks; (2) whether defects are random or concentrated where the water table is deep; and (3) how much unscreened data distort the estimated long-term change of the water table.
+In a previous paper we proposed an algorithm that detects values carried over between reporting periods by means of a uniqueness index (Karabayev and Sirochov, 2026). Here we address other defect types that the uniqueness index does not capture — within-year constant records, censoring at the well bottom and changes in network composition — and quantify their effect on trend estimates. This study asks three questions: (1) how much of a typical district monitoring record passes simple physical checks; (2) whether defects are random or concentrated where the water table is deep; and (3) how much unscreened data distort the estimated long-term change of the water table.
 
 # 2. Study area and data
 
@@ -160,6 +160,8 @@ Helsel, D.R., 2005. Nondetects and Data Analysis: Statistics for Censored Enviro
 Helsel, D.R., Hirsch, R.M., 1992. Statistical Methods in Water Resources. Elsevier, Amsterdam.
 
 Ibrakhimov, M., Khamzina, A., Forkutsa, I., et al., 2007. Groundwater table and salinity: spatial and temporal distribution and influence on soil salinization in Khorezm region (Uzbekistan, Aral Sea Basin). Irrigation and Drainage Systems 21, 219–236. https://doi.org/10.1007/s10795-007-9033-3
+
+Karabayev, A., Sirochov, A., 2026. Algorithm for automatic control of the reliability of land reclamation monitoring data. Mashinasozlik ilmiy-texnika jurnali [Machine Building Scientific and Technical Journal] 2, 105–111 (in Uzbek).
 
 Kendall, M.G., 1975. Rank Correlation Methods, 4th ed. Charles Griffin, London.
 
