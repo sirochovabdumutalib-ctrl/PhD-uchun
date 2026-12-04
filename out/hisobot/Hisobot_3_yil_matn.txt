@@ -1,0 +1,267 @@
+# KIRISH
+
+O'zbekiston Respublikasi Prezidentining 2020-yil 10-iyuldagi PF-6024-son «O'zbekiston Respublikasi suv xo'jaligini rivojlantirishning 2020–2030-yillarga mo'ljallangan konsepsiyasini tasdiqlash to'g'risida»gi Farmonida sug'oriladigan yerlarning meliorativ holatini yaxshilash, suv xo'jaligi obyektlarining ishonchli ishlashini ta'minlash hamda sohaga raqamli texnologiyalarni keng joriy etish vazifalari belgilangan. Konsepsiyada respublikada yerlarning meliorativ holatini yaxshilash uchun umumiy uzunligi 142,9 ming km bo'lgan kollektor-drenaj tarmog'idan foydalanilayotgani qayd etilgan. 2017-yil 27-noyabrdagi PQ-3405-son qarorida ham irrigatsiyani rivojlantirish va sug'oriladigan yerlarning meliorativ holatini yaxshilash bo'yicha davlat dasturi tasdiqlangan.
+
+Sug'oriladigan yerlarda sizot suvi sathining ko'tarilishi va uning minerallashuvi ortishi tuproqning ikkilamchi sho'rlanishiga va zax bosishiga olib keladi. Natijada tuproq unumdorligi pasayadi, ekinlar hosildorligi kamayadi. FAO ma'lumotlariga ko'ra dunyoda sho'rlangan tuproqlar maydoni 1 381 mln gektarni tashkil etadi, sug'oriladigan maydonlarning taxminan 10 foizi sho'rlanishdan zarar ko'rgan. Bunga qarshi asosiy chora kollektor-drenaj tizimlaridir: ular ildiz qatlamidan ortiqcha suv va tuzni chiqarib, sizot suvi sathini xavfsiz chuqurlikda ushlab turadi.
+
+Respublikamizdagi kollektor-drenaj tizimlarining ko'pchiligi o'tgan asrning o'rtalarida qurilgan. Ularni ishchi holatda saqlash uchun har yili tozalash va ta'mirlash ishlari olib boriladi, bunga katta mablag' sarflanadi. Biroq ta'mir natijasi odatda bajarilgan ish hajmi, ya'ni necha kilometr kollektor tozalangani bilan o'lchanadi. Ta'mirdan keyin sizot suvi sathi qanday o'zgargani deyarli baholanmaydi. Meliorativ holat esa kuzatuv quduqlari ma'lumotlari bo'yicha baholanadi, lekin bu ma'lumotlarning o'zi qanchalik to'g'ri ekani tekshirilmaydi.
+
+Andijon viloyati Marhamat tumanida bu masala yaqqol ko'rinadi. Tumandagi davlat hisobidagi 90 ta kollektorning uzunlik bo'yicha 90 foizi 50 yildan ortiq xizmat qilgan. 2017–2020-yillarda kollektorlarni ta'mirlashga 2026-yil narxlarida 48,2 mlrd so'm sarflangan. Shu bilan birga tumanda drenaj tarmog'ining raqamli xaritasi yo'q edi, monitoring ma'lumotlarining esa bir qismi haqiqiy o'lchovni aks ettirmaydi.
+
+Geoaxborot texnologiyalari (GAT) meliorativ tizim to'g'risidagi barcha ma'lumotlarni — kollektorlar, kanallar, kuzatuv quduqlari, massivlar va ularning ko'rsatkichlarini — bitta raqamli xaritada birlashtirish imkonini beradi. Bunday baza asosida sizot suvi sathini drenaj tarmog'i bilan bog'lash, xavfli hududlarni ajratish va ta'mir mablag'larini to'g'ri yo'naltirish mumkin. Shu sababli dissertatsiya ishi GAT texnologiyalari asosida meliorativ tizimlar samaradorligi va ishonchliligini ta'minlash masalasiga bag'ishlandi.
+
+Ushbu hisobotda tayanch doktoranturada o'qish davrida dissertatsiya mavzusi bo'yicha amalga oshirilgan ishlar, olingan natijalar, chop etilgan ilmiy ishlar va himoyagacha bajariladigan ishlar bayon etilgan.
+
+# I-BOB. ILMIY TADQIQOT MASALASINING QO'YILISHI
+
+## 1.1-§. Tadqiqotning maqsadi va vazifalari
+
+Tadqiqotning maqsadi GAT texnologiyalari asosida meliorativ monitoring ma'lumotlarining ishonchliligini baholash, sizot suvlari sathining hududlar va yillar bo'yicha o'zgarishini va uning drenaj tarmog'iga bog'liqligini aniqlash, kollektor-drenaj tizimining ishonchliligi va ta'mir samarasini baholash hamda shu asosda meliorativ tizimlar samaradorligi va ishonchliligini ta'minlash bo'yicha tavsiyalar ishlab chiqishdan iborat.
+
+Qo'yilgan maqsadga erishish uchun quyidagi vazifalar belgilandi:
+
+1. Meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullarini tahlil qilish va hal etilmagan masalalarni aniqlash.
+
+2. Mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash.
+
+3. Monitoring ma'lumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv ma'lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish.
+
+4. Tekshirilgan ma'lumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar bo'yicha o'zgarishini aniqlash, sayoz sath va sho'rlanish xavfi yuqori hududlarni ajratish.
+
+5. Sizot suvi sathining drenaj tarmog'i, sug'orish kanallari va relyefga bog'liqligini har bir quduq bo'yicha baholash.
+
+6. Tizim elementlarining ishonchlilik ko'rsatkichlarini aniqlash, talab etiladigan drenaj modulini suv balansi bo'yicha hisoblash va kadastrdagi ko'rsatkichlar bilan solishtirish.
+
+7. Kollektor ta'mirining sizot sathiga ta'sirini, ta'mirning haqiqiy narxini va xarajatlarning massivlar bo'yicha taqsimotini baholash.
+
+8. Monitoring tizimini takomillashtirish, ta'mir samarasini o'lchash va mablag'larni birinchi navbatdagi massivlarga yo'naltirish bo'yicha tavsiyalar ishlab chiqish.
+
+## 1.2-§. Tadqiqot obyekti, predmeti va usullari
+
+Tadqiqotning obyekti Andijon viloyati Marhamat tumani sug'oriladigan yerlarining meliorativ tizimi hisoblanadi. U umumiy uzunligi 265,8 km bo'lgan 90 ta kollektor, 370,7 km uzunlikdagi 332 ta xo'jalik ichki zovuri va sakkizta massivdagi 188 ta kuzatuv qudug'idan iborat. Natijalarni solishtirish uchun Andijon viloyatining 14 ta tumanidagi 1 973 ta kuzatuv qudug'i ma'lumotlari ham olindi.
+
+Tadqiqotning predmeti monitoring ma'lumotlarining ishonchliligi, sizot suvlari sathi va minerallashuvining hududlar va yillar bo'yicha o'zgarishi, ularning drenaj tarmog'iga bog'liqligi hamda tizim ishonchliligi va ta'mir samarasini baholash usullaridir.
+
+Tadqiqotda quyidagi usullar qo'llanildi:
+
+- GAT tahlili: xaritalarni koordinataga bog'lash, drenaj tarmog'ini xaritadan raqamlash, massiv chegaralarini tiklash, quduqlardan kollektor va kanallargacha masofani hisoblash;
+
+- geostatistika: variogramma va kriging, xarita aniqligini tekshirish, sathning kritik chuqurlikdan sayoz bo'lish ehtimoli xaritalari;
+
+- matematik statistika: Mann–Kendall va Pettitt mezonlari, Sen qiyaligi, korrelyatsiya va regressiya tahlili;
+
+- ta'mirdan oldingi va keyingi sathni ta'mirlangan va ta'mirlanmagan kollektorlar yonidagi quduqlarda solishtirish usuli;
+
+- FAO-56 usulida suv balansi va Manning formulasi bo'yicha gidravlik hisob.
+
+Hisoblar Python dasturlash tilida yozilgan dasturlar yordamida bajarildi, xaritalar QGIS va GIS Cloud geoaxborot platformasida tuzildi. Barcha hisoblar takrorlanadigan qilib saqlangan: yangi yil ma'lumotlari qo'shilganda ular qayta bajarilishi mumkin.
+
+## 1.3-§. Mavzu bo'yicha adabiyotlar tahlili
+
+Tadqiqotning dastlabki bosqichida mavzu bo'yicha o'zbek, rus va ingliz tillaridagi adabiyotlar o'rganildi. Dissertatsiyaning foydalanilgan adabiyotlar ro'yxatiga 139 ta manba kiritildi.
+
+Sug'oriladigan yerlarni drenajlash nazariyasi va hisob usullari A.N.Kostyakov, S.F.Averyanov, I.P.Aydarov, A.I.Golovanov ishlarida ishlab chiqilgan. Xorijda drenajlar orasidagi masofani hisoblash va drenaj tizimlarini loyihalash masalalari S.B.Hooghoudt, L.F.Ernst, H.P.Ritzema, L.K.Smedema va W.F.Vlotman tomonidan o'rganilgan. O'zbekiston sharoitida zax qochirish melioratsiyasi X.A.Ahmedov, meliorativ monitoring va kadastrni yuritish R.Q.Ikromov, F.A.Barayev va boshqa olimlar ishlarida bayon etilgan.
+
+Geoaxborot tizimlarining nazariy asoslari P.A.Burrough, R.A.McDonnell, geostatistik modellashtirish usullari G.Matheron, P.Goovaerts, R.Webster va M.A.Oliver tomonidan ishlab chiqilgan. Markaziy Osiyo sharoitida sizot suvlari rejimi va tuproq sho'rlanishini GAT yordamida baholash M.Ibrakhimov, A.Akramxonov, Sh.Kenjabayev tadqiqotlarida amalga oshirilgan. Xorazm viloyati Kulavat kanali tizimi misolida yerlarning meliorativ holatini GAT va atrof-muhit ko'rsatkichlari asosida baholash usuli taklif etilgan.
+
+Adabiyotlar tahlili shuni ko'rsatdiki, bu tadqiqotlarda meliorativ tizimlarni loyihalash nazariyasi va sizot suvlarini xaritalash usullari chuqur ishlangan. Biroq quyidagi masalalar yetarlicha o'rganilmagan:
+
+- ko'p yillik monitoring ma'lumotlarining ishonchliligini baholash;
+
+- drenaj tarmog'ining raqamli xaritasi bo'lmagan hududlar uchun GAT bazasini tiklash;
+
+- sizot suvi sathining drenaj tarmog'iga bog'liqligini har bir quduq bo'yicha aniqlash;
+
+- kollektor ta'mirining samarasini monitoring ma'lumotlari bilan o'lchash.
+
+Dissertatsiya tadqiqoti aynan shu to'rt masalani hal etishga qaratildi. Adabiyotlar tahlili natijalari dissertatsiyaning I bobida bayon etilgan.
+
+# II-BOB. TADQIQOT OBYEKTI HAQIDAGI MA'LUMOTLAR VA ULARNI TAHLIL ETISH
+
+## 2.1-§. Tadqiqot obyekti haqida ma'lumotlar
+
+Marhamat tumani Andijon viloyatining janubiy qismida, Farg'ona vodiysining sharqiy chekkasida joylashgan. Tumanning maydoni 321 km², aholisi 2025-yil holatiga 197,8 ming kishi. Tuman hududi janubdan shimolga qiyalangan: balandlik 504 m dan 1 276 m gacha, o'rtacha 607 m. Tumanning joylashuvi va meliorativ tizimi 1-rasmda ko'rsatilgan.
+
+IMG map1_location.png|15.5|1-rasm. Tadqiqot hududining joylashuvi, massivlari va meliorativ tizimi
+
+Sug'oriladigan yerlar sakkizta massivga bo'lingan: Z.M.Bobur, Mash'al, Istiqlol, Paxtakor, M.To'jiboyev, T.Mirzayev, U.Qoraboyev va Y.Oxunboboyev. Meliorativ monitoring, kadastr va ekin joylashtirish ma'lumotlari shu massivlar kesimida yuritiladi.
+
+Tuman iqlimi keskin kontinental, qurg'oqchil. Andijon meteostansiyasi ma'lumotlari bo'yicha yillik yog'in 323 mm, bug'lanuvchanlik esa 1 185 mm, ya'ni yog'indan 3,7 baravar ko'p. Yog'inning 65 foizi noyabr–aprelda yog'adi, aprel–sentabrdagi vegetatsiya davrida yog'in atigi 126 mm. Shuning uchun ekinlarning suvga talabi deyarli butunlay sug'orish hisobiga qoplanadi.
+
+Tuman hududidan Aravonsoy daryosi hamda Shahrixonsoy, Karkidon va Janubiy Farg'ona kanallari o'tadi. Sug'orish asosan egatlab o'tkaziladi, bunda suvning bir qismi pastga sizib, sizot suvlariga qo'shiladi. Monitoring ma'lumotlari buni yaqqol ko'rsatadi: sizot suvi sathi yog'in eng ko'p bo'lgan bahorda emas, aksincha sug'orish eng jadal kechadigan iyul–avgustda eng sayoz bo'ladi. Demak, sizot suvlarining asosiy to'yinish manbai sug'orish suvidir.
+
+Andijon viloyati meliorativ ekspeditsiyasining kadastriga ko'ra tumanda 621,1 km ochiq va 91,7 km yopiq-yotiq kollektor-drenaj tarmog'i mavjud (1-jadval). Tumanning o'ziga xos xususiyati shundaki, 14 ta magistral kollektor O'zbekiston va Qirg'iziston hududidan o'tadi; ularning umumiy uzunligi 36,3 km, shundan O'zbekiston hududida atigi 6,7 km.
+
+TABLE 1-jadval. Marhamat tumani kollektor-drenaj tarmog'ining tarkibi (kadastr, 2021-yil 1-yanvar)
+Tarmoq turi|Soni|Uzunligi, km|Hisobida
+Magistral kollektorlar|15|41,8|Davlat
+Tumanlararo kollektorlar|3|21,5|Davlat
+Xo'jaliklararo kollektorlar|72|202,5|Davlat
+Xo'jalik ichki zovurlari|330|355,3|Suv iste'molchilari uyushmalari
+Ochiq tarmoq, jami|420|621,1|
+Yopiq-yotiq drenaj|14|91,7|Davlat va uyushmalar
+END
+
+Davlat hisobidagi 90 ta kollektorning umumiy uzunligi 265,8 km, xizmat ko'rsatish maydoni 11 079 ga. Kollektorlar o'lchami bo'yicha keskin farq qiladi: ularning yarmi 2,1 km dan qisqa, 10 km dan uzunlari faqat bitta — G'arbiy Qoraqo'rg'on kollektori (12,5 km). Tarmoqda jami 455 ta gidrotexnik inshoot qayd etilgan, lekin ulardan suv o'lchash inshootlari atigi oltita. Demak, kollektorlardagi oqim muntazam o'lchanmaydi va tarmoq ishini amalda faqat sizot suvi sathi orqali baholash mumkin.
+
+Kadastrda tuman bo'yicha 188 ta kuzatuv qudug'ining pasporti bor. Ularning 120 tasi (64 foiz) 2013–2016-yillarda polietilen quvurdan qurilgan. Quduqlar sayoz: chuqurlik medianasi 3,2 m, faqat 26 tasi 4 m dan chuqur. Sizot suvi quduq tubidan pastga tushganda quduq quriydi va haqiqiy sathni o'lchab bo'lmaydi. Bu holat keyingi tahlilda muhim ahamiyatga ega bo'ldi.
+
+Tadqiqotning dastlabki bosqichida U.Qoraboyev massivida dala tadqiqotlari ham o'tkazildi: tuproqning fizik-kimyoviy holatini aniqlash uchun tuproqning turli qatlamlaridan namunalar olinib, laboratoriyaga topshirildi, namuna olingan nuqtalarning koordinatalari GAT yordamida aniqlandi.
+
+## 2.2-§. To'plangan ma'lumotlar va GAT bazasini yaratish
+
+Tadqiqot davomida quyidagi ma'lumotlar to'plandi:
+
+- Andijon viloyati meliorativ ekspeditsiyasining Marhamat tumani bo'yicha meliorativ kadastri (kollektorlar, ichki zovurlar, yopiq drenaj, inshootlar va kuzatuv quduqlari ro'yxatlari);
+
+- 2009–2025-yillardagi kuzatuv quduqlari bo'yicha sizot suvi sathining o'n kunlik o'lchovlari (80 636 ta o'lchov);
+
+- sizot suvlari minerallashuvi bo'yicha 1999–2015-yillar jadvallari;
+
+- meliorativ ekspeditsiyaning 2024-yil 1-aprel holatiga tuzilgan sizot suvi sathi va minerallashuvi xaritalari;
+
+- kuzatuv quduqlarining koordinatalari jadvali;
+
+- kollektorlar ta'miri bo'yicha xarajatlar ma'lumotlari;
+
+- 2025-yilda o'lchangan zovur oqimi ma'lumotlari;
+
+- Andijon viloyatining 14 ta tumani bo'yicha kuzatuv jadvallari (1 973 ta quduq, 914 169 ta o'lchov).
+
+Tadqiqotni boshlashda tumanning drenaj tarmog'i raqamli xaritasi yo'q edi. Kadastr yozuvlarida joylashuv berilmagan, xaritalar esa koordinatasiz rasm ko'rinishida edi. Faqat kuzatuv quduqlari jadvalida haqiqiy koordinatalar bor. Shuning uchun GAT bazasini yaratishning quyidagi usuli ishlab chiqildi: quduqlar ham jadvalda (koordinatasi bilan), ham xaritada (raqami bilan) bor, demak ularni tayanch nuqta qilib, xaritani koordinataga bog'lash mumkin.
+
+Xaritadagi kuzatuv quduqlari belgilari rangi bo'yicha avtomatik aniqlandi va ularga eng yaqin yozuv quduq raqami sifatida biriktirildi. Raqami koordinatalar jadvalidagi raqamga mos kelgan 181 ta quduq orqali xarita koordinataga bog'landi. Bog'lash xatosi o'rtacha 1,9 m ni tashkil etdi, nuqtalarning 91 foizida xato 5 m dan kichik.
+
+So'ngra xaritadagi kollektorlar (yashil chiziq) va kanallar (ko'k chiziq) ajratilib, raqamlandi. Natijada 214,6 km kollektor va 170,9 km sug'orish kanali raqamli chiziqqa aylantirildi. Xaritadagi kollektor nomlari kadastr bilan solishtirilib, 60 ta kollektorga kadastr ma'lumotlari (qurilgan yili, ta'mir yili, sarfi, xizmat maydoni) biriktirildi. Massiv chegaralari xaritadagi uzuq-yuluq chiziqlar va quduqlarning massivga tegishliligi asosida tiklandi.
+
+Natijada beshta qatlamdan iborat GAT bazasi yaratildi (2-rasm): kuzatuv quduqlari (202 ta nuqta), kollektorlar (332 ta bo'lak), sug'orish kanallari (426 ta bo'lak), massivlar (8 ta) va tuman chegarasi. Ularga relyef qatlami sifatida Copernicus GLO-30 raqamli relyef modeli qo'shildi. Massivlar va kuzatuv quduqlari qatlamlari GIS Cloud platformasiga yuklanib, interaktiv xarita shakllantirildi.
+
+IMG fig23_gis_layers.png|15|2-rasm. Yaratilgan GAT bazasining tuzilishi
+
+Baza har bir quduq uchun eng yaqin kollektorgacha masofani (medianasi 291 m), eng yaqin kanalgacha masofani va quduq atrofidagi 1 km radiusda joylashgan kollektorlar uzunligini hisoblash imkonini berdi. Bu usulni drenaj tarmog'ining raqamli xaritasi bo'lmagan boshqa tumanlarda ham qog'oz xarita va quduqlar koordinatalari bo'yicha takrorlash mumkin.
+
+## 2.3-§. Monitoring ma'lumotlarining ishonchliligini baholash
+
+Ma'lumotlarni tahlil qilishdan oldin ularning to'g'riligini tekshirish kerak edi. Dastlabki ko'rib chiqishda ayrim quduqlarda yil bo'yi bir xil son yozilgani aniqlandi. Sug'oriladigan hududda sizot suvi sathi yil davomida o'zgarmay qolishi mumkin emas, demak bunday qiymatlar haqiqiy o'lchovni aks ettirmaydi.
+
+Shu asosda monitoring ma'lumotlarini tekshirishning uchta qoidasi ishlab chiqildi:
+
+1. Yil ichidagi o'zgarmaslik: agar quduqning bir yildagi o'lchovlarining kamida 30/36 qismi bir xil bo'lsa, shu yil qiymatlari yaroqsiz deb olinadi.
+
+2. O'lchov birligi: sath metr o'rniga santimetrda yozilgan yoki boshqa birlik xatosi bo'lgan qiymatlar aniqlanadi.
+
+3. Kuzatuv tarmog'i tarkibi: quduqlar soni va tarkibi o'zgargan yillar alohida belgilanadi, chunki yangi quduqlar qo'shilishi o'rtacha qiymatni o'zgartiradi.
+
+Bundan tashqari quduq qurigan holatlar alohida belgilanadi: sath quduq chuqurligiga teng yoki unga juda yaqin bo'lsa, demak quduq qurigan va haqiqiy sath bundan chuqurroq. Bu qoidalar kompyuter dasturiga aylantirildi; dastur bitta tuman ma'lumotlarini bir necha daqiqada tekshiradi.
+
+Tekshiruv natijalari quyidagicha bo'ldi. 2009–2025-yillardagi 80 636 ta sath o'lchovining 85,2 foizi yaroqli deb topildi, ularning 7,7 foizi quduq qurigan holatni ko'rsatadi. Ayrim yillar bo'yicha mustaqil kuzatuv ma'lumotlari mavjud emas, shuning uchun bu yillar tahlilga kiritilmadi va xulosalar qolgan 14 yil bo'yicha chiqarildi.
+
+Eng muhim natija shuki, nuqsonlar tasodifiy emas. Sizot suvi sayoz bo'lgan Mash'al va Istiqlol massivlarida yaroqli o'lchovlar 96–97 foiz, sizot suvi chuqur bo'lgan T.Mirzayev va Y.Oxunboboyev massivlarida esa atigi 52–55 foiz (3-rasm). Buning sababi quduqlarning sayozligidir: sath chuqur joylarda quduq quriydi va kuzatuvchi haqiqiy sath o'rniga shartli qiymat yozadi. Bu qonuniyat Andijon viloyatining barcha 14 ta tumanida ham tasdiqlandi.
+
+IMG map2_data_quality.png|15|3-rasm. Kuzatuv quduqlari bo'yicha monitoring ma'lumotlarining sifati
+
+2025-yil ma'lumotlarida ham 27 ta quduqda qiymat yil davomida amalda o'zgarmagan. Mart–aprel oylari uchun ikki rasmiy manbada keltirilgan qiymatlar esa o'lchovlarning uchdan birida 0,3 m dan ko'p farq qiladi. Demak, tekshiruv yangi ma'lumotlar uchun ham zarur.
+
+# III-BOB. OLINGAN NATIJALAR VA ULARNING TAHLILI
+
+## 3.1-§. Sizot suvlari sathining o'zgarishi
+
+Sathning ko'p yillik o'zgarishi faqat barcha yillarda kuzatilgan va hech bir yilda o'zgarmas qiymat bermagan 79 ta quduq bo'yicha baholandi. Shunda har yili aynan bir xil quduqlar solishtiriladi. 2018-yilda kuzatuv tarmog'iga bir yo'la 60 ta yangi quduq qo'shilgani uchun barcha quduqlar o'rtachasi bo'yicha hisob yillar farqini quduqlar tarkibi farqi bilan aralashtirib yuboradi.
+
+Bu quduqlarda yillik o'rtacha sath 2009-yildagi 1,57 m dan 2025-yilda 2,05 m gacha chuqurlashgan (4-rasm). O'zgarish tasodifiy emas (Mann–Kendall mezoni, p = 0,0001), Sen qiyaligi yiliga 0,037 m. Iyul–avgustdagi sath ham xuddi shunday tezlikda chuqurlashgan: 1,41 m dan 1,87 m gacha. Tekshiruvsiz hisob esa chuqurlashish tezligini 1,3 baravar oshirib ko'rsatadi.
+
+IMG ch3_dynamics.png|16|4-rasm. Sizot suvi sathining yillar bo'yicha (a) va yil ichidagi (b) o'zgarishi
+
+Sath bir tekis emas, asosan pog'ona bilan o'zgargan: 2009–2016-yillarda o'rtacha sath 1,60 m, 2018–2025-yillarda 1,93 m bo'lgan. Pettitt mezoni bo'yicha sakrash 2016-yildan keyin yuz bergan. Bu davrda tumandagi 90 ta kollektorning 55 tasi ta'mirlangan, lekin shu yillarda kuzatuv tarmog'i ham qayta tuzilgan. Shuning uchun pog'onaning sababini mavjud ma'lumotlar bilan to'liq ajratib bo'lmaydi.
+
+Tuman o'rtachasi massivlardagi turlicha o'zgarishlarni yashiradi. Oltita massivda sath yiliga 3,3–5,8 sm chuqurlashgan. Z.M.Bobur massivida esa sath chuqurlashmagan: 2019–2024-yillarda u 1,29–1,75 m gacha ko'tarilgan, 2025-yilda 1,87 m bo'lgan. Bu sath kritik chuqurlikka yaqin bo'lgani uchun massivdagi holat meliorativ jihatdan xavfli.
+
+Sath yil ichida aniq mavsumiy o'zgaradi. U yanvar–fevralda eng chuqur bo'ladi, mart oxiridan ko'tarila boshlaydi va iyul oxirida eng sayoz holatga yetadi. Yil davomidagi tebranish tuman bo'yicha 0,48 m, massivlarda 0,35 m dan (Mash'al) 0,80 m gacha (U.Qoraboyev). Shuning uchun drenaj tizimini yillik o'rtacha sath bilan emas, yozgi eng sayoz sath bilan baholash kerak.
+
+Viloyat ma'lumotlari bilan solishtirilganda sath 14 ta tumandan 13 tasida ishonchli chuqurlashgani aniqlandi; Marhamatdagi tezlik viloyat o'rtachasiga yaqin.
+
+## 3.2-§. Sayoz sath va sho'rlanish xavfi bo'lgan hududlar
+
+Sizot suvi sathining hududiy taqsimotini baholash uchun kriging usulida xarita tuzildi. Tahlil shuni ko'rsatdiki, sath qo'shni quduqlar orasida ham keskin farq qiladi: 0,5–1,0 km masofadagi quduqlar orasidagi farq umumiy farqning taxminan 60 foiziga teng. Shuning uchun oddiy sath xaritasining xatosi katta — 0,78 m, ya'ni tuman o'rtachasidan atigi 13 foiz yaxshi.
+
+Eng muhim kamchilik shundaki, oddiy xarita sayoz sathli maydonni o'nlab baravar kam ko'rsatadi. Yozda quduqlarning 24 foizida sath 1,5 m dan sayoz, kriging xaritasida esa bunday maydon atigi 0,4 foiz. Sababi — kriging qiymatlarni o'rtachalashtiradi va eng sayoz joylar xaritada yo'qoladi.
+
+Shuning uchun meliorativ holatni sathning kritik chuqurlikdan sayoz bo'lish ehtimoli xaritasi bilan baholash taklif etildi (5-rasm). Bunday xarita bo'yicha Mash'al, Z.M.Bobur va Istiqlol massivlarida yozgi sath 1,5 m dan sayoz bo'lish ehtimoli 0,3 dan katta bo'lgan maydon mos ravishda 66, 48 va 44 foizni tashkil etadi, boshqa massivlarda esa 0–25 foiz. Kritik chuqurlik 2,0 yoki 2,5 m deb olinganda ham, boshqa xaritalash usullarida ham shu uch massiv birinchi o'rinda qoldi.
+
+IMG fig36_summer_prob.png|15|5-rasm. Yozgi sizot suvi sathining 1,5 m dan sayoz bo'lish ehtimoli
+
+Kuzatuv quduqlari sonini 90 tadan oshirish xarita aniqligini oshirmasligi aniqlandi. Yangi quduqlarni bir tekis emas, aniq savolga javob beradigan joylarga, masalan ta'mirlanadigan kollektorlar yoniga yoki xavf yuqori hududlarga qurish kerak.
+
+Sizot suvlarining minerallashuvi bo'yicha faqat 2004–2010-yillar ma'lumotlari ishonchli deb topildi. Bu davrda massivlar orasidagi farq uch baravarga yetadi: Mash'al massivida 2,47 g/l, T.Mirzayev va U.Qoraboyev massivlarida 0,80–0,84 g/l. Yozgi sath va minerallashuv birga olinganda 111 ta quduqdan 56 tasi sho'rlanish xavfi ostida ekani aniqlandi (6-rasm). Ularning 82 foizi Mash'al, Z.M.Bobur va Istiqlol massivlarida joylashgan. Minerallashuv keyingi yillarda o'zgargan bo'lishi mumkin, shuning uchun bu quduqlarda uni qayta o'lchash tavsiya etildi.
+
+IMG map4_salinity_risk.png|15|6-rasm. Kuzatuv quduqlari bo'yicha sho'rlanish xavfi
+
+Sizot suvi sathining drenaj tarmog'iga bog'liqligi ham har bir quduq bo'yicha baholandi. Sath kollektorlarga yaqin va tarmoq zich joylarda sayozroq; bog'lanish taxminan 0,8–1,0 km masofagacha kuzatiladi. Buning sababi, ehtimol, kollektorlar tabiatan sayoz sathli joylarga qurilganidir. Shuning uchun bir yildagi turli joylarni solishtirib drenaj samarasini baholab bo'lmaydi.
+
+## 3.3-§. Kollektor-drenaj tizimining holati va ta'mir samarasi
+
+Tumandagi 90 ta kollektorning uzunlik bo'yicha 90 foizi 50 yildan eski (7-rasm). Barcha kollektorlar 2010–2020-yillarda ta'mirlangan, lekin ta'mir yili kollektorning yoshi, uzunligi va sarfiga bog'liq emas. Bu ta'mir kollektor holatiga qarab emas, dasturlar bo'yicha o'tkazilganini ko'rsatadi. Eng zaif bo'g'in xo'jalik ichki zovurlari: ularning 64,7 foizida ta'mir qayd etilmagan.
+
+IMG map5_collector_age_repair.png|15|7-rasm. Kollektorlarning yoshi va oxirgi ta'mir yili
+
+Suv balansi bo'yicha iyul oyida talab etiladigan drenaj moduli 0,16–0,66 l/(s·ga) ni tashkil etdi. Sug'orish samaradorligi oshirilsa, bu talab 2,5 baravar kamayadi. 2025-yilda o'lchangan tuman zovur oqimi iyulda 0,37 l/(s·ga) bo'lib, hisoblangan oraliqqa to'g'ri keladi. Kadastrdagi sarflar bo'yicha 90 ta kollektordan 27–48 tasining sarfi talabdan past. O'zandagi o'simlik va loyqa kollektorning o'tkazish qobiliyatini 29–61 foizga kamaytiradi.
+
+Kollektor ta'mirining sizot sathiga ta'sirini baholash uchun ta'mirlangan 28 ta kollektordan 300 m gacha masofadagi 36 ta quduq va istalgan kollektordan 600 m dan uzoqdagi 45 ta quduq solishtirildi. Ta'mirdan keyin ta'mirlangan kollektorlar yonidagi sath uzoqdagi quduqlarga nisbatan chuqurlashmagani aniqlandi: baho −0,14 m, 95 foizlik ishonch oralig'i −0,34 dan +0,06 m gacha. Bu ta'mir foydasiz degani emas. Birinchidan, 2018-yildan keyin kollektordan uzoqdagi quduqlarda sath tezroq chuqurlashgan (yiliga 6,3 va 1,8 sm), bu baholarni pasaytiradi. Ikkinchidan, mavjud kuzatuv tarmog'i bunday ta'sirni o'lchashga yetarli emas: 0,20 m lik ta'sirni ishonchli aniqlash uchun ta'mirlangan kollektorlar yonida taxminan 95 ta quduq kerak, hozir esa 36 ta.
+
+Ta'mir xarajatlari ham tahlil qilindi. 1 km kollektor ta'mirining 2026-yil narxlaridagi narxi medianasi 348 mln so'm; yengil tozalash va kapital ta'mir narxi taxminan o'n baravar farq qiladi. 2017–2020-yillarda sarflangan 48,2 mlrd so'm massivlar bo'yicha meliorativ xavfga qarab taqsimlanmagan: xavf yuqori Z.M.Bobur massiviga gektariga tuman o'rtachasidan kam mablag' ajratilgan. Kapital ta'mirning bir qismini oddiy tozalash bilan almashtirib, xarajatlarni 22–44 foizga kamaytirish mumkinligi ko'rsatildi.
+
+## 3.4-§. Massivlarning ustuvorlik guruhlari va tavsiyalar
+
+Olingan natijalar asosida massivlar meliorativ xavf, drenaj tarmog'ining holati va xarajatlar bo'yicha uch guruhga ajratildi (8-rasm). Birinchi navbatda Z.M.Bobur va Istiqlol massivlarida drenaj tarmog'ining texnik holatini tekshirish va ta'mirlash, Mash'al massivida esa sug'orish samaradorligini oshirish va minerallashuvni o'lchashni tiklash tavsiya etiladi. Bu xulosalar Marhamat tumani uchun tayyorlangan tavsiyanomada keltirilgan massiv tadbirlari bilan mos keladi.
+
+IMG map8_priority.png|16|8-rasm. Massivlarning ustuvorlik guruhlari va birinchi navbatdagi tadbirlar
+
+Monitoring tizimini takomillashtirish bo'yicha 15 ta tavsiya ishlab chiqildi. Ulardan asosiylari quyidagilar:
+
+- monitoring ma'lumotlarini ishlab chiqilgan qoidalar bo'yicha majburiy tekshirish;
+
+- quruq quduqlarni jadvalda maxsus belgi bilan ko'rsatish;
+
+- sath chuqur joylarda kuzatuv quduqlarini chuqurlashtirish;
+
+- yangi quduqlarni ta'mirlanadigan kollektorlar yoniga va xavf yuqori hududlarga qurish;
+
+- sayoz sath ehtimoli xaritalaridan foydalanish;
+
+- kollektorlarda suv sarfini muntazam o'lchash;
+
+- ta'mir daftarini yuritish: sana, uchastka va ish turini qayd etish;
+
+- ta'mir navbatini kollektor holati va meliorativ xavf bo'yicha belgilash.
+
+Tavsiyalarning to'qqiztasi qo'shimcha mablag' talab qilmaydi. Ularni amalga oshirishga dissertatsiyada yaratilgan GAT bazasi va hisob dasturlari asos bo'ladi. Dissertatsiya natijalaridan «Marhamat tumanidagi sug'oriladigan yerlarning meliorativ holatini o'rganish va rejimini maqbullashtirish» tavsiyanomasida (2026) foydalanildi.
+
+# UMUMIY XULOSALAR
+
+Tayanch doktoranturada o'qish davrida dissertatsiya mavzusi bo'yicha yakka tartibdagi ish rejasida belgilangan ishlarning asosiy qismi bajarildi.
+
+Dastlabki bosqichda dissertatsiya ishining ishchi dasturi tayyorlanib, institut ilmiy kengashida himoya qilindi, nazariy-metodologik dastur va yakka tartibdagi ish rejasi shakllantirildi. Mavzu bo'yicha mahalliy va xorijiy adabiyotlar o'rganildi, GAT dasturlari (ArcGIS, ArcGIS Pro, QGIS) bilan amaliy tanishuv ishlari olib borildi. Tadqiqot obyektida dala ishlari o'tkazilib, tuproq namunalari olindi. «Bo'lajak olim» respublika ko'rik-tanlovida ishtirok etildi. Ish davomida tadqiqot yo'nalishi meliorativ tizimlar samaradorligi va ishonchliligi masalasiga qaratildi va dissertatsiya mavzusi hozirgi tahrirda belgilandi.
+
+Keyingi bosqichda Andijon viloyati meliorativ ekspeditsiyasidan kadastr, xaritalar va 2009–2025-yillar kuzatuv ma'lumotlari to'plandi. Marhamat tumani drenaj tarmog'ining GAT bazasi yaratildi, monitoring ma'lumotlarini tekshirish usuli ishlab chiqildi va dastur ko'rinishiga keltirildi. Sizot suvi sathi, minerallashuvi, drenaj tarmog'i holati va ta'mir xarajatlari tahlil qilindi, 8 ta tematik xarita tuzildi.
+
+Yakuniy bosqichda dissertatsiya matni to'liq yozildi: kirish, to'rt bob, umumiy xulosalar, foydalanilgan adabiyotlar ro'yxati (139 ta manba) va ilovalar. Asosiy matn hajmi OAK talablari bo'yicha rasmiylashtirilganda 114 betni tashkil etadi. Dissertatsiya bo'yicha himoya taqdimoti ham tayyorlandi.
+
+Mavzu bo'yicha 5 ta ilmiy ish chop etildi: 1 ta maqola OAK ro'yxatidagi jurnalda va 4 ta konferensiya materiali. Yana 4 ta ish chop etishga tayyorlandi: xorijiy jurnal uchun maqola, OAK ro'yxatidagi jurnal uchun maqola va 2 ta xalqaro konferensiya materiali. Ishlar ro'yxati 1-ilovada keltirilgan.
+
+Olib borilgan tadqiqotlar natijasida quyidagi asosiy xulosalarga kelindi:
+
+1. Qog'oz xarita va kuzatuv quduqlari koordinatalari asosida drenaj tarmog'ining GAT bazasini tiklash usuli ishlab chiqildi. Marhamat tumani xaritasi 181 ta quduq orqali koordinataga bog'landi (o'rtacha xato 1,9 m), 214,6 km kollektor va 170,9 km kanal raqamlandi.
+
+2. Monitoring ma'lumotlarining 85,2 foizi yaroqli. Nuqsonlar tasodifiy emas: ular sizot suvi chuqur va quduqlar sayoz bo'lgan joylarda ko'p uchraydi. Bu qonuniyat viloyatning 14 ta tumanida tasdiqlandi.
+
+3. Doimiy kuzatilgan quduqlarda sizot suvi sathi 2009–2025-yillarda 1,57 m dan 2,05 m gacha, yiliga 3–4 sm chuqurlashgan. Z.M.Bobur massivida esa sath chuqurlashmagan va kritik chuqurlikka yaqinlashgan.
+
+4. Oddiy sath xaritasi sayoz sathli maydonni o'nlab baravar kam ko'rsatadi, shuning uchun sayoz sath ehtimoli xaritasi taklif etildi. 111 ta quduqdan 56 tasi sho'rlanish xavfi ostida.
+
+5. Mavjud kuzatuv tarmog'i kollektor ta'mirining sizot sathiga ta'sirini o'lchashga yetarli emas; buning uchun ta'mirlangan kollektorlar yonida taxminan 95 ta quduq kerak.
+
+6. Ta'mir mablag'lari meliorativ xavfga qarab taqsimlanmagan. Birinchi navbatda Z.M.Bobur va Istiqlol massivlarida drenaj tarmog'ini tekshirish va ta'mirlash, Mash'al massivida sug'orishni yaxshilash tavsiya etiladi.
+
+Himoyagacha quyidagi ishlarni bajarish rejalashtirilgan: tayyorlangan maqola va konferensiya materiallarini chop ettirish; natijalarni xalqaro va respublika konferensiyalarida ma'ruza qilish; dissertatsiyani ilmiy rahbar bilan yakuniy tahrir qilish; avtoreferat tayyorlash; dissertatsiyani kafedra va ilmiy seminarda muhokamadan o'tkazish; himoya hujjatlarini tayyorlab, topshirish.
+
+Yuqoridagilardan kelib chiqib, tadqiqot natijalari Marhamat tumani va Andijon viloyatining boshqa tumanlarida meliorativ monitoringni takomillashtirish va ta'mir mablag'larini samarali yo'naltirish uchun amaliy ahamiyatga ega deb hisoblayman.
