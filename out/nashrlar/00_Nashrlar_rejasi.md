@@ -26,7 +26,7 @@ Matbuotda boshqa raqamlar ham uchraydi (masalan, 5 ta maqola: 3 ta milliy va 2 t
 | 4 | Karabayev A., Sirochov A. Meliorativ tizimlar samaradorligi va ishonchliligini ta'minlashning mavjud yondashuvlari | Konferensiya materiali («Barqaror qishloq xo'jaligi va oziq-ovqat xavfsizligi …») | To'rt ilmiy yondashuvning tanqidiy tahlili | Chop etilgan |
 | 5 | Sirochov A. Zamonaviy texnologiyalar (GIS) asosida kollektor–drenaj tizimlarining samaradorligini optimallashtirish | Konferensiya materiali (5-sho'ba) | GIS asosida zonalashtirish, selektiv boshqaruv | Chop etilgan |
 
-**Yangi tartib bo'yicha hisob:** milliy jurnaldagi maqolalar 1 (chop etilgan) + 7 va 10-ishlar = 3 ta; xalqaro bazadagi maqola — 6-ish (Scopus yoki Web of Science jurnaliga); xalqaro konferensiya — 8 va 9-ishlar; respublika konferensiyasi — 2–5-ishlardan kamida 2 tasi (turini tekshiring). Jami 10 ta ish.
+**Yangi tartib bo'yicha hisob:** milliy jurnaldagi maqolalar 1 (chop etilgan) + 7 va 10-ishlar = 3 ta; xalqaro bazadagi maqola — 6-ish (Scopus yoki Web of Science jurnaliga); xalqaro konferensiya — 8 va 9-ishlar; respublika konferensiyasi — 11 va 12-ishlar (2–5-ishlardan ikkitasi respublika konferensiyasida chiqqan bo'lsa, ular zaxira bo'ladi). Jami 12 ta ish.
 
 **Amaldagi talab bo'yicha hisob:** mavjud ishlar 5 ta, shundan maqola faqat bittasi (1-ish), qolganlari konferensiya materiallari. Talabga yetishi uchun yana kamida **2 ta maqola** kerak, shundan biri xorijiy jurnalda. Shunda jami 7 ta ish va 3 ta maqola bo'ladi.
 
@@ -41,6 +41,8 @@ Matbuotda boshqa raqamlar ham uchraydi (masalan, 5 ta maqola: 3 ta milliy va 2 t
 | 8 | Xalqaro konferensiya materiali | Ingliz | Kollektor ta'mirining sizot sathiga ta'siri va zarur quduqlar soni (4.3, 4.5-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
 | 9 | Xalqaro konferensiya materiali | Ingliz | Kriging xaritasi sayoz sathni yashiradi: sayoz sath ehtimoli xaritasi (3.3-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
 | 10 | Maqola, OAK ro'yxatidagi milliy jurnal | O'zbek | Kollektorlarni ta'mirlash xarajatlari va ularni meliorativ xavfga qarab taqsimlash (4.4, 4.6-§) | Mavjud ishlarda yo'q; 8-ish ta'mirning sath ta'sirini, bu ish xarajatlarini o'rganadi | Qoralama tayyor |
+| 11 | Respublika konferensiyasi materiali | O'zbek | Kollektorlarning suv o'tkazish qobiliyati va talab etiladigan drenaj moduli (4.2-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
+| 12 | Respublika konferensiyasi materiali | O'zbek | Sizot suvi sathi va minerallashuvi bo'yicha sho'rlanish xavfi yuqori quduqlar (3.5-§) | 3 va 5-ishlardagi rayonlashtirishdan farqli: faqat dissertatsiyadagi tekshirilgan quduq ma'lumotlari | Qoralama tayyor |
 
 Barcha yangi ishlarda faqat dissertatsiyadagi natijalar ishlatilgan. Chop etilgan 3 va 5-ishlardagi dissertatsiyaga mos kelmaydigan ma'lumotlar yangi ishlarda takrorlanmagan va ularga havola qilinmagan.
 
