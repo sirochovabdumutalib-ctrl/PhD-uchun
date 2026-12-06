@@ -5,13 +5,16 @@ subtitle: "Sirochov A. — kamida 7 ta ilmiy ish (mavjud ishlar hisobga olingan)
 
 # 1. Talab
 
-Siz keltirgan talab bo'yicha dissertatsiya mavzusida jami kamida 7 ta ilmiy ish chop etilishi kerak:
+**Amaldagi talab (2894-son Nizom):** jami kamida 7 ta ilmiy ish, shundan kamida 3 ta maqola (1 tasi nufuzli xorijiy jurnalda) va kamida 2 ta material xalqaro konferensiyada.
 
-- kamida 3 ta ilmiy maqola, shundan kamida 1 tasi nufuzli xorijiy jurnalda;
-- kamida 2 ta material xalqaro konferensiya to'plamida;
-- jami kamida 7 ta ish.
+**Yangi tartib loyihasi (PF-98 asosida, 2027-yil 1-yanvardan rejalashtirilgan):** kamida 8 ta ilmiy ish:
 
-Talab ijtimoiy tarmoqdagi e'londan olingan. Topshirishdan oldin amaldagi rasmiy talablarni ilmiy bo'lim orqali tekshiring.
+- 3 ta maqola — milliy ilmiy jurnallarda;
+- 1 ta maqola — xalqaro ilmiy bazalarda indekslanadigan jurnalda;
+- 2 ta material — xalqaro konferensiyalarda;
+- 2 ta material — respublika konferensiyalarida.
+
+Matbuotda boshqa raqamlar ham uchraydi (masalan, 5 ta maqola: 3 ta milliy va 2 ta xalqaro bazadagi). Yakuniy talab va o'tish davri qoidasini tasdiqlangan Nizom matni va ilmiy bo'lim orqali tekshiring. Quyidagi reja ikkala variantni ham qoplashga mo'ljallangan.
 
 # 2. Mavjud ishlar
 
@@ -23,7 +26,9 @@ Talab ijtimoiy tarmoqdagi e'londan olingan. Topshirishdan oldin amaldagi rasmiy 
 | 4 | Karabayev A., Sirochov A. Meliorativ tizimlar samaradorligi va ishonchliligini ta'minlashning mavjud yondashuvlari | Konferensiya materiali («Barqaror qishloq xo'jaligi va oziq-ovqat xavfsizligi …») | To'rt ilmiy yondashuvning tanqidiy tahlili | Chop etilgan |
 | 5 | Sirochov A. Zamonaviy texnologiyalar (GIS) asosida kollektor–drenaj tizimlarining samaradorligini optimallashtirish | Konferensiya materiali (5-sho'ba) | GIS asosida zonalashtirish, selektiv boshqaruv | Chop etilgan |
 
-**Hisob:** mavjud ishlar 5 ta, shundan maqola faqat bittasi (1-ish), qolganlari konferensiya materiallari. Talabga yetishi uchun yana kamida **2 ta maqola** kerak, shundan biri xorijiy jurnalda. Shunda jami 7 ta ish va 3 ta maqola bo'ladi.
+**Yangi tartib bo'yicha hisob:** milliy jurnaldagi maqolalar 1 (chop etilgan) + 7 va 10-ishlar = 3 ta; xalqaro bazadagi maqola — 6-ish (Scopus yoki Web of Science jurnaliga); xalqaro konferensiya — 8 va 9-ishlar; respublika konferensiyasi — 2–5-ishlardan kamida 2 tasi (turini tekshiring). Jami 10 ta ish.
+
+**Amaldagi talab bo'yicha hisob:** mavjud ishlar 5 ta, shundan maqola faqat bittasi (1-ish), qolganlari konferensiya materiallari. Talabga yetishi uchun yana kamida **2 ta maqola** kerak, shundan biri xorijiy jurnalda. Shunda jami 7 ta ish va 3 ta maqola bo'ladi.
 
 **Xalqaro konferensiya talabi.** 2–5-ishlarning qaysi biri xalqaro to'plamda chiqqani aniq emas. Talab albatta bajarilishi uchun ikkita yangi xalqaro konferensiya materiali (8 va 9-ishlar) ham tayyorlandi. Ular chop etilsa, jami 9 ta ish bo'ladi: 3 ta maqola (1 tasi xorijiy) va kamida 2 ta xalqaro konferensiya materiali.
 
@@ -35,6 +40,7 @@ Talab ijtimoiy tarmoqdagi e'londan olingan. Topshirishdan oldin amaldagi rasmiy 
 | 7 | Maqola, OAK ro'yxatidagi jurnal | O'zbek | Qog'oz xaritadan drenaj tarmog'ining GAT bazasini tiklash: kuzatuv quduqlari tayanch nuqta sifatida (2.3-§) | Mavjud ishlarda bu usul yo'q | Qoralama tayyor |
 | 8 | Xalqaro konferensiya materiali | Ingliz | Kollektor ta'mirining sizot sathiga ta'siri va zarur quduqlar soni (4.3, 4.5-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
 | 9 | Xalqaro konferensiya materiali | Ingliz | Kriging xaritasi sayoz sathni yashiradi: sayoz sath ehtimoli xaritasi (3.3-§) | Mavjud ishlarda yo'q | Qoralama tayyor |
+| 10 | Maqola, OAK ro'yxatidagi milliy jurnal | O'zbek | Kollektorlarni ta'mirlash xarajatlari va ularni meliorativ xavfga qarab taqsimlash (4.4, 4.6-§) | Mavjud ishlarda yo'q; 8-ish ta'mirning sath ta'sirini, bu ish xarajatlarini o'rganadi | Qoralama tayyor |
 
 Barcha yangi ishlarda faqat dissertatsiyadagi natijalar ishlatilgan. Chop etilgan 3 va 5-ishlardagi dissertatsiyaga mos kelmaydigan ma'lumotlar yangi ishlarda takrorlanmagan va ularga havola qilinmagan.
 
