@@ -423,17 +423,19 @@ for k, v in enumerate(tv):
     text(sl, x + 0.7, y + 0.1, 4.8, 0.85, v, 16, 'ink', anchor=MSO_ANCHOR.MIDDLE)
 
 # =============== 22. ILMIY YANGILIK ===============
-sl = new(notes="Ilmiy yangilik oltita natijadan iborat: GAT bazasini tiklash usuli; ma'lumotlar ishonchliligini baholash usuli; doimiy quduqlar bo'yicha trend; "
-         "sayoz sath ehtimoli xaritasi va zarur quduqlar soni; sathning tarmoqqa bog'liqligi har bir quduq bo'yicha; ta'mir ta'sirini monitoring bilan baholash usuli. "
+sl = new(notes="Ilmiy yangilik yettita natijadan iborat: GAT bazasini tiklash usuli; ma'lumotlar ishonchliligini baholash usuli; doimiy quduqlar bo'yicha trend; "
+         "sayoz sath ehtimoli xaritasi va zarur quduqlar soni; sathning tarmoqqa bog'liqligi har bir quduq bo'yicha; kollektorlar o'tkazish qobiliyatini suv balansi bo'yicha talab bilan solishtirish; ta'mir ta'sirini monitoring bilan baholash usuli. "
          "Bir jumlada: tizimni baholashdan oldin ma'lumotni baholash usuli ishlab chiqildi va bu bosqich tashlansa xulosalar qanchalik buzilishi son bilan ko'rsatildi.")
-header(sl, "IV bob · 4.1-§ Ilmiy yangilik", "Oltita yangi natija")
+header(sl, "IV bob · 4.1-§ Ilmiy yangilik", "Yettita yangi natija")
 grid(sl, [("1. GAT bazasini tiklash", "", "kuzatuv quduqlari tayanch nuqta; joyga chiqmasdan; 181 nuqta, 1,9 m"),
           ("2. Ma'lumot ishonchliligi", "", "3 qoida + quruq quduq; nuqsonlar sath chuqurligiga bog'liq (ρ = +0,82)"),
           ("3. Ko'p yillik o'zgarish", "", "faqat 79 doimiy quduq; tekshiruvsiz hisob 1,3 baravar katta"),
           ("4. Ehtimollik xaritasi", "", "kriging xavfni yashiradi (24 % ↔ 0,4 %); 90 quduqdan ortig'i foydasiz"),
           ("5. Sath va tarmoq", "", "har bir quduq bo'yicha; joylarni emas, vaqtni solishtirish kerak"),
-          ("6. Ta'mir ta'siri", "", "«farqlar farqi» drenajga moslashtirildi; ≈95 quduq kerak")],
-     3, bsize=16)
+          ("6. Drenaj moduli", "", "talab suv balansidan (0,16–0,66 l/(s·ga)); zovur oqimi 0,37 bilan tekshirildi"),
+          ("7. Ta'mir ta'siri", "", "«farqlar farqi» drenajga moslashtirildi; ≈95 quduq kerak"),
+          ("Asosiy g'oya", "", "tizimni baholashdan oldin ma'lumotni baholash", True)],
+     4, bsize=14)
 
 # =============== 23. FARQI ===============
 sl = new(notes="Jadvalda har bir yangilik bo'yicha avvalgi ishlarda qanday edi va mazkur tadqiqotda nima qilingani, asosiy dalil bilan ko'rsatilgan.")
