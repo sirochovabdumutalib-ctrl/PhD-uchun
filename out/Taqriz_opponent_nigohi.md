@@ -174,3 +174,24 @@ Taqrizchi OAK rasmiy qoidalarini birlamchi manbadan tekshira olmadi; dala o'lcho
 ## Ilmiy halollik bo'yicha xavotirlar
 
 Aniqlanmadi.
+
+# Mulohazalar bo'yicha bajarilgan ishlar (2026-12-15 holati)
+
+Taqriz 2009–2024-yillar ma'lumotlari (196 ta quduq) bo'yicha yozilgan; keyin ma'lumotlar 2009–2025-yillarga yangilangan va jami qatorlari chiqarilgan (188 ta quduq), shuning uchun ayrim raqamlar taqrizdagidan farq qiladi.
+
+| Mulohaza | Holat | Qayerda |
+| --- | --- | --- |
+| M1 | Joriy qilish bandi standing qoidaga ko'ra yozilmaydi; ilmiy-tadqiqot rejasi, aprobatsiya, e'lon qilinganlik va UDK joylarini muallif haqiqiy ma'lumot bilan to'ldiradi | Kirish |
+| M2 | Bajarilgan: asosiy variant oldindan belgilangan, Callaway–Sant'Anna va kutiladigan sath bilan solishtirish bahosi, soxta ta'mir yili, ehtiyotkor talqin, noto'g'ri tasniflash cheklovi | 4.3-§, 4.2-jadval, xulosa 11 |
+| M3 | Bajarilgan: Moran indeksi, 2×2 km blokli bootstrap, klasterli xato, Benjamini–Hochberg | 3.2, 3.4-§, 34-ilova |
+| M4 | Bajarilgan: sabab-oqibat jumlalari «mos keladi», «ehtimol» shaklida; muqobil sabablar 75-ilovada | 2.1-§, II va III bob xulosalari, xulosa 9 |
+| m1 | Bajarilgan: yozgi sath bitta ta'rifda (161 ta quduq, 39 tasi 1,5 m dan sayoz) | 3.3, 3.4-§ |
+| m2 | Bajarilgan: kataklar bo'yicha muvozanatlangan ulush 21–25 %, LOO krigingda 161 tadan 0 ta | 3.3-§ |
+| m3 | Bajarilgan: 2,0 va 2,5 m uchun sezgirlik | 3.3, 3.5-§, ilova |
+| m4 | Bajarilgan: qoidalar soni hamma joyda uchta; chegara 3–12 oralig'ida o'zgartirilganda natija barqaror | 2.4-§ |
+| m5 | Bajarilgan: davrlar Kirish va xulosa 8 da ko'rsatilgan | Kirish, xulosa 8 |
+| m6 | Bajarilgan: xulosa 10 ga kadastr va suv balansi variantlari sharti qo'shildi | xulosa 10 |
+| m7 | Bajarilgan: guruhlash qoidasi aniq chegaralar bilan | 4.5-§, 4.3-jadval |
+| m8 | Bajarilgan: xulosa 12 da tejash stsenariy baho ekani yozildi | 4.6-§, xulosa 12 |
+| m9 | Bajarilgan: quduqlar oqimi jadvali | 76-ilova |
+| m10 | Bajarilgan: logarifmik o'zgartirish va indikator usuli bilan solishtirish | 3.3-§, ilova |

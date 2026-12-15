@@ -1226,3 +1226,28 @@ Izoh: jadvalda ta'sirni aniqlash ehtimoli (statistik quvvat) berilgan; Monte Kar
 | | B. Kuzatuvchining hisobot amaliyoti | O'zgarmas qatorlar zaxiradan qat'i nazar to'planadi | Zaxira 2 m dan katta quduqlarda ham 15 % (qisman) | Kuzatuvchilar bo'yicha tahlil |
 
 Izoh: «mos» — dalil izohga zid emas, lekin uni isbotlamaydi; bir nechta sabab bir vaqtda ta'sir qilishi mumkin. Tekshiruvlar: 57-skript (results/hypothesis_checks.json).
+
+
+## 76-ilova
+
+*76-ilova. Tahlillarda ishlatilgan kuzatuv quduqlari: manba, tanlash sharti va soni*
+
+| Tahlil | Manba | Tanlash sharti | Quduqlar soni | Bo'lim |
+| --- | --- | --- | --- | --- |
+| Quduq pasportlari | Meliorativ kadastr | Pasporti rasmiylashtirilgan quduqlar | 188 | 2.2 |
+| Koordinatalar jadvali | GAT eksporti | Koordinatasi berilgan nuqtalar | 205 | 2.2 |
+| GAT bazasidagi quduqlar qatlami | 2024-yil 1-aprel xaritasi | Xaritada belgisi aniqlangan quduqlar | 202 | 2.3 |
+| Xaritani koordinataga bog'lash | Xarita va koordinatalar jadvali | Raqami ikkala manbada mos kelgan quduqlar | 181 | 2.3 |
+| Relyef modeli bilan solishtirish | Pasport va Copernicus GLO-30 | Pasportdagi balandligi relyef modeli bilan solishtirilgan quduqlar | 172 | 2.1 |
+| Monitoring ma'lumotlarini tekshirish | Kuzatuv jadvallari, 2009–2025 | Jami qatorlari chiqarilgan barcha quduqlar | 188 | 3.1 |
+| Ko'p yillik o'zgarish (tuman va massivlar) | Tekshirilgan baza | Barcha yillarda kuzatilgan, o'zgarmas qatorsiz | 79 | 3.2 |
+| Quduqlar bo'yicha o'zgarish | Tekshirilgan baza | Kamida 8 yil yaroqli ma'lumot | 163 | 3.2 |
+| O'zgarish tezligining tarmoqqa bog'liqligi | Tekshirilgan baza va GAT bazasi | Kamida 8 yil yaroqli ma'lumot va GAT bazasida joylashgan | 149 | 3.4 |
+| Yillik o'rtacha sath xaritasi, sathning tarmoqqa bog'liqligi | Tekshirilgan baza va GAT bazasi | 2019–2025-yillar o'rtacha sathi bor va GAT bazasida joylashgan | 162 | 3.3, 3.4 |
+| Yozgi sath xaritasi va ehtimollik xaritasi | Tekshirilgan baza va GAT bazasi | 2019–2025-yillar iyul–avgust sathi bor | 161 | 3.3, 3.4 |
+| Sho'rlanish xavfi | Yozgi sath va minerallashuv jadvali | Yozgi sath (2019–2025) va minerallashuv (2004–2010) ikkalasi bor | 111 | 3.5 |
+| Ta'mir ta'siri: ta'mirlangan kollektor yonida | Tekshirilgan baza, GAT bazasi, kadastr | Ta'mir yili ma'lum kollektordan 300 m gacha | 36 | 4.3 |
+| Ta'mir ta'siri: solishtirish guruhi | Tekshirilgan baza va GAT bazasi | Har qanday kollektordan 600 m dan uzoq | 45 | 4.3 |
+| Viloyat bo'yicha solishtirish | 14 ta tuman kuzatuv jadvallari | Jami qatorlari chiqarilgan barcha quduqlar | 1 973 | 3.6 |
+
+Izoh: quduqlar soni manbalar orasida farq qilishining sabablari 2.2-§ da keltirilgan (nomlanishdagi tafovutlar va pasporti rasmiylashtirilmagan qo'shimcha quduqlar).

@@ -42,7 +42,7 @@ Relyef sizot suvlarining oqim yo’nalishini va kollektorlar qiyaligini belgilay
 
 **Gidrogeologik sharoit.** Tuman Farg’ona tog’lararo botig’ining sharqiy qismida joylashgan. Sizot suvlari daryo va sel olib kelgan to’rtlamchi davr yotqiziqlarida to’plangan. Ular asosan sug’orish suvi va kanallardan sizib chiqqan suv hisobiga to’ladi, bug’lanish va drenaj orqali sarflanadi.
 
-Sizot suvlarining sug’orishga bog’liqligi monitoring ma’lumotlarida yaqqol ko’rinadi. 2009–2025-yillardagi barcha kuzatuvlar bo’yicha sath fevralda eng chuqur (2,49 m), iyul–avgustda eng sayoz (2,07–2,08 m) bo’ladi. Sath yog’in eng ko’p bo’lgan mart–aprelda emas, aksincha yog’in deyarli bo’lmagan, ammo sug’orish eng jadal kechadigan yoz oylarida ko’tariladi. Bu sizot suvlarining asosiy to’yinish manbai yog’in emas, sug’orish ekanini ko’rsatadi. Mavsumiy o’zgarish 3.2-§ da batafsil tahlil qilinadi.
+Sizot suvlarining sug’orishga bog’liqligi monitoring ma’lumotlarida yaqqol ko’rinadi. 2009–2025-yillardagi barcha kuzatuvlar bo’yicha sath fevralda eng chuqur (2,49 m), iyul–avgustda eng sayoz (2,07–2,08 m) bo’ladi. Sath yog’in eng ko’p bo’lgan mart–aprelda emas, aksincha yog’in deyarli bo’lmagan, ammo sug’orish eng jadal kechadigan yoz oylarida ko’tariladi. Bu sizot suvlarining asosiy to’yinish manbai yog’in emas, sug’orish ekani bilan mos keladi; sug’orish suvi hajmi bo’yicha bevosita tekshiruv o’tkazilmagan. Mavsumiy o’zgarish 3.2-§ da batafsil tahlil qilinadi.
 
 Meliorativ ekspeditsiyaning 2024-yil 1-aprel holatiga tuzilgan xaritasi bo’yicha sizot suvlari sathining kuzatuv quduqlari bo’yicha taqsimoti 6-ilovada keltirilgan.
 
@@ -102,7 +102,7 @@ Kuzatuv quduqlari asosan yangi. 188 ta quduqdan 120 tasi (64 foiz) 2013–2016-y
 
 Quduqlar sayoz. Chuqurlik medianasi 3,2 m; 142 ta quduq (76 foiz) 2,5–3,5 m chuqurlikda, faqat 26 tasi (14 foiz) 4 m dan chuqur. Sizot suvi quduq tubidan pastga tushganda quduq quriydi va haqiqiy sathni o’lchab bo’lmaydi (1.4-§). 2024-yil 1-aprelda quduqlarning 28 foizida sath 3 m dan chuqur bo’lgan (6-ilova), ya’ni ularning bir qismi quriy boshlagan. Demak, sath chuqur joylarda monitoring sathni haqiqiydan sayozroq ko’rsatishi mumkin (3.1-§).
 
-**Manbalar orasidagi farqlar.** Quduqlar soni manbalar bo’yicha farq qiladi: pasportda 188 ta, GAT eksportidagi koordinatalar jadvalida 205 ta, 2024-yilgi xaritada 202 ta, viloyat GAT bazasida 213 ta \[173\], 2009–2025-yillar kuzatuv jadvallarida esa 188 ta quduq bor (massivlar va tuman bo’yicha jami qatorlari chiqarilgandan keyin). Farqlarning bir qismi nomlanishdagi tafovutlar bilan (masalan, «104А» va «104а»), bir qismi pasporti rasmiylashtirilmagan qo’shimcha quduqlar bilan izohlanadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi ko’rsatiladi.
+**Manbalar orasidagi farqlar.** Quduqlar soni manbalar bo’yicha farq qiladi: pasportda 188 ta, GAT eksportidagi koordinatalar jadvalida 205 ta, 2024-yilgi xaritada 202 ta, viloyat GAT bazasida 213 ta \[173\], 2009–2025-yillar kuzatuv jadvallarida esa 188 ta quduq bor (massivlar va tuman bo’yicha jami qatorlari chiqarilgandan keyin). Farqlarning bir qismi nomlanishdagi tafovutlar bilan (masalan, «104А» va «104а»), bir qismi pasporti rasmiylashtirilmagan qo’shimcha quduqlar bilan izohlanadi. Keyingi boblarda har bir hisob qaysi manbaga tayanishi ko’rsatiladi; har bir tahlilda ishlatilgan quduqlar soni 76-ilovada jamlangan.
 
 Kadastr meliorativ tizim haqida batafsil ma’lumot beradi, lekin jadval shaklida, joylashuvsiz. Kollektorlarni sizot suvlari bilan bog’lash uchun ularni GAT bazasiga o’tkazish kerak (2.3-§).
 
@@ -290,7 +290,7 @@ formula bilan taxminan topiladi, bu yerda n₀ va SE₀ — hozirgi quduqlar son
 ## II bob bo’yicha xulosalar
 
 1. Tadqiqot obyekti — Marhamat tumanining sakkizta massivdan iborat sug’oriladigan yerlari. Iqlim qurg’oqchil: yillik yog’in 323 mm, bug’lanuvchanlik 1 185 mm.
-2. Sizot suvlarining asosiy to’yinish manbai sug’orish: sath yog’in eng ko’p bo’lgan bahorda emas, sug’orish eng jadal bo’lgan iyul–avgustda eng sayoz holatga keladi. 2024-yil 1-aprel holatiga quduqlarning 19 foizida sath 1,5 m dan sayoz.
+2. Sizot suvlarining asosiy to’yinish manbai, ehtimol, sug’orish: sath yog’in eng ko’p bo’lgan bahorda emas, sug’orish eng jadal bo’lgan iyul–avgustda eng sayoz holatga keladi. 2024-yil 1-aprel holatiga quduqlarning 19 foizida sath 1,5 m dan sayoz.
 3. Kadastrga ko’ra tumanda 621,1 km ochiq va 91,7 km yopiq drenaj tarmog’i, 455 ta gidrotexnik inshoot bor. 14 ta magistral kollektor davlatlararo bo’lib, ularning asosiy qismi Qirg’iziston hududidan o’tadi. Tarmoqda atigi 6 ta suv o’lchash inshooti bor, shuning uchun uning ishi asosan sizot suvi sathi orqali baholanadi.
 4. Kuzatuv quduqlari 2013–2016-yillarda deyarli yangilangan: ularning 64 foizi shu yillarda qurilgan. Quduqlar chuqurligi o’rtacha 3,2 m, shuning uchun sath chuqur joylarda ular quriydi.
 5. Mavjud xaritalar va quduqlar koordinatalari asosida GAT bazasini tiklash usuli ishlab chiqildi. Xarita 181 ta quduq orqali koordinataga bog’landi (o’rtacha xato 1,9 m); 214,6 km kollektor va 170,9 km kanal raqamlandi, 60 ta kollektorga kadastr ma’lumotlari biriktirildi, sakkizta massiv chegarasi tiklandi.
