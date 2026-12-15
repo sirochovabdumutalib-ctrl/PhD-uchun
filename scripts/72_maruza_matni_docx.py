@@ -1,13 +1,14 @@
 """Taqdimot izohlaridan ma'ruza matni (Word).
-Foydalanish: python3 scripts/72_maruza_matni_docx.py"""
+Foydalanish: python3 scripts/72_maruza_matni_docx.py [taqdimot.pptx] [chiqish.docx]"""
 from pptx import Presentation
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 
-SRC = 'out/hisobot/Hisobot_taqdimoti_batafsil_Sirochov_A.pptx'
-OUT = 'out/hisobot/Maruza_matni_hisobot_Sirochov_A.docx'
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else 'out/hisobot/Hisobot_taqdimoti_batafsil_Sirochov_A.pptx'
+OUT = sys.argv[2] if len(sys.argv) > 2 else 'out/hisobot/Maruza_matni_hisobot_Sirochov_A.docx'
 WPM = 120  # daqiqasiga so'z (sekin, aniq nutq)
 
 prs = Presentation(SRC)
@@ -65,7 +66,6 @@ def uz(x):
 src = open('out/hisobot/Hisobot_3_yil_batafsil_matn.txt', encoding='utf-8').read().split('@@ILOVA')[1].split('\n')
 p = para("KUTILAYOTGAN SAVOLLAR VA JAVOBLAR", True, 15, WD_ALIGN_PARAGRAPH.CENTER)
 p.paragraph_format.page_break_before = True
-para("(31–32-zaxira slaydlarda qisqa ko‘rinishi bor)", False, 12, WD_ALIGN_PARAGRAPH.CENTER, '46566A', True)
 for l in src:
     l = l.strip()
     if l.startswith('Q: '):
