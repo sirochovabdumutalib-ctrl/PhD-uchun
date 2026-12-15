@@ -94,6 +94,6 @@ rep = export(fig, 'figures/map4_salinity_risk', provenance={
     'caveat': 'level (2019-2025) and mineralization (2004-2010) refer to different periods', 'per_well_table': 'results/map4_wells.csv'},
     alt_text=f"""Ikki panelli xarita, Marhamat tumani. a — {len(D)} ta quduq ikki oʻzgaruvchili rang shkalasida: koʻk tus yozgi sathning sayozligini, qizil tus minerallashuvni bildiradi;
 uchburchaklar — juda yuqori xavf ({int((D.risk == 2).sum())} ta), romblar — yuqori xavf ({int((D.risk == 1).sum())} ta). Xavfli quduqlar shimoliy va gʻarbiy qismda
-(Z.M.Bobur, Mashʼal, Istiqlol) toʻplangan, sharqiy va janubiy massivlarda kam. b — massivlar boʻyicha xavfli quduqlar ulushi: Mashʼal va Z.M.Bobur 74–81 foiz,
-Istiqlol 63 foiz, U.Qoraboyev va T.Mirzayevda 8–11 foiz; Y.Oxunboboyev boʻyicha minerallashuv maʼlumoti yoʻq.""")
+(Z.M.Bobur, Mashʼal, Istiqlol) toʻplangan, sharqiy va janubiy massivlarda kam. b — massivlar boʻyicha xavfli quduqlar ulushi: Mashʼal 86 foiz, Z.M.Bobur 74 foiz,
+Istiqlol 58 foiz, U.Qoraboyev va T.Mirzayevda 8–13 foiz; Y.Oxunboboyev boʻyicha minerallashuv maʼlumoti yoʻq.""")
 print(g)
