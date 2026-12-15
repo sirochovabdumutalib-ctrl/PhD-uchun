@@ -8,8 +8,9 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-SRC = 'out/hisobot/Hisobot_3_yil_matn.txt'
-OUT = 'out/hisobot/Hisobot_3_yil_Sirochov_A.docx'
+import os
+SRC = os.environ.get('HISOBOT_SRC', 'out/hisobot/Hisobot_3_yil_matn.txt')
+OUT = os.environ.get('HISOBOT_OUT', 'out/hisobot/Hisobot_3_yil_Sirochov_A.docx')
 PAGES = json.load(open(sys.argv[1])) if len(sys.argv) > 1 else {}
 FONT = 'Times New Roman'
 
@@ -42,7 +43,13 @@ def para(text='', bold=False, align=WD_ALIGN_PARAGRAPH.JUSTIFY, indent=1.25, siz
     if after: p.paragraph_format.space_after = Pt(after)
     if keep: p.paragraph_format.keep_with_next = True
     if text:
-        r = p.add_run(uz(text)); r.bold = bold; r.italic = italic; r.font.size = Pt(size)
+        m = re.match(r'^(– )?\*\*(.+?)\*\*(.*)$', text)
+        if m:
+            if m.group(1): r = p.add_run(m.group(1)); r.font.size = Pt(size)
+            r = p.add_run(uz(m.group(2))); r.bold = True; r.font.size = Pt(size)
+            r = p.add_run(uz(m.group(3))); r.bold = bold; r.italic = italic; r.font.size = Pt(size)
+        else:
+            r = p.add_run(uz(text)); r.bold = bold; r.italic = italic; r.font.size = Pt(size)
     return p
 
 def page_break():
@@ -103,6 +110,9 @@ para('Andijon – 2026', True, C, 0)
 
 # ---------------- matnni o'qish ----------------
 src = open(SRC, encoding='utf-8').read().split('\n')
+tail = []
+if '@@ILOVA' in src:
+    k = src.index('@@ILOVA'); tail = src[k + 1:]; src = src[:k]
 heads = []  # (daraja, matn)
 for l in src:
     if l.startswith('## '): heads.append((2, l[3:].strip()))
@@ -125,9 +135,16 @@ for row in t.rows:
         c.paragraphs[0].paragraph_format.space_before = Pt(2); c.paragraphs[0].paragraph_format.space_after = Pt(2)
 
 # ---------------- asosiy matn ----------------
-first = True; i = 0
-while i < len(src):
+def render(src):
+  i = 0
+  while i < len(src):
     l = src[i].rstrip()
+    if l.startswith('ILOVA '):
+        para(l[6:], True, WD_ALIGN_PARAGRAPH.RIGHT, 0, keep=True).paragraph_format.page_break_before = True
+        i += 1; continue
+    if l.startswith('Q: '):
+        para(l[3:], True, WD_ALIGN_PARAGRAPH.JUSTIFY, 1.25, keep=True).paragraph_format.space_before = Pt(6)
+        i += 1; continue
     if l.startswith('# '):
         para(l[2:], True, C, 0, after=6, keep=True).paragraph_format.page_break_before = True
     elif l.startswith('## '):
@@ -140,18 +157,25 @@ while i < len(src):
     elif l.startswith('TABLE '):
         rows = []; i += 1
         while src[i].strip() != 'END': rows.append(src[i].split('|')); i += 1
-        para(l[6:], False, WD_ALIGN_PARAGRAPH.RIGHT if False else C, 0, size=13, spacing=1.0, after=4, keep=True)
+        cap, _, ws = l[6:].partition('@')
+        ws = [float(x) for x in ws.split(',')] if ws else [6.0, 2.0, 3.0, 5.5]
+        para(cap, False, C, 0, size=13, spacing=1.0, after=4, keep=True)
         t = d.add_table(rows=len(rows), cols=len(rows[0])); borders(t); t.alignment = WD_TABLE_ALIGNMENT.CENTER
         for a, row in enumerate(rows):
             for b, v in enumerate(row):
-                cell(t.cell(a, b), v, a == 0 or 'jami' in row[0], 12, WD_ALIGN_PARAGRAPH.LEFT if b in (0, 3) else C)
-        widths(t, [6.0, 2.0, 3.0, 5.5])
+                cell(t.cell(a, b), v, a == 0 or 'jami' in row[0], 12 if len(ws) < 5 else 11, WD_ALIGN_PARAGRAPH.LEFT if (b in (0, 3) or len(ws) != 4 or len(v) > 12) else C)
+        widths(t, ws)
+        for row in t.rows:
+            for c in row.cells:
+                for pp in c.paragraphs: pp.paragraph_format.space_after = Pt(2)
         para(spacing=1.0)
     elif l.startswith('- '):
         para('– ' + l[2:])
     elif l.strip():
         para(l)
     i += 1
+
+render(src)
 
 # imzolar
 para(); para()
@@ -214,12 +238,15 @@ t = d.add_table(rows=len(pubs), cols=4); borders(t)
 for a, row in enumerate(pubs):
     for b, v in enumerate(row): cell(t.cell(a, b), v, a == 0, 11, C if b in (0, 3) else WD_ALIGN_PARAGRAPH.LEFT)
 widths(t, [0.9, 7.6, 5.4, 2.6])
-para('2-ilova', True, WD_ALIGN_PARAGRAPH.RIGHT, 0).paragraph_format.page_break_before = True
-for f, cap in (('map3_collector_zones.png', "Kuzatuv quduqlarining kollektorlardan masofa zonalari"),
-               ('map7_repair_cost.png', "Massivlar bo'yicha 1 ga maydonga to'g'ri kelgan ta'mir xarajati")):
+ILOVA2 = [] if os.environ.get('HISOBOT_NO_ILOVA2') else [('map3_collector_zones.png', "Kuzatuv quduqlarining kollektorlardan masofa zonalari"),
+               ('map7_repair_cost.png', "Massivlar bo'yicha 1 ga maydonga to'g'ri kelgan ta'mir xarajati")]
+if ILOVA2: para('2-ilova', True, WD_ALIGN_PARAGRAPH.RIGHT, 0).paragraph_format.page_break_before = True
+for f, cap in ILOVA2 if False else (('map3_collector_zones.png', "Kuzatuv quduqlarining kollektorlardan masofa zonalari"),
+               ('map7_repair_cost.png', "Massivlar bo'yicha 1 ga maydonga to'g'ri kelgan ta'mir xarajati")) if ILOVA2 else ():
     p = para(align=C, indent=0); p.paragraph_format.keep_with_next = True
     p.add_run().add_picture(f'figures/{f}', width=Cm(14.5))
     para(cap, False, C, 0, size=13, spacing=1.0, after=10)
+render(tail)
 
 d.save(OUT); print('saqlandi:', OUT, '| sarlavhalar:', len(allh))
 json.dump([h for _, h in allh], open('/tmp/claude-0/-home-user-PhD-uchun/95881002-1459-54a5-9516-b0661413a038/scratchpad/heads.json', 'w'), ensure_ascii=False)
