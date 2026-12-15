@@ -1,0 +1,427 @@
+CB: [ILMIY DARAJALAR BERUVCHI ___________________ RAQAMLI ILMIY KENGASH NOMI]
+SP
+CB: ANDIJON QISHLOQ XO'JALIGI VA AGROTEXNOLOGIYALAR INSTITUTI
+SP
+SP
+SP
+CB: SIROCHOV ABDUMUTALIB MUQUMJON O'G'LI
+SP
+SP
+CB: GAT TEXNOLOGIYALARI ASOSIDA MELIORATIV TIZIMLAR SAMARADORLIGI VA ISHONCHLILIGINI TA'MINLASH (ANDIJON VILOYATI MARHAMAT TUMANI MISOLIDA)
+SP
+SP
+C: 05.09.06 – Gidrotexnika va melioratsiya qurilishi
+SP
+SP
+SP
+CB: TEXNIKA FANLARI BO'YICHA FALSAFA DOKTORI (PhD) DISSERTATSIYASI AVTOREFERATI
+SP
+SP
+SP
+SP
+SP
+SP
+SP
+CB: Andijon – 2026
+PB
+L: UO'K: [__________]
+SP
+CB: Falsafa doktori (PhD) dissertatsiyasi avtoreferati mundarijasi
+CB: Оглавление автореферата диссертации доктора философии (PhD)
+CB: Contents of dissertation abstract of doctor of philosophy (PhD)
+SP
+TOC
+PB
+L: Falsafa doktori (PhD) dissertatsiyasi mavzusi O'zbekiston Respublikasi Oliy ta'lim, fan va innovatsiyalar vazirligi huzuridagi Oliy attestatsiya komissiyasida [B____.__.PhD/T____] raqam bilan ro'yxatga olingan.
+SP
+L: Dissertatsiya Andijon qishloq xo'jaligi va agrotexnologiyalar institutida bajarilgan.
+SP
+L: Dissertatsiya avtoreferati uch tilda (o'zbek, rus, ingliz (rezyume)) Ilmiy kengash veb-sahifasida ([__________]) va «ZiyoNet» axborot-ta'lim portalida (www.ziyonet.uz) joylashtirilgan.
+SP
+TABLE @4.2,7.2
+Ilmiy rahbar:|Xakimov A. texnika fanlari nomzodi, dotsent
+Rasmiy opponentlar:|[F.I.Sh., ilmiy darajasi, unvoni] [F.I.Sh., ilmiy darajasi, unvoni]
+Yetakchi tashkilot:|[tashkilot nomi]
+END
+L: Dissertatsiya himoyasi [________] huzuridagi [________] raqamli Ilmiy kengashning 2026-yil «___» _________ soat ____ dagi majlisida bo'lib o'tadi. (Manzil: [__________]. Tel.: [______]; faks: [______]; e-mail: [______].)
+SP
+L: Dissertatsiya bilan [________] Axborot-resurs markazida tanishish mumkin ([___] raqam bilan ro'yxatga olingan). (Manzil: [__________]. Tel.: [______].)
+SP
+L: Dissertatsiya avtoreferati 2026-yil «___» _________ kuni tarqatildi.
+L: (2026-yil «___» _________ dagi ____ raqamli reyestr bayonnomasi).
+SP
+SP
+TABLE @6.4,5.0
+[F.I.Sh.]|Ilmiy darajalar beruvchi ilmiy kengash raisi, [ilmiy darajasi, unvoni]
+[F.I.Sh.]|Ilmiy darajalar beruvchi ilmiy kengash ilmiy kotibi, [ilmiy darajasi, unvoni]
+[F.I.Sh.]|Ilmiy darajalar beruvchi ilmiy kengash qoshidagi ilmiy seminar raisi, [ilmiy darajasi, unvoni]
+END
+# KIRISH (falsafa doktori (PhD) dissertatsiyasi annotatsiyasi)
+
+**Dissertatsiya mavzusining dolzarbligi va zarurati.** Jahonda oziq-ovqat xavfsizligini ta'minlashda sug'oriladigan yerlar hal qiluvchi o'rin tutadi, biroq aynan shu yerlar ikkilamchi sho'rlanish va zax bosish xavfi ostida turadi. FAO ma'lumotlariga ko'ra dunyoda sho'rlangan tuproqlar maydoni 1 381 mln gektar, sug'oriladigan ekin maydonlarining taxminan 10 foizi sho'rlanishdan zarar ko'rgan. Bunga qarshi asosiy chora kollektor-drenaj tizimlaridir. Ularning ko'pchiligi o'tgan asrning o'rtalarida qurilgan va ishchi holatda saqlash har yili katta mablag' talab qiladi. Shuning uchun tizimlarning haqiqiy holatini, sizot suvlariga ta'sirini va ta'mir natijasini ishonchli ma'lumotlar asosida baholash muhim vazifadir.
+
+Respublikamizda sug'oriladigan yerlarning meliorativ holatini yaxshilash va suv xo'jaligiga raqamli texnologiyalarni joriy etish bo'yicha keng qamrovli chora-tadbirlar amalga oshirilmoqda. Suv xo'jaligini rivojlantirishning 2020–2030-yillarga mo'ljallangan konsepsiyasida umumiy uzunligi 142,9 ming km bo'lgan kollektor-drenaj tarmog'idan foydalanilayotgani qayd etilgan va suv xo'jaligi obyektlarida hisobni raqamlashtirish vazifasi belgilangan. Andijon viloyati Marhamat tumanida davlat hisobidagi 90 ta kollektorning uzunlik bo'yicha 90 foizi 50 yildan ortiq xizmat qilgan, 2017–2020-yillarda ularni ta'mirlashga 2026-yil narxlarida 48,2 mlrd so'm sarflangan. Shu bilan birga tumanda drenaj tarmog'ining raqamli xaritasi yo'q, 2009–2025-yillardagi monitoring ma'lumotlarining qariyb 15 foizi tekshiruvdan o'tmaydi, ta'mir natijasi esa bajarilgan ish hajmi bilan o'lchanadi. Bunday sharoitda tizim bo'yicha qabul qilinadigan qarorlar ishonchli ma'lumotga tayanmaydi.
+
+O'zbekiston Respublikasi Prezidentining 2020-yil 10-iyuldagi PF-6024-son, 2019-yil 23-oktabrdagi PF-5853-son, 2023-yil 11-sentabrdagi PF-158-son farmonlari, 2017-yil 27-noyabrdagi PQ-3405-son qarori hamda mazkur faoliyatga tegishli boshqa me'yoriy-huquqiy hujjatlarda belgilangan vazifalarni amalga oshirishga ushbu dissertatsiya tadqiqoti muayyan darajada xizmat qiladi.
+
+**Tadqiqotning respublika fan va texnologiyalari rivojlanishining ustuvor yo'nalishlariga mosligi.** Tadqiqot respublika fan va texnologiyalar rivojlanishining V. «Qishloq xo'jaligi, biotexnologiya, ekologiya va atrof-muhit muhofazasi» ustuvor yo'nalishi doirasida bajarilgan.
+
+**Dissertatsiya mavzusi bo'yicha xorijiy ilmiy-tadqiqotlar sharhi.** Sug'oriladigan yerlarning drenaji va meliorativ holatini baholash bo'yicha tadqiqotlar jahonning yetakchi ilmiy markazlarida olib borilmoqda: Xalqaro melioratsiya va yerlarni yaxshilash instituti (ILRI, Niderlandiya), Shimoliy Karolina shtat universiteti (AQSh), AQSh qishloq xo'jaligi vazirligining Sho'rlanish laboratoriyasi, BMT Oziq-ovqat va qishloq xo'jaligi tashkiloti (FAO), Xalqaro irrigatsiya va drenaj komissiyasi (ICID), Markaziy Osiyo davlatlararo suv xo'jaligini muvofiqlashtiruvchi komissiyasining ilmiy-axborot markazi (SIC ICWC) va Bonn universiteti Rivojlanish tadqiqotlari markazi (ZEF).
+
+Bu tadqiqotlarda drenajlar oralig'ini hisoblash va drenaj tizimlarini loyihalash usullari (ILRI), drenaj tizimi ishini modellashtirish (DRAINMOD va SALTMOD modellari), ekinlarning suv iste'molini hisoblash (FAO-56), sug'orish va drenaj tizimlari ishini baholash ko'rsatkichlari (ICID), sho'rlangan tuproqlarni tashxislash va yaxshilash usullari ishlab chiqilgan. Markaziy Osiyoda, asosan Xorazm viloyatida, sizot suvlari sathi va minerallashuvi kuzatuv quduqlari bo'yicha kriging usulida xaritalangan. Shu bilan birga xorijiy mualliflarning o'zlari drenaj tizimlari ishini baholashda hozirgacha yaxlit usul yo'qligini qayd etgan.
+
+Hozirgi vaqtda bu sohada quyidagi yo'nalishlarda tadqiqotlar olib borilmoqda: kuzatuv ma'lumotlari sifatini nazorat qilish; sizot suvi kuzatuv tarmoqlarini optimallashtirish; drenaj tizimi ishini haqiqiy holat bo'yicha baholash; tadbirlar samarasini kuzatuv ma'lumotlari asosida, tadbir o'tkazilgan va o'tkazilmagan obyektlarni solishtirib baholash.
+
+**Muammoning o'rganilganlik darajasi.** Sug'oriladigan yerlarni drenajlash nazariyasi va hisob usullari A.N.Kostyakov, S.F.Averyanov, I.P.Aydarov, A.I.Golovanov, B.S.Maslov ishlarida, drenajlarni loyihalash S.B.Hooghoudt, L.F.Ernst, D.Kirkham, J.N.Luthin, H.P.Ritzema, L.K.Smedema, W.F.Vlotman, R.W.Skaggs va R.J.Oosterbaan ishlarida ishlab chiqilgan. Sizot suvlari harakatining nazariy asoslari P.Ya.Polubarinova-Kochina, V.M.Shestakov, J.Bear, R.A.Freeze va J.A.Cherry, gidromeliorativ inshootlar ishonchliligi Ts.Ye.Mirtsxulava ishlarida berilgan. Tuproqlarning sho'rlanishi V.A.Kovda, V.V.Yegorov, N.G.Minashina, Ye.I.Pankova, L.A.Richards, I.Szabolcs, J.D.Rhoades va D.L.Corwin tadqiqotlarida yoritilgan. O'zbekiston sharoitida zax qochirish melioratsiyasi X.A.Ahmedov, meliorativ monitoring va kadastrni yuritish R.Q.Ikromov, F.A.Barayev, G'.U.Yusupov va N.M.Karimova, suv va yer resurslarini boshqarish V.A.Duxovniy, V.I.Sokolov va R.Kulmatov ishlarida bayon etilgan. GAT va geostatistika asoslari P.A.Burrough, M.F.Goodchild, G.Matheron, P.Goovaerts, R.Webster va M.A.Oliver tomonidan ishlab chiqilgan; Markaziy Osiyoda ularni sizot suvlari va sho'rlanishni baholashga M.Ibrakhimov, I.Forkutsa, A.Akramxonov, Sh.Kenjabayev va A.Pulatov qo'llagan.
+
+Bu tadqiqotlarda meliorativ tizimlarni loyihalash nazariyasi va sizot suvlarini xaritalash usullari chuqur ishlangan. Biroq barcha yondashuvlar dastlabki ma'lumotlarni to'g'ri deb oladi, va quyidagi masalalar yetarlicha o'rganilmagan: ko'p yillik monitoring ma'lumotlarining ishonchliligini baholash; drenaj tarmog'ining raqamli xaritasi bo'lmagan hududlar uchun GAT bazasini tiklash; sizot suvi sathining drenaj tarmog'iga bog'liqligini har bir quduq bo'yicha aniqlash; kollektor ta'mirining samarasini monitoring ma'lumotlari bilan o'lchash.
+
+**Dissertatsiya tadqiqotining dissertatsiya bajarilgan oliy ta'lim muassasasining ilmiy-tadqiqot ishlari rejalari bilan bog'liqligi.** Dissertatsiya tadqiqoti Andijon qishloq xo'jaligi va agrotexnologiyalar institutining ilmiy-tadqiqot ishlari rejasiga muvofiq bajarilgan [mavzu yoki loyihaning nomi, raqami va bajarilish muddati].
+
+**Tadqiqotning maqsadi** GAT texnologiyalari asosida meliorativ monitoring ma'lumotlarining ishonchliligini baholash, sizot suvlari sathining hududlar va yillar bo'yicha o'zgarishini va uning drenaj tarmog'iga bog'liqligini aniqlash, kollektor-drenaj tizimining ishonchliligi va ta'mir samarasini baholash hamda shu asosda meliorativ tizimlar samaradorligi va ishonchliligini ta'minlash bo'yicha tavsiyalar ishlab chiqishdan iborat.
+
+**Tadqiqotning vazifalari:**
+
+- meliorativ tizimlar ishonchliligi va samaradorligini baholashning mavjud usullarini tahlil qilish va hal etilmagan masalalarni aniqlash;
+
+- mavjud xaritalar va meliorativ kadastr asosida Marhamat tumani meliorativ tizimining GAT bazasini yaratish va uning aniqligini baholash;
+
+- monitoring ma'lumotlarini tekshirish tartibini ishlab chiqish, 2009–2025-yillar kuzatuv ma'lumotlarining ishonchliligini baholash va natijalarni Andijon viloyatining boshqa tumanlari bilan solishtirish;
+
+- tekshirilgan ma'lumotlar asosida sizot suvlari sathining yillar, mavsumlar va hududlar bo'yicha o'zgarishini aniqlash, sayoz sath va sho'rlanish xavfi yuqori hududlarni ajratish;
+
+- sizot suvi sathining drenaj tarmog'i, sug'orish kanallari va relyefga bog'liqligini har bir quduq bo'yicha baholash;
+
+- tizim elementlarining ishonchlilik ko'rsatkichlarini aniqlash, talab etiladigan drenaj modulini suv balansi bo'yicha hisoblash va kadastrdagi ko'rsatkichlar bilan solishtirish;
+
+- kollektor ta'mirining sizot sathiga ta'sirini, ta'mirning haqiqiy narxini va xarajatlarning massivlar bo'yicha taqsimotini baholash;
+
+- monitoring tizimini takomillashtirish, ta'mir samarasini o'lchash va mablag'larni birinchi navbatdagi massivlarga yo'naltirish bo'yicha tavsiyalar ishlab chiqish.
+
+**Tadqiqotning obyekti** Andijon viloyati Marhamat tumani sug'oriladigan yerlarining meliorativ tizimi: umumiy uzunligi 265,8 km bo'lgan 90 ta kollektor, 370,7 km uzunlikdagi 332 ta xo'jalik ichki zovuri va sakkizta massivdagi 188 ta kuzatuv qudug'i. Solishtirish uchun Andijon viloyatining 14 ta tumanidagi 1 973 ta kuzatuv qudug'i ma'lumotlari olingan.
+
+**Tadqiqotning predmeti** monitoring ma'lumotlarining ishonchliligi, sizot suvlari sathi va minerallashuvining hududlar va yillar bo'yicha o'zgarishi, ularning drenaj tarmog'iga bog'liqligi hamda tizim ishonchliligi va ta'mir samarasini baholash usullari.
+
+**Tadqiqotning usullari.** Tadqiqotda GAT tahlili (xaritalarni koordinataga bog'lash, tarmoqni xaritadan raqamlash, massiv chegaralarini tiklash), geostatistika (variogramma va kriging, xarita aniqligini tekshirish, ehtimollik xaritalari), matematik statistika (Mann–Kendall va Pettitt mezonlari, Sen qiyaligi, korrelyatsiya va regressiya), ta'mirdan oldingi va keyingi sathni ta'mirlangan va ta'mirlanmagan kollektorlar yonidagi quduqlarda solishtirish usuli, FAO-56 usulida suv balansi va Manning formulasi bo'yicha gidravlik hisob qo'llanilgan.
+
+**Tadqiqotning ilmiy yangiligi** quyidagilardan iborat:
+
+- mavjud xaritalardan drenaj tarmog'ining GAT bazasini tiklash usuli ishlab chiqilgan: kuzatuv quduqlari tayanch nuqta bo'lib xizmat qilgan, massiv chegaralari tiklangan, kollektorlar kadastr bilan bog'langan, tarmoq ko'rsatkichlari va ta'mir xarajatlari massivlar bo'yicha taqsimlangan;
+
+- ko'p yillik monitoring ma'lumotlarining ishonchliligini baholash usuli ishlab chiqilgan: yil ichidagi o'zgarmaslik, o'lchov birligi va kuzatuv tarmog'i tarkibi bo'yicha uchta tekshiruv qoidasi va quduq qurigan holatlarni aniqlash tartibi asoslangan; ma'lumotlardagi nuqsonlar tasodifiy emas, sath chuqurligiga bog'liq ekani Marhamat tumani massivlari va Andijon viloyatining 14 ta tumani misolida ko'rsatilgan;
+
+- sizot suvi sathining ko'p yillik o'zgarishini faqat doimiy kuzatilgan quduqlar bo'yicha baholash tartibi asoslangan; tekshiruvsiz hisob o'zgarish tezligini 1,3 baravar oshirib ko'rsatishi va tuman o'rtachasi massivlardagi turlicha o'zgarishlarni yashirishi aniqlangan;
+
+- oddiy sath xaritasi (kriging) sayoz sathli maydonni o'nlab baravar kam ko'rsatishi aniqlangan; uning o'rniga sathning kritik chuqurlikdan sayoz bo'lish ehtimoli xaritasi va xarita aniqligini oshirish uchun zarur quduqlar sonini aniqlash usuli taklif etilgan;
+
+- sizot suvi sathining kollektorgacha masofa va tarmoq zichligiga bog'liqligi har bir quduq bo'yicha aniqlangan; bir yildagi turli joylarni solishtirish drenaj samarasini ko'rsatmasligi asoslangan; kollektordan uzoqda sath tezroq chuqurlashgani aniqlangan;
+
+- kollektor ta'mirining sizot sathiga ta'sirini monitoring ma'lumotlari bilan baholash usuli taklif etilgan: ta'mirdan oldingi va keyingi sath ta'mirlangan va ta'mirlanmagan kollektorlar yonidagi quduqlarda solishtiriladi; usulning qo'llanish chegaralari va ta'sirni aniqlash uchun zarur quduqlar soni asoslangan.
+
+**Tadqiqotning amaliy natijalari** quyidagilardan iborat:
+
+- Marhamat tumani meliorativ tizimining GAT bazasi yaratilgan: kuzatuv quduqlari, kollektorlar, kanallar va massiv chegaralari kadastr ma'lumotlari bilan birga;
+
+- 2009–2025-yillar monitoring ma'lumotlarining tekshirilgan bazasi va tekshiruv dasturi yaratilgan, dastur viloyat miqyosida (914 169 ta o'lchov) sinovdan o'tkazilgan;
+
+- sizot suvi sathi, xarita xatosi va yozgi sayoz sath ehtimoli xaritalari tuzilgan; yozgi sath (2019–2025-yillar) va minerallashuvning yagona ishonchli davri (2004–2010-yillar) bo'yicha sho'rlanish xavfi ostidagi 56 ta quduq aniqlangan va massivlar uchta ustuvorlik guruhiga ajratilgan;
+
+- kollektor ta'mirining 2026-yil narxlaridagi haqiqiy narxi (1 km uchun o'rtacha 348 mln so'm) va ta'mir turlari orasidagi narx farqi aniqlangan; ta'mir turini o'zan holatiga qarab tanlash 2017–2020-yillar xarajatlarini 22–44 foizga kamaytirishi mumkinligi ko'rsatilgan;
+
+- monitoring tizimini takomillashtirish, ta'mir navbatini aniqlash va ta'mir samarasini o'lchash bo'yicha 15 ta tavsiya ishlab chiqilgan.
+
+**Tadqiqot natijalarining ishonchliligi** rasmiy monitoring va kadastr ma'lumotlari ishlatilgani va oldindan tekshirilgani, xaritani bog'lash aniqligi 181 ta tayanch nuqta bo'yicha baholangani, xaritalar aniqligi qo'shimcha tekshiruv bilan tasdiqlangani, asosiy natijalar chegaralar va shartlar o'zgartirilganda ham saqlanishi tekshirilgani, statistik xulosalar ishonch oraliqlari bilan berilgani, natijalar viloyatning boshqa tumanlarida sinalgani va barcha hisoblarni dastur orqali takrorlash mumkinligi bilan izohlanadi.
+
+**Tadqiqot natijalarining ilmiy va amaliy ahamiyati.** Ilmiy ahamiyati shundaki, meliorativ tizimlarni baholashda monitoring ma'lumotlarini tekshirish alohida bosqich sifatida asoslangan, ma'lumotlardagi nuqsonlar tasodifiy emasligi ko'rsatilgan, sizot suvi sathi va drenaj tarmog'i orasidagi bog'lanish har bir quduq bo'yicha aniqlangan, drenaj samarasini turli joylarni emas, bir joyning o'zini vaqt bo'yicha solishtirib baholash kerakligi ko'rsatilgan.
+
+Amaliy ahamiyati shundaki, suv xo'jaligi tashkilotlari monitoring ma'lumotlarini tekshirish vositasi, drenaj tarmog'ining raqamli bazasini tiklash usuli, meliorativ xavf xaritalari, birinchi navbatdagi massivlar ro'yxati, ta'mirning haqiqiy narxi va ta'mir samarasini o'lchash uchun kuzatuv tarmog'iga talablarni oladi. Dissertatsiya natijalaridan Marhamat tumani sug'oriladigan yerlarining meliorativ holatini o'rganish va rejimini maqbullashtirish bo'yicha tumanga topshirilgan tavsiyanomada foydalanilgan.
+
+**Tadqiqot natijalarining aprobatsiyasi.** Tadqiqot natijalari [soni] ta xalqaro va [soni] ta respublika ilmiy-amaliy anjumanlarida muhokamadan o'tkazilgan [anjumanlar nomi, joyi va sanasi].
+
+**Tadqiqot natijalarining e'lon qilinganligi.** Dissertatsiya mavzusi bo'yicha jami 5 ta ilmiy ish chop etilgan, shulardan O'zbekiston Respublikasi Oliy attestatsiya komissiyasining dissertatsiyalar asosiy ilmiy natijalarini chop etish tavsiya etilgan ilmiy nashrlarida 1 ta maqola respublika jurnalida nashr etilgan [nashrga qabul qilingan ishlar qo'shilgach yangilanadi].
+
+**Dissertatsiyaning tuzilishi va hajmi.** Dissertatsiya kirish, to'rtta bob, umumiy xulosalar, 139 nomdagi foydalanilgan adabiyotlar ro'yxati va ilovalardan iborat. Dissertatsiyaning asosiy matni 114 betni tashkil etadi.
+
+# DISSERTATSIYANING ASOSIY MAZMUNI
+
+**Kirish** qismida o'tkazilgan tadqiqotlarning dolzarbligi va zarurati asoslangan, tadqiqotning maqsadi va vazifalari, obyekti va predmeti tavsiflangan, respublika fan va texnologiyalari rivojlanishining ustuvor yo'nalishlariga mosligi ko'rsatilgan, tadqiqotning ilmiy yangiligi va amaliy natijalari bayon qilingan, olingan natijalarning ilmiy va amaliy ahamiyati ochib berilgan, aprobatsiyasi, e'lon qilinganligi va dissertatsiyaning tuzilishi bo'yicha ma'lumotlar keltirilgan.
+
+Dissertatsiyaning **«Meliorativ tizimlar samaradorligi va ishonchliligini baholashning hozirgi holati»** deb nomlangan birinchi bobida kollektor-drenaj tizimlarining holati va muammolari, tizimni baholashning uchta yondashuvi, meliorativ monitoringda GAT va geostatistik usullarning qo'llanilishi hamda monitoring ma'lumotlarining sifati masalasi tahlil qilingan.
+
+Meliorativ tizimni baholashning uchta yondashuvi — loyihaviy-gidravlik, rejim ko'rsatkichlari bo'yicha va ishonchlilik nazariyasi — solishtirilgan. Loyihaviy yondashuv tizimning loyihadagi holatini ko'rsatadi, haqiqiy holatini emas; rejim ko'rsatkichlari bo'yicha baho natijani o'lchaydi, lekin uning sababini ko'rsatmaydi va to'liq monitoring ma'lumotlarining to'g'riligiga tayanadi; ishonchlilik nazariyasi uchun zarur bo'lgan nosozliklar va ta'mirlar hisobi esa amalda yuritilmaydi. Ta'mir samarasi bajarilgan ish hajmi bilan o'lchanadi; tadbir o'tkazilgan va o'tkazilmagan obyektlarni solishtirish usuli mavjud, ammo u drenaj tizimlariga kuzatuv quduqlari ma'lumotlari asosida qo'llanilmagan.
+
+Markaziy Osiyodagi tadqiqotlarning aksariyati Quyi Amudaryo hududiga tegishli, Farg'ona vodiysi bo'yicha bunday ishlar kam; drenaj tarmog'i odatda xaritada fon sifatida ko'rsatiladi va sizot suvlari bilan son jihatdan bog'lanmaydi. Monitoring ma'lumotlarining bir jinsliligi, quduqlar tarkibining o'zgarishi va quruq quduqlar muammosi meliorativ adabiyotda deyarli yoritilmagan. Natijada to'rtta hal etilmagan masala aniqlanib, tadqiqotning asosiy qoidasi belgilangan: tizim ishonchliligini baholashdan oldin ma'lumotlarning ishonchliligini baholash kerak.
+
+Dissertatsiyaning **«Tadqiqot obyekti, ma'lumotlar va usullar»** deb nomlangan ikkinchi bobida Marhamat tumanining tabiiy-meliorativ sharoiti, meliorativ tizimning tarkibi, GAT bazasini yaratish tartibi, monitoring ma'lumotlarini tekshirish qoidalari va tahlil usullari bayon etilgan.
+
+Tuman iqlimi qurg'oqchil: yillik yog'in 323 mm, bug'lanuvchanlik 1 185 mm. Sizot suvi sathi yog'in eng ko'p bo'lgan bahorda emas, sug'orish eng jadal bo'lgan iyul–avgustda eng sayoz bo'ladi; bu sizot suvlarining asosiy to'yinish manbai sug'orish ekani bilan mos keladi. Kadastrga ko'ra tumanda 621,1 km ochiq va 91,7 km yopiq-yotiq drenaj tarmog'i, 455 ta gidrotexnik inshoot bor, ulardan suv o'lchash inshootlari atigi oltita (1-rasm). Kuzatuv quduqlarining chuqurlik medianasi 3,2 m, shuning uchun sath chuqur joylarda ular quriydi.
+
+IMG map1_location.png|11.3|1-rasm. Tadqiqot hududining joylashuvi, massivlari va meliorativ tizimi
+
+Tumanda drenaj tarmog'ining raqamli xaritasi yo'q edi. Kuzatuv quduqlari ham koordinatalar jadvalida, ham xaritada borligidan foydalanib, ular tayanch nuqta sifatida olindi va xarita joyga chiqmasdan koordinataga bog'landi. Raqami ikki manbada mos kelgan 181 ta quduq bo'yicha bog'lash xatosi o'rtacha 1,9 m; 214,6 km kollektor va 170,9 km kanal raqamlandi, 60 ta kollektorga kadastr ma'lumotlari biriktirildi, sakkizta massiv chegarasi tiklandi (2-rasm).
+
+IMG fig23_gis_layers.png|11.3|2-rasm. Yaratilgan GAT bazasining tuzilishi
+
+Monitoring ma'lumotlarini tekshirishning uchta qoidasi taklif etildi: yil ichidagi o'zgarmaslik (bir yildagi o'lchovlarning kamida 30/36 qismi bir xil bo'lsa, quduq-yil yaroqsiz), o'lchov birligi va kuzatuv tarmog'i tarkibi. Quduq qurigan holatlar alohida belgilanadi: sath quduq chuqurligiga yaqin bo'lsa, haqiqiy sath undan chuqurroq deb olinadi. Qoidalar dasturga aylantirilgan va qo'shimcha o'lchov talab qilmaydi; birinchi qoidaning chegarasi 3 dan 12 gacha o'zgartirilganda natija deyarli o'zgarmaydi.
+
+Dissertatsiyaning **«Monitoring ma'lumotlarining ishonchliligi va sizot suvi sathining hududlar va yillar bo'yicha o'zgarishi»** deb nomlangan uchinchi bobida tekshiruv natijalari, sathning ko'p yillik va mavsumiy o'zgarishi, sath xaritasi va uning aniqligi, sathning drenaj tarmog'iga bog'liqligi, minerallashuv va sho'rlanish xavfi tahlil qilingan, natijalar viloyatning 14 ta tumani bilan solishtirilgan.
+
+2009–2025-yillardagi 80 636 ta sath o'lchovining 85,2 foizi yaroqli, ularning 7,7 foizi quduq qurigan holatni ko'rsatadi; 350 ta quduq-yilda yil davomida amalda bitta qiymat yozilgan. Nuqsonlar tasodifiy emas: sathi sayoz Mash'al va Istiqlol massivlarida yaroqli o'lchovlar 96–97 foiz, sathi chuqur T.Mirzayev va Y.Oxunboboyev massivlarida 52–55 foiz (3-rasm). Bu qonuniyat viloyatning 14 ta tumanida ham tasdiqlandi (ρ = +0,82).
+
+IMG map2_data_quality.png|11.3|3-rasm. Kuzatuv quduqlari bo'yicha monitoring ma'lumotlarining sifati
+
+Barcha yillarda kuzatilgan 79 ta quduq bo'yicha sath 2009-yildagi 1,57 m dan 2025-yilda 2,05 m gacha chuqurlashgan (Mann–Kendall, p = 0,0001; Sen qiyaligi yiliga 0,030–0,037 m). Tekshiruvsiz hisob bu tezlikni 1,3 baravar oshirib ko'rsatadi. O'zgarish asosan pog'ona ko'rinishida: 2009–2016-yillarda o'rtacha sath 1,60 m, 2018–2025-yillarda 1,93 m. Oltita massivda sath yiliga 3,3–5,8 sm chuqurlashgan, Z.M.Bobur massivida esa chuqurlashmagan. Sath yanvar–fevralda eng chuqur, iyul oxirida eng sayoz; yil ichidagi tebranish 0,48 m (4-rasm).
+
+IMG ch3_dynamics.png|11.3|4-rasm. Sizot suvi sathining yillar bo'yicha (a) va yil ichidagi (b) o'zgarishi
+
+Kriging xaritasining xatosi 0,78 m, ya'ni hudud o'rtachasidan atigi 13 foiz kichik. Yozda 161 ta quduqdan 39 tasida (24 foiz) sath 1,5 m dan sayoz, kriging xaritasida esa bunday maydon 0,4 foiz; quduqlar kataklar bo'yicha tenglashtirilganda ham sayoz quduqlar 21–25 foiz. Shuning uchun sathning kritik chuqurlikdan sayoz bo'lish ehtimoli xaritasi taklif etildi (5-rasm): Mash'al, Z.M.Bobur va Istiqlol massivlari maydonining 44–66 foizida bu ehtimol 0,3 dan katta. Quduqlar sonini 90 tadan oshirish xarita aniqligini oshirmaydi.
+
+IMG fig36_summer_prob.png|11.3|5-rasm. Yozgi sizot suvi sathining 1,5 m dan sayoz bo'lish ehtimoli
+
+Sath kollektorlarga yaqin va tarmoq zich joylarda sayozroq (ρ = +0,42 va −0,47); bog'lanish 0,8–1,0 km gacha kuzatiladi va qo'shni quduqlar o'xshashligi hisobga olinganda ham saqlanadi. Buning eng ehtimoliy izohi — kollektorlar tabiatan sayoz sathli joylarga qurilgan; shuning uchun bir yildagi turli joylarni solishtirib drenaj samarasini baholab bo'lmaydi. Vaqt bo'yicha esa kollektordan 800 m dan uzoqda sath tezroq chuqurlashgan: yiliga 6,3 sm, 150 m gacha bo'lgan quduqlarda esa 1,8 sm.
+
+Minerallashuv bo'yicha faqat 2004–2010-yillar ma'lumotlari ishonchli: Mash'alda 2,47 g/l, T.Mirzayev va U.Qoraboyevda 0,80–0,84 g/l. Yozgi sath (2019–2025) va minerallashuv (2004–2010) birga olinganda 111 ta quduqdan 56 tasi sho'rlanish xavfi ostida, ularning 82 foizi Mash'al, Z.M.Bobur va Istiqlol massivlarida (6-rasm).
+
+IMG map4_salinity_risk.png|11.3|6-rasm. Kuzatuv quduqlari va massivlar bo'yicha sho'rlanish xavfi
+
+Dissertatsiyaning **«Meliorativ tizim elementlarining ishonchliligi va ta'mir samaradorligi»** deb nomlangan to'rtinchi bobida kollektor va zovurlarning yoshi va ta'mir tarixi, drenaj moduli va kollektorlarning o'tkazish qobiliyati, ta'mirning sizot sathiga ta'siri, ta'mir xarajatlari, monitoring tizimini takomillashtirish bo'yicha tavsiyalar va iqtisodiy samaradorlik ko'rib chiqilgan.
+
+Kollektorlar yoshining medianasi 61 yil, uzunlikning 90 foizi 50 yildan eski; barcha kollektorlar 2010–2020-yillarda ta'mirlangan, lekin ta'mir yili kollektorning yoshi, uzunligi va sarfiga bog'liq emas (7-rasm). Bu ta'mir holatga qarab emas, dasturlar bo'yicha o'tkazilganini ko'rsatadi. Xo'jalik ichki zovurlarining 64,7 foizida ta'mir qayd etilmagan.
+
+IMG map5_collector_age_repair.png|11.3|7-rasm. Kollektorlarning yoshi va oxirgi ta'mir yili
+
+Suv balansi bo'yicha iyulda talab etiladigan drenaj moduli 0,16–0,66 l/(s·ga); 2025-yilda o'lchangan zovur oqimi (0,37 l/(s·ga)) shu oraliqqa to'g'ri keladi. Kadastrdagi sarflar to'g'ri deb olinganda 90 ta kollektordan 27–48 tasining sarfi talabdan past; o'zandagi o'simlik va loyqa o'tkazish qobiliyatini 29–61 foizga kamaytiradi.
+
+Ta'mir ta'siri ta'mirlangan 28 ta kollektor yonidagi 36 ta quduq va kollektordan uzoqdagi 45 ta quduqni solishtirish orqali baholandi. Ta'mirdan keyin sath uzoqdagi quduqlarga nisbatan chuqurlashmagan: −0,14 m (95 foizlik oraliq −0,34 … +0,06 m); kollektorlar turli yillarda ta'mirlanganini hisobga oluvchi usulda ham natija shunday. Bu ta'mir samarasiz degani emas: 0,20 m lik ta'sirni aniqlash uchun ta'mirlangan kollektorlar yonida taxminan 95 ta quduq kerak, hozir 36 ta.
+
+1 km ta'mirning 2026-yil narxlaridagi medianasi 348 mln so'm; yengil tozalash (34 mln so'm/km) va kapital ta'mir (368 mln so'm/km) narxi o'n baravar farq qiladi. 2017–2020-yillarda sarflangan 48,2 mlrd so'm meliorativ xavfga qarab taqsimlanmagan: xavf yuqori Z.M.Bobur massiviga gektariga tuman o'rtachasidan kam mablag' ajratilgan. Massivlar uch ustuvorlik guruhiga ajratildi (8-rasm) va monitoring tizimini takomillashtirish bo'yicha 15 ta tavsiya ishlab chiqildi, ularning to'qqiztasi qo'shimcha mablag' talab qilmaydi.
+
+IMG map8_priority.png|11.3|8-rasm. Massivlarning ustuvorlik guruhlari va birinchi navbatdagi tadbirlar
+
+# XULOSA
+
+«GAT texnologiyalari asosida meliorativ tizimlar samaradorligi va ishonchliligini ta'minlash (Andijon viloyati Marhamat tumani misolida)» mavzusidagi dissertatsiya bo'yicha olib borilgan tadqiqotlar natijasida quyidagi xulosalar taqdim etildi:
+
+1. Meliorativ tizimlarni baholashning mavjud usullari dastlabki ma'lumotlarni to'g'ri deb oladi, drenaj tarmog'ining joylashuvini kam hisobga oladi va ta'mir samarasini bajarilgan ish hajmi bilan o'lchaydi. Shuning uchun tadqiqotda asosiy qoida belgilandi: tizim ishonchliligini baholashdan oldin ma'lumotlarning ishonchliligini baholash kerak.
+
+2. Mavjud xaritalar va kuzatuv quduqlarining koordinatalari asosida drenaj tarmog'ining GAT bazasini tiklash usuli ishlab chiqildi: xarita 181 ta quduq orqali koordinataga bog'landi (o'rtacha xato 1,9 m), 214,6 km kollektor va 170,9 km kanal raqamlandi, sakkizta massiv chegarasi tiklandi.
+
+3. Monitoring ma'lumotlarini tekshirishning uchta qoidasi ishlab chiqildi. 2009–2025-yillardagi 80 636 ta o'lchovning 85,2 foizi yaroqli. Nuqsonlar tasodifiy emas: sathi sayoz massivlarda yaroqli o'lchovlar 96–97 foiz, sathi chuqur massivlarda 52–55 foiz; bu qonuniyat viloyatning 14 ta tumanida ham tasdiqlandi. Sababi — kuzatuv quduqlari sath chuqur joylarda yetarlicha chuqur emas.
+
+4. Doimiy kuzatilgan 79 ta quduq bo'yicha sath 2009-yildagi 1,57 m dan 2025-yilda 2,05 m gacha, yiliga 3–4 sm chuqurlashgan; tekshiruvsiz hisob bu tezlikni 1,3 baravar oshirib ko'rsatadi. Sath viloyatning 14 ta tumanidan 13 tasida ishonchli chuqurlashgan.
+
+5. Tuman o'rtachasi massivlardagi turlicha o'zgarishlarni yashiradi: oltita massivda sath yiliga 3,3–5,8 sm chuqurlashgan, Z.M.Bobur massivida esa chuqurlashmagan. Drenaj tizimini yillik o'rtacha sath bilan emas, yozgi eng sayoz sath bilan baholash kerak.
+
+6. Kriging xaritasi sayoz sathli maydonni o'nlab baravar kam ko'rsatadi: yozda quduqlarning 24 foizida sath 1,5 m dan sayoz, xaritada esa maydonning 0,4 foizida. Meliorativ holatni sathning kritik chuqurlikdan sayoz bo'lish ehtimoli xaritasi bilan baholash taklif etildi.
+
+7. Sath kollektorlarga yaqin va tarmoq zich joylarda sayozroq; bog'lanish 0,8–1,0 km gacha kuzatiladi. Shuning uchun drenaj samarasini bir yildagi turli joylarni emas, bir joyni vaqt bo'yicha solishtirib baholash kerak.
+
+8. 2019–2025-yillardagi yozgi sath va 2004–2010-yillardagi minerallashuv bo'yicha 111 ta quduqdan 56 tasi sho'rlanish xavfi ostida, ularning 82 foizi Mash'al, Z.M.Bobur va Istiqlol massivlarida; bu quduqlarda minerallashuvni qayta o'lchash zarur.
+
+9. Kollektorlarning uzunlik bo'yicha 90 foizi 50 yildan eski; ta'mir yili kollektor yoshi, uzunligi va sarfiga bog'liq emas. Eng zaif bo'g'in xo'jalik ichki zovurlari: ularning 64,7 foizida ta'mir qayd etilmagan.
+
+10. Iyulda talab etiladigan drenaj moduli 0,16–0,66 l/(s·ga), 2025-yilda o'lchangan zovur oqimi 0,37 l/(s·ga). Kadastrdagi sarflar to'g'ri deb olinganda 90 ta kollektordan 27–48 tasining sarfi talabdan past.
+
+11. Mavjud monitoring ma'lumotlarida kollektor ta'miridan keyin sizot sathi chuqurlashgani aniqlanmadi (−0,14 m; −0,34 … +0,06 m). 0,20 m lik ta'sirni ishonchli aniqlash uchun ta'mirlangan kollektorlar yonida taxminan 95 ta quduq kerak, hozir 36 ta.
+
+12. 1 km kollektor ta'mirining narxi medianasi 348 mln so'm (2026-yil narxlarida). 2017–2020-yillardagi 48,2 mlrd so'm meliorativ xavfga qarab taqsimlanmagan. Kapital ta'mirning 25–50 foizini o'zan holatiga qarab tozalash bilan almashtirish mumkin bo'lsa, xarajatlar 22–44 foizga kamayadi (taxminiy stsenariy baho).
+
+13. Birinchi navbatda Z.M.Bobur va Istiqlol massivlarida drenaj tarmog'ining texnik holatini tekshirish va ta'mirlash, Mash'al massivida sug'orish samaradorligini oshirish va minerallashuvni o'lchashni tiklash tavsiya etiladi.
+
+14. Monitoring tizimini takomillashtirish bo'yicha 15 ta tavsiya ishlab chiqildi; ulardan to'qqiztasi qo'shimcha mablag' talab qilmaydi.
+
+# ВВЕДЕНИЕ (аннотация диссертации доктора философии (PhD))
+
+**Актуальность и востребованность темы диссертации.** Орошаемые земли играют решающую роль в обеспечении продовольственной безопасности, но именно они подвержены вторичному засолению и подтоплению. По данным ФАО, площадь засолённых почв в мире составляет 1 381 млн га, около 10 % орошаемых угодий пострадали от засоления. Основной мерой борьбы с этим являются коллекторно-дренажные системы. Большинство из них построено в середине прошлого века, и их поддержание в рабочем состоянии ежегодно требует значительных средств. Поэтому оценка фактического состояния систем, их влияния на грунтовые воды и результатов ремонта на основе достоверных данных является важной задачей.
+
+В Мархаматском районе Андижанской области 90 % длины 90 государственных коллекторов эксплуатируется более 50 лет; в 2017–2020 гг. на их ремонт израсходовано 48,2 млрд сумов (в ценах 2026 г.). При этом цифровой карты дренажной сети в районе нет, около 15 % данных мониторинга за 2009–2025 гг. не проходят проверку, а результат ремонта измеряется объёмом выполненных работ.
+
+Данное диссертационное исследование в определённой степени служит выполнению задач, определённых в Указах Президента Республики Узбекистан № УП-6024 от 10 июля 2020 г., № УП-5853 от 23 октября 2019 г., № УП-158 от 11 сентября 2023 г., Постановлении № ПП-3405 от 27 ноября 2017 г. и других нормативно-правовых актах.
+
+**Соответствие исследования приоритетным направлениям развития науки и технологий республики.** Исследование выполнено в рамках приоритетного направления V. «Сельское хозяйство, биотехнология, экология и охрана окружающей среды».
+
+**Степень изученности проблемы.** Теория и методы расчёта дренажа орошаемых земель разработаны в трудах А.Н.Костякова, С.Ф.Аверьянова, И.П.Айдарова, А.И.Голованова, Б.С.Маслова, S.B.Hooghoudt, L.F.Ernst, H.P.Ritzema, L.K.Smedema, R.W.Skaggs; надёжность гидромелиоративных сооружений — в трудах Ц.Е.Мирцхулавы; мелиоративный мониторинг и кадастр в Узбекистане — в трудах Х.А.Ахмедова, Р.К.Икромова, Ф.А.Бараева и др.; основы ГИС и геостатистики — в трудах P.A.Burrough, G.Matheron, P.Goovaerts, R.Webster, M.A.Oliver; в Центральной Азии их применяли M.Ibrakhimov, A.Akramkhanov, Sh.Kenjabaev и др. Однако во всех подходах исходные данные принимаются достоверными, и недостаточно изучены: оценка достоверности многолетних данных мониторинга; восстановление базы ГИС при отсутствии цифровой карты дренажной сети; зависимость уровня грунтовых вод от дренажной сети по каждой скважине; измерение эффекта ремонта коллекторов по данным мониторинга.
+
+**Связь диссертационного исследования с планами научно-исследовательских работ высшего образовательного учреждения.** Исследование выполнено в соответствии с планом научно-исследовательских работ Андижанского института сельского хозяйства и агротехнологий [название, номер и сроки темы].
+
+**Целью исследования** является оценка достоверности данных мелиоративного мониторинга на основе ГИС-технологий, выявление пространственно-временных изменений уровня грунтовых вод и их зависимости от дренажной сети, оценка надёжности коллекторно-дренажной системы и эффекта ремонта и разработка на этой основе рекомендаций по обеспечению эффективности и надёжности мелиоративных систем.
+
+**Задачи исследования:**
+
+- анализ существующих методов оценки надёжности и эффективности мелиоративных систем и выявление нерешённых вопросов;
+
+- создание базы ГИС мелиоративной системы Мархаматского района по имеющимся картам и мелиоративному кадастру и оценка её точности;
+
+- разработка порядка проверки данных мониторинга, оценка достоверности наблюдений 2009–2025 гг. и сравнение с другими районами Андижанской области;
+
+- выявление многолетних, сезонных и пространственных изменений уровня грунтовых вод по проверенным данным, выделение территорий с высоким риском неглубокого уровня и засоления;
+
+- оценка зависимости уровня грунтовых вод от дренажной сети, оросительных каналов и рельефа по каждой скважине;
+
+- определение показателей надёжности элементов системы, расчёт требуемого дренажного модуля по водному балансу и сравнение с кадастровыми показателями;
+
+- оценка влияния ремонта коллекторов на уровень грунтовых вод, фактической стоимости ремонта и распределения затрат по массивам;
+
+- разработка рекомендаций по совершенствованию мониторинга, измерению эффекта ремонта и направлению средств в первоочередные массивы.
+
+**Объектом исследования** является мелиоративная система орошаемых земель Мархаматского района Андижанской области: 90 коллекторов общей длиной 265,8 км, 332 внутрихозяйственные дрены длиной 370,7 км и 188 наблюдательных скважин в восьми массивах; для сравнения использованы данные 1 973 скважин 14 районов области.
+
+**Предметом исследования** являются методы оценки достоверности данных мониторинга, пространственно-временных изменений уровня и минерализации грунтовых вод, их зависимости от дренажной сети, надёжности системы и эффекта ремонта.
+
+**Методы исследования.** ГИС-анализ (привязка карт, оцифровка сети, восстановление границ массивов), геостатистика (вариограмма и кригинг, оценка точности карт, карты вероятности), математическая статистика (критерии Манна–Кендалла и Петтитта, оценка Сена, корреляция и регрессия), метод сравнения уровней до и после ремонта у отремонтированных и неотремонтированных коллекторов, водный баланс по методу ФАО-56 и гидравлический расчёт по формуле Маннинга.
+
+**Научная новизна исследования** заключается в следующем:
+
+- разработан метод восстановления базы ГИС дренажной сети по имеющимся картам с использованием наблюдательных скважин в качестве опорных точек, восстановлены границы массивов, коллекторы связаны с кадастром, показатели сети и затраты на ремонт распределены по массивам;
+
+- разработан метод оценки достоверности многолетних данных мониторинга: обоснованы три правила проверки (внутригодовая неизменность, единица измерения, состав наблюдательной сети) и порядок выявления пересохших скважин; показано, что дефекты данных не случайны и зависят от глубины уровня, на примере массивов района и 14 районов Андижанской области;
+
+- обоснован порядок оценки многолетнего изменения уровня только по постоянно наблюдаемым скважинам; установлено, что расчёт без проверки завышает скорость изменения в 1,3 раза, а среднее по району скрывает различия между массивами;
+
+- установлено, что обычная карта уровня (кригинг) занижает площадь с неглубоким уровнем в десятки раз; предложены карта вероятности превышения критического уровня и метод определения числа скважин, необходимого для повышения точности карты;
+
+- установлена зависимость уровня грунтовых вод от расстояния до коллектора и густоты сети по каждой скважине; обосновано, что сравнение разных мест в один год не показывает эффекта дренажа; установлено, что вдали от коллекторов уровень понижается быстрее;
+
+- предложен метод оценки влияния ремонта коллекторов на уровень грунтовых вод по данным мониторинга, обоснованы границы его применения и необходимое число скважин.
+
+**Практические результаты исследования:**
+
+- создана база ГИС мелиоративной системы Мархаматского района (скважины, коллекторы, каналы, границы массивов с данными кадастра);
+
+- создана проверенная база данных мониторинга за 2009–2025 гг. и программа проверки, апробированная на уровне области (914 169 измерений);
+
+- составлены карты уровня, ошибки карты и вероятности неглубокого летнего уровня; выявлены 56 скважин с риском засоления, массивы разделены на три группы приоритетности;
+
+- определена фактическая стоимость ремонта (в среднем 348 млн сумов за 1 км в ценах 2026 г.); показано, что выбор вида ремонта по состоянию русла может снизить затраты 2017–2020 гг. на 22–44 %;
+
+- разработаны 15 рекомендаций по совершенствованию мониторинга, определению очерёдности ремонта и измерению его эффекта.
+
+**Достоверность результатов исследования** обеспечивается использованием официальных данных мониторинга и кадастра с их предварительной проверкой, оценкой точности привязки по 181 опорной точке, проверкой точности карт, проверкой устойчивости основных результатов к изменению пороговых значений, представлением статистических выводов с доверительными интервалами, апробацией на других районах области и воспроизводимостью всех расчётов.
+
+**Научная и практическая значимость результатов исследования.** Научная значимость состоит в обосновании проверки данных мониторинга как отдельного этапа оценки мелиоративных систем, в доказательстве неслучайного характера дефектов данных, в установлении связи уровня грунтовых вод с дренажной сетью по каждой скважине. Практическая значимость состоит в том, что водохозяйственные организации получают инструмент проверки данных, метод восстановления цифровой базы дренажной сети, карты мелиоративного риска, перечень первоочередных массивов, фактическую стоимость ремонта и требования к наблюдательной сети для измерения эффекта ремонта.
+
+**Апробация результатов исследования.** Результаты исследования обсуждены на [число] международных и [число] республиканских научно-практических конференциях.
+
+**Опубликованность результатов исследования.** По теме диссертации опубликовано 5 научных работ, из них 1 статья в научном издании, рекомендованном ВАК Республики Узбекистан для публикации основных научных результатов диссертаций.
+
+**Структура и объём диссертации.** Диссертация состоит из введения, четырёх глав, общих выводов, списка использованной литературы из 139 наименований и приложений. Объём основного текста 114 страниц.
+
+# ОСНОВНОЕ СОДЕРЖАНИЕ ДИССЕРТАЦИИ
+
+Во **введении** обоснованы актуальность и востребованность исследования, сформулированы цель и задачи, объект и предмет, показано соответствие приоритетным направлениям, изложены научная новизна и практические результаты, раскрыта значимость полученных результатов, приведены сведения об апробации, опубликованности и структуре диссертации.
+
+В первой главе **«Современное состояние оценки эффективности и надёжности мелиоративных систем»** проанализированы проблемы коллекторно-дренажных систем, три подхода к оценке (проектно-гидравлический, по режимным показателям, теория надёжности), применение ГИС и геостатистики в мелиоративном мониторинге и проблема качества данных. Выявлены четыре нерешённых вопроса и сформулировано основное правило исследования: прежде чем оценивать надёжность системы, необходимо оценить достоверность данных.
+
+Во второй главе **«Объект исследования, данные и методы»** описаны природно-мелиоративные условия района, состав мелиоративной системы, порядок создания базы ГИС, правила проверки данных и методы анализа. Карта привязана к координатам по 181 скважине (средняя ошибка 1,9 м), оцифровано 214,6 км коллекторов и 170,9 км каналов, восстановлены границы восьми массивов.
+
+В третьей главе **«Достоверность данных мониторинга и пространственно-временные изменения уровня грунтовых вод»** установлено, что 85,2 % из 80 636 измерений пригодны, а дефекты сосредоточены там, где уровень глубокий (52–55 % пригодных измерений против 96–97 % на массивах с неглубоким уровнем). По 79 постоянным скважинам уровень понизился с 1,57 м (2009) до 2,05 м (2025). Кригинг занижает площадь с уровнем мельче 1,5 м в десятки раз (24 % скважин против 0,4 % площади), поэтому предложена карта вероятности. 56 из 111 скважин находятся под риском засоления.
+
+В четвёртой главе **«Надёжность элементов мелиоративной системы и эффективность ремонта»** установлено, что год ремонта не зависит от возраста, длины и расхода коллектора; требуемый дренажный модуль в июле составляет 0,16–0,66 л/(с·га); после ремонта уровень у коллекторов не понизился относительно удалённых скважин (−0,14 м; −0,34 … +0,06 м), а для выявления эффекта 0,20 м необходимо около 95 скважин (сейчас 36). Затраты 48,2 млрд сумов не распределены по мелиоративному риску; разработаны 15 рекомендаций.
+
+# ЗАКЛЮЧЕНИЕ
+
+1. Существующие методы оценки мелиоративных систем принимают исходные данные достоверными; основное правило исследования — оценка достоверности данных предшествует оценке надёжности системы.
+
+2. Разработан метод восстановления базы ГИС дренажной сети по картам и координатам скважин (181 опорная точка, средняя ошибка 1,9 м).
+
+3. 85,2 % измерений 2009–2025 гг. пригодны; дефекты не случайны и связаны с недостаточной глубиной скважин в зонах глубокого уровня, что подтверждено в 14 районах области.
+
+4. По постоянным скважинам уровень понизился на 3–4 см в год; расчёт без проверки завышает скорость в 1,3 раза; на массиве З.М.Бобур уровень не понизился.
+
+5. Кригинг занижает площадь неглубокого уровня в десятки раз; предложена карта вероятности превышения критического уровня.
+
+6. Уровень мельче вблизи коллекторов и при густой сети (до 0,8–1,0 км); эффект дренажа следует оценивать сравнением во времени, а не между местами.
+
+7. 56 из 111 скважин находятся под риском засоления (летний уровень 2019–2025 гг., минерализация 2004–2010 гг.), 82 % — на массивах Машъал, З.М.Бобур и Истиклол.
+
+8. Эффект ремонта по существующей сети не выявлен; для выявления эффекта 0,20 м нужно около 95 скважин у отремонтированных коллекторов.
+
+9. Затраты на ремонт не распределены по мелиоративному риску; выбор вида ремонта по состоянию русла может снизить затраты на 22–44 % (оценочный сценарий); в первую очередь рекомендуется обследование и ремонт сети на массивах З.М.Бобур и Истиклол.
+
+# INTRODUCTION (abstract of the PhD dissertation)
+
+**The aim of the research** is to assess the reliability of land reclamation monitoring data on the basis of GIS technologies, to determine spatial and temporal changes of the groundwater level and their dependence on the drainage network, to assess the reliability of the collector-drainage system and the effect of its repair, and on this basis to develop recommendations for ensuring the efficiency and reliability of reclamation systems.
+
+**The objectives of the research:**
+
+- to analyse existing methods for assessing the reliability and efficiency of reclamation systems and identify unresolved problems;
+
+- to create a GIS database of the reclamation system of Marhamat district from existing maps and the reclamation cadastre and assess its accuracy;
+
+- to develop a procedure for screening monitoring data, assess the reliability of 2009–2025 observations and compare the results with other districts of Andijan region;
+
+- to determine long-term, seasonal and spatial changes of the groundwater level from screened data and identify areas with a high risk of shallow water table and salinity;
+
+- to assess the dependence of the groundwater level on the drainage network, irrigation canals and relief for each well;
+
+- to determine reliability indicators of system elements, calculate the required drainage coefficient from the water balance and compare it with cadastre data;
+
+- to assess the effect of collector repair on the groundwater level, the actual cost of repair and the distribution of costs among irrigated blocks;
+
+- to develop recommendations for improving monitoring, measuring the effect of repair and directing funds to priority blocks.
+
+**The object of the research** is the reclamation system of irrigated lands of Marhamat district, Andijan region: 90 collectors (265.8 km), 332 on-farm drains (370.7 km) and 188 observation wells in eight irrigated blocks; data of 1,973 wells in 14 districts of the region were used for comparison.
+
+**The subject of the research** is methods for assessing the reliability of monitoring data, spatial and temporal changes of the groundwater level and salinity, their dependence on the drainage network, system reliability and the effect of repair.
+
+**Research methods.** GIS analysis (map georeferencing, network digitising, reconstruction of block boundaries), geostatistics (variogram and kriging, map accuracy assessment, probability maps), statistics (Mann–Kendall and Pettitt tests, Sen's slope, correlation and regression), comparison of levels before and after repair near repaired and unrepaired collectors, FAO-56 water balance and Manning hydraulic calculation.
+
+**The scientific novelty of the research:**
+
+- a method was developed to reconstruct a GIS database of the drainage network from existing maps using observation wells as control points;
+
+- a method was developed to assess the reliability of long-term monitoring data (three screening rules and detection of dry wells); data defects were shown to be non-random and to depend on the water-table depth in the district and in 14 districts of Andijan region;
+
+- a procedure was substantiated to assess long-term change only from continuously observed wells; unscreened data overstate the rate of change by a factor of 1.3;
+
+- ordinary kriging was shown to underestimate the shallow water-table area by more than an order of magnitude; a probability map of exceeding the critical depth was proposed;
+
+- the dependence of the groundwater level on distance to collectors and network density was established for each well; comparing different places in one year was shown not to reveal the drainage effect;
+
+- a method was proposed to assess the effect of collector repair on the groundwater level from monitoring data, with its limits and the required number of wells.
+
+**Practical results of the research:** a GIS database of the reclamation system; a screened 2009–2025 monitoring database and screening program tested on 914,169 regional measurements; maps of the probability of shallow summer water table and 56 wells at risk of salinity; the actual cost of repair (median 348 million soums per km in 2026 prices) and a possible 22–44 % cost reduction by choosing the type of repair by channel condition; 15 recommendations for improving monitoring.
+
+**The reliability of the research results** is ensured by the use of official monitoring and cadastre data screened in advance, accuracy assessment on 181 control points, map validation, sensitivity checks, confidence intervals, testing in other districts and reproducible calculations.
+
+**Approbation of the research results.** The results were discussed at [number] international and [number] national scientific and practical conferences.
+
+**Publication of the research results.** 5 scientific works have been published on the topic of the dissertation, including 1 article in a scientific journal recommended by the Higher Attestation Commission of the Republic of Uzbekistan.
+
+**The structure and volume of the dissertation.** The dissertation consists of an introduction, four chapters, general conclusions, a list of 139 references and appendices. The main text is 114 pages.
+
+# E'LON QILINGAN ISHLAR RO'YXATI
+
+CB: Список опубликованных работ
+CB: List of published works
+SP
+CB: I bo'lim (I часть; part I)
+REF 1. Karabayev A., Sirochov A. Meliorativ monitoring ma'lumotlarining ishonchliligini avtomatik nazorat qilish algoritmi // Mashinasozlik ilmiy-texnika jurnali. – Andijon, 2026. – №2. – B. 105–111. [OAK ro'yxatidagi jurnal; 05.00.00 №__]
+SP
+CB: II bo'lim (II часть; part II)
+REF 2. Karabayev A., Sirochov A. Грунт сувлари оптимал сатҳини аниқлаш // «Ilm-fan va innovatsiya» ilmiy-amaliy konferensiyasi materiallari. – [shahar, yil]. – B. 4–7.
+REF 3. Karabayev A., Sirochov A. Nomonoton ko'rsatkichlarni integral bahoga kiritish va sug'oriladigan yerlarni meliorativ holat bo'yicha rayonlashtirish // [konferensiya nomi, shahar, yil]. – B. [__].
+REF 4. Karabayev A., Sirochov A. Meliorativ tizimlar samaradorligi va ishonchliligini ta'minlashning mavjud yondashuvlari // «Barqaror qishloq xo'jaligi va oziq-ovqat xavfsizligi» konferensiyasi materiallari. – [shahar, yil]. – B. [__].
+REF 5. Sirochov A. Zamonaviy texnologiyalar (GIS) asosida kollektor-drenaj tizimlarining samaradorligini optimallashtirish // [konferensiya nomi, shahar, yil]. – B. [__].
+REF [Nashr etilgach qo'shiladi: 6–12-ishlar (xorijiy jurnal maqolasi, OAK ro'yxatidagi 2 ta maqola, 2 ta xalqaro va 2 ta respublika konferensiyasi materiali).]
+PB
+SP
+SP
+SP
+SP
+SP
+SP
+SP
+SP
+SP
+SP
+C: Avtoreferat «[______]» jurnali tahririyatida tahrirdan o'tkazildi
+C: (2026-yil «___» _________)
+SP
+SP
+C: Bosishga ruxsat etildi: «___» _________ 2026-yil.
+C: Bichimi 60×84 1/16. «Times New Roman» garniturasi.
+C: Raqamli bosma usulda bosildi.
+C: Shartli bosma tabog'i: ___. Adadi: ___. Buyurtma: № ___.
+SP
+C: [Bosmaxona nomi va manzili]
