@@ -50,17 +50,19 @@ monitoring tizimini takomillashtirish, ta’mir samarasini o’lchash va mablag�
 
 **Tadqiqotning ilmiy yangiligi** quyidagilardan iborat:
 
-mavjud xaritalardan drenaj tarmog’ining GAT bazasini tiklash usuli ishlab chiqilgan: kuzatuv quduqlari tayanch nuqta bo’lib xizmat qilgan, massiv chegaralari tiklangan, kollektorlar kadastr bilan bog’langan, tarmoq ko’rsatkichlari va ta’mir xarajatlari massivlar bo’yicha taqsimlangan;
+kuzatuv quduqlarini tayanch nuqta sifatida qo’llab, mavjud xaritalar va meliorativ kadastr asosida drenaj tarmog’ining GAT bazasini tiklash usuli ishlab chiqilgan;
 
-ko’p yillik monitoring ma’lumotlarining ishonchliligini baholash usuli ishlab chiqilgan: yil ichidagi o’zgarmaslik, o’lchov birligi va kuzatuv tarmog’i tarkibi bo’yicha uchta tekshiruv qoidasi va quduq qurigan holatlarni aniqlash tartibi asoslangan; ma’lumotlardagi nuqsonlar tasodifiy emas, sath chuqurligiga bog’liq ekani Marhamat tumani massivlari va Andijon viloyatining 14 ta tumani misolida ko’rsatilgan;
+yil ichidagi o’zgarmaslik, o’lchov birligi va kuzatuv tarmog’i tarkibi bo’yicha uchta tekshiruv qoidasi hamda quduq qurigan holatlarni aniqlash tartibi asosida ko’p yillik meliorativ monitoring ma’lumotlarining ishonchliligini baholash usuli ishlab chiqilgan;
 
-sizot suvi sathining ko’p yillik o’zgarishini faqat doimiy kuzatilgan quduqlar bo’yicha baholash tartibi asoslangan; tekshiruvsiz hisob o’zgarish tezligini 1,3 baravar oshirib ko’rsatishi va tuman o’rtachasi massivlardagi turlicha o’zgarishlarni yashirishi aniqlangan;
+sizot suvi sathining ko’p yillik o’zgarishini faqat doimiy kuzatilgan quduqlar bo’yicha baholash tartibi asoslangan, bu tekshiruvsiz hisobda o’zgarish tezligining 1,3 baravar oshirib ko’rsatilishini bartaraf etadi;
 
-oddiy sath xaritasi (kriging) sayoz sathli maydonni o’nlab baravar kam ko’rsatishi aniqlangan; uning o’rniga sathning kritik chuqurlikdan sayoz bo’lish ehtimoli xaritasi va xarita aniqligini oshirish uchun zarur quduqlar sonini aniqlash usuli taklif etilgan;
+kriging xaritasi o’rniga yozgi sathning kritik chuqurlikdan sayoz bo’lish ehtimoli xaritasi asosida sayoz sathli hududlarni ajratish va xarita aniqligi uchun zarur quduqlar sonini aniqlash usuli taklif etilgan;
 
-sizot suvi sathining kollektorgacha masofa va tarmoq zichligiga bog’liqligi har bir quduq bo’yicha aniqlangan; bir yildagi turli joylarni solishtirish drenaj samarasini ko’rsatmasligi asoslangan; kollektordan uzoqda sath tezroq chuqurlashgani aniqlangan;
+drenaj samarasini bir yildagi turli joylarni emas, bir quduqning o’zini vaqt bo’yicha solishtirib baholash zarurligi asoslangan, sath o’zgarishining kollektorgacha masofa va tarmoq zichligiga bog’liqligi har bir quduq bo’yicha aniqlangan;
 
-kollektor ta’mirining sizot sathiga ta’sirini monitoring ma’lumotlari bilan baholash usuli taklif etilgan: ta’mirdan oldingi va keyingi sath ta’mirlangan va ta’mirlanmagan kollektorlar yonidagi quduqlarda solishtiriladi; usulning qo’llanish chegaralari va ta’sirni aniqlash uchun zarur quduqlar soni asoslangan.
+kollektorlarning suv o’tkazish qobiliyatini suv balansi bo’yicha hisoblangan va tuman zovur oqimi bilan tekshirilgan talab etiladigan drenaj moduli bilan solishtirib baholash tartibi asoslangan;
+
+ta’mirdan oldingi va keyingi sathni ta’mirlangan va ta’mirlanmagan kollektorlar yonidagi quduqlarda solishtirish asosida kollektor ta’mirining sizot sathiga ta’sirini baholash usuli ishlab chiqilgan, usulning qo’llanish chegaralari va zarur quduqlar soni asoslangan.
 
 **Tadqiqotning amaliy natijalari** quyidagilardan iborat:
 
