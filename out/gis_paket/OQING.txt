@@ -1,0 +1,65 @@
+MARHAMAT TUMANI MELIORATIV TIZIMINING GAT PAKETI
+Dissertatsiya: «GAT texnologiyalari asosida meliorativ tizimlar samaradorligi va ishonchliligini ta'minlash» (Sirochov A.)
+
+QANDAY OCHILADI
+QGIS (bepul, qgis.org) da: Layer → Add Layer → Add Vector Layer → Marhamat_GAT.gpkg ni tanlang
+yoki faylni QGIS oynasiga sudrab tashlang. Qatlamlar o'z ranglari bilan ochiladi (uslublar fayl ichida).
+ArcGIS Pro ham GeoPackage (.gpkg) ni to'g'ridan-to'g'ri ochadi.
+Tahrirlash: qatlamni tanlang → «Toggle Editing» (qalam belgisi) → o'zgartiring → saqlang.
+
+KOORDINATALAR TIZIMI
+Marhamat_GAT.gpkg va Relyef_DEM30_UTM43.tif — WGS 84 / UTM 43N (EPSG:32643), metrlarda.
+Dissertatsiyadagi barcha masofa, uzunlik va maydon hisoblari shu tizimda bajarilgan.
+Mamuriy_chegaralar.gpkg va geojson_WGS84 papkasi — WGS 84 (EPSG:4326), gradusda.
+
+MARHAMAT_GAT.GPKG QATLAMLARI
+
+1. tuman_chegarasi (poligon, 1 ta) — Marhamat tumani chegarasi.
+
+2. massivlar (poligon, 8 ta) — 2.3-§ da tiklangan massiv chegaralari.
+   massiv            massiv nomi (lotin)
+   massiv_manba      manbadagi nomi
+   maydon_ga         umumiy maydon, ga
+   sugoriladigan_ga  sug'oriladigan maydon, ga
+
+3. kollektorlar (chiziq, 332 bo'lak) — xaritadan raqamlangan kollektor bo'laklari.
+   130 bo'lak (214,6 km) kadastrdagi 60 ta kollektor bilan bog'langan; qolganlari nomsiz.
+   bolak_uzunligi_m            bo'lak uzunligi, m
+   kadastr_nomi                kadastrdagi nomi (bog'lanmaganida bo'sh)
+   tamir_yili                  kadastrdagi oxirgi ta'mir yili
+   foydalanishga_topshirilgan  qurilgan yili
+   kadastr_no, sinf, sarf_oxirida_m3s, kadastr_uzunlik_km, xizmat_maydoni_ga, tashkilot,
+   tamir_turi, tamir_pk, tamir_pudratchi, tamir_narxi_mln_som, balans_qiymati — meliorativ kadastrdan
+   (kollektor nomi bo'yicha qo'shilgan; bitta kollektorning hamma bo'laklarida bir xil).
+
+4. kanallar (chiziq, 426 bo'lak) — xaritadan raqamlangan sug'orish kanallari.
+   uzunlik_m  bo'lak uzunligi, m
+
+5. kuzatuv_quduqlari (nuqta, 188 ta) — tahlilda ishlatilgan kuzatuv quduqlari.
+   quduq_no, massiv, x_utm43, y_utm43
+   olchovlar_soni, kuzatuv_yillari, yaroqli_olchov_foiz, ozgarmas_yillar  — ma'lumotlar sifati (3.1-§, 2-xarita)
+   quduq_chuqurligi_m, pasport_chuqurligi_sm, qurilgan_yil                — quduq pasporti
+   kollektorgacha_m, kanalgacha_m, kollektor_uzunligi_1km_m              — tarmoqqa masofa va zichlik (3.4-§)
+   sath_ortacha_m, sath_2009_2016_m, sath_2019_2025_m, sath_yozgi_m, sath_2024_04_m — sizot suvi sathi, m
+   sath_yozgi_2019_2025_m   iyul–avgust o'rtacha sathi, 2019–2025 (3-xarita)
+   kollektor_zonasi         0: 0–150 m; 1: 150–400 m; 2: 400–800 m; 3: > 800 m
+   sen_qiyaligi_m_yil, trend_p  ko'p yillik o'zgarish tezligi (Sen) va Mann–Kendall p qiymati
+   minerallashuv_2024_04_gl, minerallashuv_mediana_gl — minerallashuv, g/l
+   shorlanish_xavfi         0: qolganlari; 1: yuqori (sath 1,5–2,0 m, ≥ 1 g/l);
+                            2: juda yuqori (sath < 1,5 m, ≥ 1 g/l) — 4-xarita, jami 56 ta
+   Bo'sh qiymat — shu ko'rsatkich uchun ma'lumot yetarli emas.
+
+BOSHQA FAYLLAR
+Relyef_DEM30_UTM43.tif   Copernicus GLO-30 relyef modeli, 30 m piksel (2.1-§; xaritalarda fon sifatida)
+Mamuriy_chegaralar.gpkg  O'zbekiston, viloyatlar, tumanlar va qo'shni davlatlar (1-xarita uchun)
+geojson_WGS84/           dissertatsiya skriptlari ishlatadigan manba fayllar (o'zgartirilmagan nusxa);
+                         georef.json — qog'oz xaritani bog'lash parametrlari (181 tayanch nuqta, RMSE 11,9 m)
+jadvallar/               kadastr (collectors.csv, inner_drains.csv), massiv maydonlari, quduq pasportlari,
+                         monitoring qatorlari (gw_levels_long.csv), minerallashuv 1999–2015, ta'mir paneli,
+                         drenaj moduli va ta'mir xarajatlari hisob jadvallari
+
+MUHIM
+- Bu paket nusxa. Unda o'zgartirilgan narsa dissertatsiyadagi xarita va raqamlarga o'z-o'zidan o'tmaydi:
+  rasmlar va hisoblar geojson_WGS84 dagi manba fayllardan skriptlar orqali tuziladi. Tahrirlangan faylni
+  qaytarsangiz, xarita va raqamlar qayta hisoblanadi; shunda matndagi qiymatlar ham o'zgarishi mumkin.
+- Qog'oz xaritaning skan fayli bu paketga kirmagan.
