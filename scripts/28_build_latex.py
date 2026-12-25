@@ -45,7 +45,7 @@ title = r"""
 \begin{titlepage}\setstretch{1.15}\centering
 {\bfseries OʻZBEKISTON RESPUBLIKASI QISHLOQ XOʻJALIGI VAZIRLIGI\\[4pt] ANDIJON QISHLOQ XOʻJALIGI VA AGROTEXNOLOGIYALAR INSTITUTI\par}
 \vspace{20mm}
-\hfill\begin{tabular}{l}Qoʻlyozma huquqida\\ UDK: \toldir{\hspace{25mm}}\end{tabular}
+\hfill\begin{tabular}{l}Qoʻlyozma huquqida\\ UDK: \underline{\hspace{25mm}}\end{tabular}
 \vspace{25mm}
 
 {\bfseries SIROCHOV ABDUMUTALIB\par}
@@ -69,5 +69,9 @@ open('latex/Dissertatsiya.tex', 'w', encoding='utf-8').write(pre + title + b + '
 # rasmlar yo'li
 if not os.path.exists('latex/figures'): os.symlink('../figures', 'latex/figures')
 sk = os.path.abspath('.agents/skills/latex-document-skill/scripts/compile_latex.sh')
-r = subprocess.run(['bash', sk, 'Dissertatsiya.tex', '--engine', 'xelatex', '--quiet'], cwd='latex')
+if os.path.exists(sk):
+    r = subprocess.run(['bash', sk, 'Dissertatsiya.tex', '--engine', 'xelatex', '--quiet'], cwd='latex')
+else:  # skill skripti yo'q bo'lsa: xelatex ikki marta (mundarija uchun)
+    for _ in range(2):
+        subprocess.run(['xelatex', '-interaction=nonstopmode', '-halt-on-error', 'Dissertatsiya.tex'], cwd='latex', stdout=subprocess.DEVNULL, check=True)
 shutil.copy('latex/Dissertatsiya.pdf', 'out/Dissertatsiya_Sirochov_A_OAK.pdf'); print('pdf ok')

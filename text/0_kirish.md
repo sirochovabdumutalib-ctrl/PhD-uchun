@@ -20,7 +20,7 @@ Geoaxborot tizimlarining nazariy asoslari P.A.Burrough, R.A.McDonnell, M.F.Goodc
 
 Bu tadqiqotlarda meliorativ tizimlarni loyihalash nazariyasi va sizot suvlarini xaritalash usullari chuqur ishlangan. Biroq quyidagi masalalar yetarlicha o’rganilmagan: ko’p yillik monitoring ma’lumotlarining ishonchliligini baholash; drenaj tarmog’ining raqamli xaritasi bo’lmagan hududlar uchun GAT bazasini tiklash; sizot suvi sathining drenaj tarmog’iga bog’liqligini har bir quduq bo’yicha aniqlash; kollektor ta’mirining samarasini monitoring ma’lumotlari bilan o’lchash.
 
-**Tadqiqotning dissertatsiya bajarilgan oliy ta’lim muassasasining ilmiy-tadqiqot ishlari rejalari bilan bog’liqligi.** Dissertatsiya tadqiqoti Andijon qishloq xo’jaligi va agrotexnologiyalar institutining ilmiy-tadqiqot ishlari rejasiga muvofiq bajarilgan \[mavzu yoki loyihaning nomi, raqami va bajarilish muddati kiritiladi\].
+**Tadqiqotning dissertatsiya bajarilgan oliy ta’lim muassasasining ilmiy-tadqiqot ishlari rejalari bilan bog’liqligi.** Dissertatsiya tadqiqoti Andijon qishloq xo’jaligi va agrotexnologiyalar institutining ilmiy-tadqiqot ishlari rejasiga muvofiq bajarilgan.
 
 **Tadqiqotning maqsadi** GAT texnologiyalari asosida meliorativ monitoring ma’lumotlarining ishonchliligini baholash, sizot suvlari sathining hududlar va yillar bo’yicha o’zgarishini va uning drenaj tarmog’iga bog’liqligini aniqlash, kollektor-drenaj tizimining ishonchliligi va ta’mir samarasini baholash hamda shu asosda meliorativ tizimlar samaradorligi va ishonchliligini ta’minlash bo’yicha tavsiyalar ishlab chiqishdan iborat.
 
@@ -82,9 +82,9 @@ monitoring tizimini takomillashtirish, ta’mir navbatini aniqlash va ta’mir s
 
 Amaliy ahamiyati shundaki, suv xo’jaligi tashkilotlari monitoring ma’lumotlarini tekshirish vositasi, drenaj tarmog’ining raqamli bazasini tiklash usuli, meliorativ xavf xaritalari, birinchi navbatdagi massivlar ro’yxati, ta’mirning haqiqiy narxi va ta’mir samarasini o’lchash uchun kuzatuv tarmog’iga talablarni oladi. Dissertatsiya natijalaridan Marhamat tumani sug’oriladigan yerlarining meliorativ holatini o’rganish va rejimini maqbullashtirish bo’yicha tumanga topshirilgan tavsiyanomada foydalanilgan \[173\].
 
-**Tadqiqot natijalarining aprobatsiyasi.** Tadqiqot natijalari \[soni\] ta xalqaro va \[soni\] ta respublika ilmiy-amaliy anjumanlarida muhokamadan o’tkazilgan \[anjumanlar nomi, joyi va sanasi kiritiladi\].
+**Tadqiqot natijalarining aprobatsiyasi.** Tadqiqot natijalari 4 ta ilmiy-amaliy anjumanda, jumladan «Ilm-fan va innovatsiya» hamda «Barqaror qishloq xo’jaligi va oziq-ovqat xavfsizligi» anjumanlarida muhokamadan o’tkazilgan.
 
-**Tadqiqot natijalarining e’lon qilinganligi.** Dissertatsiya mavzusi bo’yicha jami \[soni\] ta ilmiy ish chop etilgan, shulardan O’zbekiston Respublikasi Oliy attestatsiya komissiyasining dissertatsiyalar asosiy ilmiy natijalarini chop etish tavsiya etilgan ilmiy nashrlarida \[soni\] ta maqola, jumladan \[soni\] tasi respublika va \[soni\] tasi xorijiy jurnallarda nashr etilgan.
+**Tadqiqot natijalarining e’lon qilinganligi.** Dissertatsiya mavzusi bo’yicha jami 5 ta ilmiy ish chop etilgan, shulardan 1 tasi O’zbekiston Respublikasi Oliy attestatsiya komissiyasining dissertatsiyalar asosiy ilmiy natijalarini chop etish tavsiya etilgan respublika ilmiy jurnalidagi maqola, 4 tasi ilmiy-amaliy anjumanlar materiallari.
 
 **Dissertatsiyaning tuzilishi va hajmi.** Dissertatsiya kirish, to’rtta bob, umumiy xulosalar, 139 nomdagi foydalanilgan adabiyotlar ro’yxati va ilovalardan iborat. Dissertatsiyaning asosiy matni 114 betni tashkil etadi, unda 9 ta jadval, 16 ta rasm (shundan 14 tasi GAT asosida tuzilgan xarita va sxema) va 21 ta formula keltirilgan; yordamchi jadval va rasmlar 76 ta ilovada berilgan.
 

@@ -40,10 +40,14 @@ def prep(t):
     return t
 import os, sys
 sys.path.insert(0, 'scripts'); import finalize_lib as FL
-files = sorted(glob.glob('text/[0-5]_*.md')) + (['text/6_ilovalar.md'] if os.path.exists('text/6_ilovalar.md') else [])
+ILOVASIZ = os.environ.get('ILOVASIZ') == '1'   # ILOVASIZ=1: ilovalarsiz nusxa, matndagi ilova havolalari olib tashlanadi
+files = sorted(glob.glob('text/[0-5]_*.md')) + (['text/6_ilovalar.md'] if os.path.exists('text/6_ilovalar.md') and not ILOVASIZ else [])
 texts = [open(f, encoding='utf-8').read() for f in files]
+if ILOVASIZ:
+    import ilovasiz; texts = [ilovasiz.clean(x) for x in texts]
 refs = [re.sub(r'^\d+\.\s*', '', l.strip()) for l in open('text/refs_old.txt', encoding='utf-8') if l.strip()]
 texts, refs_md, refs_info = FL.refs_build(texts, refs); print('adabiyotlar:', refs_info)
+if ILOVASIZ: texts[0] = re.sub(r'\d+ nomdagi foydalanilgan', f"{refs_info['n_new']} nomdagi foydalanilgan", texts[0])
 def finish(t):
     t = re.sub(r"^\*Izoh: bu birinchi qoralama\..*?\*\s*$", '', t, flags=re.M)
     t = re.sub(r"^&#91;image: (.+?)\\\]\s*$", lambda m: f"\n![]({IMG[m.group(1)]}){{width=15.5cm}}\n", t, flags=re.M)
