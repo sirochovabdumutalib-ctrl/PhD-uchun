@@ -1,4 +1,4 @@
-"""Xorijiy maqola uchun rasmlarning inglizcha nusxalari: out/nashrlar/maqola_EN/figures/Fig{1..6}.{png,pdf}.
+"""Xorijiy maqola uchun rasmlarning inglizcha nusxalari: out/nashrlar/maqola_EN/figures/Figure{1..5}, FigureS1.{png,pdf}.
 
 Asl skriptlar o'zgartirilmaydi: har biri xotirada o'qilib, yozuvlari inglizchaga, o'nli vergul nuqtaga almashtiriladi,
 chiqish yo'li maqola papkasiga, yon natija fayllari (results/...) esa vaqtinchalik papkaga yo'naltiriladi va shu holda bajariladi.
@@ -89,9 +89,9 @@ TR = {
         "b.set_xticks(range(2, 37, 3), MONTHS)": "b.set_xticks(range(2, 37, 3), MONTHS, rotation=45)",
     },
 }
-FIG = {'30_map1_location': ('map1_location', 'Fig1_study_area'), '39_fig23_gis_layers': ('fig23_gis_layers', 'Fig2_GIS_database'),
-       '31_map2_data_quality': ('map2_data_quality', 'Fig3_data_validity'), '60_charts': ('ch3_dynamics', 'Fig4_water_table_trend'),
-       '42_fig36_summer_prob': ('fig36_summer_prob', 'Fig5_kriging_probability'), '32_map3_collector_zones': ('map3_collector_zones', 'Fig6_collector_zones')}
+FIG = {'30_map1_location': ('map1_location', 'Figure1_study_area'), '39_fig23_gis_layers': ('fig23_gis_layers', 'FigureS1_GIS_database'),
+       '31_map2_data_quality': ('map2_data_quality', 'Figure2_data_validity'), '60_charts': ('ch3_dynamics', 'Figure3_water_table_trend'),
+       '42_fig36_summer_prob': ('fig36_summer_prob', 'Figure4_kriging_probability'), '32_map3_collector_zones': ('map3_collector_zones', 'Figure5_collector_zones')}
 MONTHS_EN = "['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']"
 
 
