@@ -1,18 +1,46 @@
 MARHAMAT TUMANI MELIORATIV TIZIMINING GAT PAKETI
 Dissertatsiya: «GAT texnologiyalari asosida meliorativ tizimlar samaradorligi va ishonchliligini ta'minlash» (Sirochov A.)
 
-QANDAY OCHILADI
-QGIS (bepul, qgis.org) da: Layer → Add Layer → Add Vector Layer → Marhamat_GAT.gpkg ni tanlang
-yoki faylni QGIS oynasiga sudrab tashlang. Qatlamlar o'z ranglari bilan ochiladi (uslublar fayl ichida).
-ArcGIS Pro ham GeoPackage (.gpkg) ni to'g'ridan-to'g'ri ochadi.
-Tahrirlash: qatlamni tanlang → «Toggle Editing» (qalam belgisi) → o'zgartiring → saqlang.
+PAPKADA NIMA BOR (qaysi dastur uchun)
+  QGIS            Marhamat_GAT_loyiha.qgz  — TAYYOR LOYIHA: ikki marta bosing, hamma qatlamlar ranglari bilan,
+                                             mavzuli ko'rinishlar va A4 xarita maketi bilan ochiladi
+                  Marhamat_GAT.gpkg        — asosiy baza (GeoPackage); loyiha shu fayldan o'qiydi
+                  QGIS_uslublar/*.qml      — har bir qatlam uslubi alohida fayl sifatida;
+                                             maket_namuna.png — maket qanday ko'rinishi
+  ArcGIS          ArcGIS/Marhamat_GAT.gdb  — fayl geobazasi (ArcGIS Pro va ArcMap 10.x),
+                  ArcGIS/Mamuriy_chegaralar.gdb   xuddi shu qatlamlar va maydon nomlari
+  Har qanday GAT  Shapefile/*.shp          — eski dasturlar uchun; maydon nomlari 10 belgigacha
+                                             qisqartirilgan, to'liq nomlari Shapefile/maydon_nomlari.csv da
+  Google Earth    Google_Earth_KML/*.kml   — faylni ochsangiz, Google Earth da ko'rinadi
+  Umumiy          Relyef_DEM30_UTM43.tif, Mamuriy_chegaralar.gpkg, geojson_WGS84/, jadvallar/
+
+QGIS DA ISHLASH (bepul, qgis.org; 3.34 yoki yangiroq versiya tavsiya etiladi)
+  Marhamat_GAT_loyiha.qgz ni oching. Papka tarkibini o'zgartirmang: loyiha yonidagi fayllarni nisbiy yo'l
+  bilan topadi, shuning uchun butun papkani istalgan joyga yoki kompyuterga ko'chirish mumkin.
+  Qatlamlar paneli:
+    Kuzatuv quduqlari — bitta qatlamning to'rt ko'rinishi (sho'rlanish xavfi, kollektorgacha masofa,
+                        yozgi sath, yaroqli o'lchovlar ulushi); keraklisini belgilang
+    Drenaj va sug'orish tarmog'i, Chegaralar, Relyef, Ma'muriy chegaralar,
+    Asos xarita (OpenStreetMap — faqat internet bo'lganda)
+  Chop etish: Project → Layouts → «Xarita A4».
+  Tahrirlash: qatlamni tanlang → «Toggle Editing» (qalam belgisi) → o'zgartiring → saqlang.
+  To'rtala quduq ko'rinishi bitta jadvalni ko'rsatadi: birida o'zgartirsangiz, hammasida o'zgaradi.
+
+ARCGIS DA ISHLASH
+  ArcGIS Pro: Catalog → Add Folder Connection → paket papkasi → ArcGIS/Marhamat_GAT.gdb dan qatlamlarni
+  xaritaga sudrab tashlang. ArcMap 10.x: ArcCatalog orqali xuddi shunday.
+  Relyefni Relyef_DEM30_UTM43.tif dan qo'shing. Ranglar (simbologiya) ArcGIS da qo'lda beriladi:
+  QGIS uslublarini ArcGIS o'qiy olmaydi. Masalan, quduqlarni «shorlanish_xavfi» maydoni bo'yicha
+  Unique Values bilan ranglang (2 — juda yuqori, 1 — yuqori, 0 — qolganlari).
+  ArcGIS Pro GeoPackage (.gpkg) ni ham to'g'ridan-to'g'ri ochadi.
 
 KOORDINATALAR TIZIMI
 Marhamat_GAT.gpkg va Relyef_DEM30_UTM43.tif — WGS 84 / UTM 43N (EPSG:32643), metrlarda.
 Dissertatsiyadagi barcha masofa, uzunlik va maydon hisoblari shu tizimda bajarilgan.
-Mamuriy_chegaralar.gpkg va geojson_WGS84 papkasi — WGS 84 (EPSG:4326), gradusda.
+ArcGIS/*.gdb va Shapefile — xuddi shu UTM 43N (ma'muriy chegaralar bundan mustasno).
+Mamuriy_chegaralar.gpkg, geojson_WGS84 va Google_Earth_KML — WGS 84 (EPSG:4326), gradusda.
 
-MARHAMAT_GAT.GPKG QATLAMLARI
+QATLAMLAR VA MAYDONLAR (gpkg, gdb va kml da bir xil; shapefile da nomlar qisqartirilgan)
 
 1. tuman_chegarasi (poligon, 1 ta) — Marhamat tumani chegarasi.
 
@@ -59,6 +87,8 @@ jadvallar/               kadastr (collectors.csv, inner_drains.csv), massiv mayd
                          drenaj moduli va ta'mir xarajatlari hisob jadvallari
 
 MUHIM
+- Paketdagi barcha formatlar bir xil ma'lumotning nusxalari: birida o'zgartirsangiz, qolganlari
+  o'zgarmaydi. Bitta formatni tanlab, o'shanda ishlang (tavsiya: QGIS loyihasi yoki gdb).
 - Bu paket nusxa. Unda o'zgartirilgan narsa dissertatsiyadagi xarita va raqamlarga o'z-o'zidan o'tmaydi:
   rasmlar va hisoblar geojson_WGS84 dagi manba fayllardan skriptlar orqali tuziladi. Tahrirlangan faylni
   qaytarsangiz, xarita va raqamlar qayta hisoblanadi; shunda matndagi qiymatlar ham o'zgarishi mumkin.

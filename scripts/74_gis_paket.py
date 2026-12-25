@@ -7,6 +7,7 @@ Natija: out/gis_paket/
   geojson_WGS84/             — manba GeoJSON fayllar (o'zgartirilmagan)
   jadvallar/                 — atribut va monitoring jadvallari (CSV)
   OQING.txt                  — qatlamlar va maydonlar tavsifi
+Keyin QGIS loyihasi uchun: QT_QPA_PLATFORM=offscreen /usr/bin/python3.12 scripts/75_qgis_loyiha.py
 Faqat repozitoriydagi mavjud ma'lumotlar ko'chiriladi va birlashtiriladi; yangi qiymat hisoblanmaydi.
 """
 import json, os, shutil, sqlite3
@@ -121,5 +122,44 @@ for f in ['data/collectors.csv', 'data/inner_drains.csv', 'data/massif_areas.csv
     shutil.copy(f, f'{OUT}/jadvallar/')
 
 shutil.copy('scripts/74_gis_paket_oqing.txt', f'{OUT}/OQING.txt')
+
+# ArcGIS fayl geobazasi (.gdb): xuddi shu qatlamlar va maydon nomlari
+os.makedirs(f'{OUT}/ArcGIS')
+def int32(g):
+    g = g.copy()
+    for col in g.columns:
+        if str(g[col].dtype) == 'int64':
+            g[col] = g[col].astype('int32')
+    return g
+
+
+for name, g in layers.items():
+    int32(g).to_crs(UTM).to_file(f'{OUT}/ArcGIS/Marhamat_GAT.gdb', layer=name, driver='OpenFileGDB',
+                                     promote_to_multi=name != 'kuzatuv_quduqlari')
+for f, n in [('UZB_ADM0', 'ozbekiston'), ('UZB_ADM1', 'viloyatlar'), ('UZB_ADM2', 'tumanlar'), ('KAZ_ADM0', 'qozogiston'),
+             ('KGZ_ADM0', 'qirgiziston'), ('TJK_ADM0', 'tojikiston'), ('TKM_ADM0', 'turkmaniston'), ('AFG_ADM0', 'afgoniston')]:
+    int32(rd(f'gis/admin/{f}.geojson')).to_file(f'{OUT}/ArcGIS/Mamuriy_chegaralar.gdb', layer=n, driver='OpenFileGDB', promote_to_multi=True)
+
+# Shapefile: maydon nomi 10 belgidan oshmasligi kerak, shuning uchun qisqartiriladi; to'liq nomlar maydon_nomlari.csv da
+os.makedirs(f'{OUT}/Shapefile')
+rows = []
+for name, g in layers.items():
+    short, used = {}, set()
+    for col in g.columns:
+        if col == 'geometry':
+            continue
+        s = col[:10]; k = 1
+        while s in used:
+            s = f'{col[:8]}{k:02d}'; k += 1
+        used.add(s); short[col] = s; rows.append({'qatlam': name, 'shapefile_maydoni': s, 'toliq_nomi': col})
+    g.to_crs(UTM).rename(columns=short).to_file(f'{OUT}/Shapefile/{name}.shp', driver='ESRI Shapefile', encoding='UTF-8')
+pd.DataFrame(rows).to_csv(f'{OUT}/Shapefile/maydon_nomlari.csv', index=False, encoding='utf-8-sig')
+
+# KML (Google Earth): WGS 84
+os.makedirs(f'{OUT}/Google_Earth_KML')
+for name, g in layers.items():
+    nf = {'tuman_chegarasi': 'nomi', 'massivlar': 'massiv', 'kollektorlar': 'kadastr_nomi', 'kuzatuv_quduqlari': 'quduq_no'}.get(name)
+    g.to_crs('EPSG:4326').to_file(f'{OUT}/Google_Earth_KML/{name}.kml', driver='KML',
+                                   dataset_options={'NameField': nf} if nf else None)
 info = {n: (len(g), g.geom_type.iloc[0]) for n, g in layers.items()}
 print(json.dumps(info, ensure_ascii=False))
